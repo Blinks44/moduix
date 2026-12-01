@@ -10,16 +10,16 @@
     "tsc:check": "svelte-check --fail-on-warnings"
   },
   "dependencies": {
-    "@ark-ui/svelte": "^5.25.1",
+    "@ark-ui/svelte": "^5.25.2",
     "@fontsource-variable/noto-sans": "^5.3.0",
-    "@moduix/svelte": "^3.4.0",
-    "svelte": "^5.59.1"
+    "@moduix/svelte": "^3.4.1",
+    "svelte": "^5.59.2"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.1",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
     "svelte-check": "^4.7.8",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=22.12.0"

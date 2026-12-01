@@ -10,18 +10,18 @@
     "tsc:check": "tsc --noEmit"
   },
   "dependencies": {
-    "@ark-ui/react": "^5.40.0",
+    "@ark-ui/react": "^5.40.1",
     "@fontsource-variable/noto-sans": "^5.3.0",
-    "@moduix/react": "^3.4.0",
+    "@moduix/react": "^3.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "~6.0.3",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "engines": {
     "node": ">=22.12.0"
