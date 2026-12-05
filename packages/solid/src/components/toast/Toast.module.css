@@ -34,6 +34,24 @@
       padding-inline-end: calc(var(--moduix-spacing-4) + var(--moduix-spacing-7));
     }
 
+    /* Upstream workaround (@zag-js/toast): bridge the vacated slot while the next stacked toast
+       slides into position so pointerleave does not collapse the stack mid-dismissal.
+       Remove once fixed upstream. */
+    &[data-stack][data-first]::after {
+      content: '';
+      position: absolute;
+      inset-inline: 0;
+      height: calc(var(--first-height) + var(--gap));
+    }
+
+    &[data-stack][data-first][data-side='bottom']::after {
+      top: 100%;
+    }
+
+    &[data-stack][data-first][data-side='top']::after {
+      bottom: 100%;
+    }
+
     &[data-state='closed'] {
       transition:
         translate var(--moduix-duration-slow),

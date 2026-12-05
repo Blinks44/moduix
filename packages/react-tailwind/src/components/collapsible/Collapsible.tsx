@@ -7,7 +7,7 @@ import {
 } from '@ark-ui/react/collapsible';
 import { ark, type HTMLArkProps } from '@ark-ui/react/factory';
 import type { ComponentProps, ComponentRef } from 'react';
-import { forwardRef } from 'react';
+import { forwardRef, useEffect, useRef } from 'react';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 
@@ -81,6 +81,19 @@ const CollapsibleContent = forwardRef<
   ComponentRef<typeof CollapsiblePrimitive.Content>,
   ComponentProps<typeof CollapsiblePrimitive.Content>
 >(function CollapsibleContent({ className, ...props }, ref) {
+  const collapsible = useCollapsibleContext();
+  const didMeasure = useRef(false);
+
+  // Upstream workaround (@zag-js/collapsible): initially open panels keep --height/--width at 0
+  // until the first toggle, causing a 1-frame collapse on first close. Remove once fixed upstream.
+  useEffect(() => {
+    if (didMeasure.current) return;
+    didMeasure.current = true;
+    if (collapsible.open) {
+      collapsible.measureSize();
+    }
+  }, [collapsible]);
+
   return (
     <CollapsiblePrimitive.Content
       ref={ref}

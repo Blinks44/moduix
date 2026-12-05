@@ -393,3 +393,34 @@ test.each(
     }
   },
 );
+
+test('bridges the vacated first-toast slot in stacked overlap mode', async () => {
+  const toaster = createToaster({
+    placement: 'bottom-end',
+    overlap: true,
+    gap: 16,
+    duration: Infinity,
+  });
+  const view = renderToaster(toaster);
+
+  try {
+    toaster.create({ title: 'Stacked toast 1' });
+    toaster.create({ title: 'Stacked toast 2' });
+    toaster.create({ title: 'Stacked toast 3' });
+
+    const firstLocator = page.locator('[data-slot="toast-root"][data-first]');
+    await expect.element(firstLocator).toHaveAttribute('data-mounted', '');
+    await firstLocator.hover();
+    await expect.element(firstLocator).toHaveAttribute('data-stack', '');
+
+    const first = document.querySelector('[data-slot="toast-root"][data-first]') as HTMLElement;
+    const rect = first.getBoundingClientRect();
+    const after = getComputedStyle(first, '::after');
+    expect(after.position).toBe('absolute');
+    expect(Number.parseFloat(after.height)).toBeGreaterThan(rect.height);
+    expect(document.elementFromPoint(rect.left + rect.width / 2, rect.bottom + 8)).toBe(first);
+  } finally {
+    toaster.remove();
+    view.unmount();
+  }
+});

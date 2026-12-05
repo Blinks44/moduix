@@ -50,6 +50,12 @@
         "@moduix/svelte-tailwind#build",
         "//#build:registry"
       ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env*",
+        "$TURBO_ROOT$/packages/foundation/src/**",
+        "$TURBO_ROOT$/kits/**"
+      ],
       "outputs": ["doc_build/**"]
     },
     "deploy": {

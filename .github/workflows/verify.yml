@@ -101,7 +101,7 @@ jobs:
             starters=true
           fi
 
-          if [ "$packages" = "true" ] || matches '^website/'; then
+          if [ "$packages" = "true" ] || matches '^(website|kits)/'; then
             docs=true
           fi
 

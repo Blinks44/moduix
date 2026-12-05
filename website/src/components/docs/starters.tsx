@@ -197,4 +197,247 @@ function StarterContents() {
   );
 }
 
-export { StarterCards, StarterContents, StarterCopy, StarterEntry, StarterInstall };
+const laravelKits = [
+  {
+    id: 'laravel-rust-react',
+    backend: 'rust',
+    label: 'Laravel Rust',
+    title: 'Laravel Rust + React',
+    meta: 'Rust · Inertia · React · Tailwind CSS v4',
+    scaffold: 'laravel new my-app --rust\ncd my-app',
+    registryUrl: 'https://moduix.dev/r/kits/laravel-rust-react.json',
+    sourceUrl: 'https://github.com/Blinks44/moduix/tree/main/kits/laravel-rust-react',
+  },
+  {
+    id: 'laravel-go-react',
+    backend: 'go',
+    label: 'Laravel Go',
+    title: 'Laravel Go + React',
+    meta: 'Go · Inertia · React · Tailwind CSS v4',
+    scaffold: 'laravel new my-app --go\ncd my-app',
+    registryUrl: 'https://moduix.dev/r/kits/laravel-go-react.json',
+    sourceUrl: 'https://github.com/Blinks44/moduix/tree/main/kits/laravel-go-react',
+  },
+] as const;
+
+const adonisKits = [
+  {
+    id: 'adonis-react',
+    backend: 'adonis',
+    label: 'React',
+    title: 'AdonisJS + React',
+    meta: 'AdonisJS v7 · Inertia · React · CSS Modules',
+    kitFlag: 'react',
+    namespace: '@moduix-react',
+    overlayRepo: 'gh:Blinks44/moduix/kits/adonis-react',
+    registryUrl: 'https://moduix.dev/r/kits/adonis-react.json',
+    sourceUrl: 'https://github.com/Blinks44/moduix/tree/main/kits/adonis-react',
+  },
+  {
+    id: 'adonis-vue',
+    backend: 'adonis',
+    label: 'Vue',
+    title: 'AdonisJS + Vue',
+    meta: 'AdonisJS v7 · Inertia · Vue · CSS Modules',
+    kitFlag: 'vue',
+    namespace: '@moduix-vue',
+    overlayRepo: 'gh:Blinks44/moduix/kits/adonis-vue',
+    registryUrl: 'https://moduix.dev/r/kits/adonis-vue.json',
+    sourceUrl: 'https://github.com/Blinks44/moduix/tree/main/kits/adonis-vue',
+  },
+] as const;
+
+const fullStackKits = [...laravelKits, ...adonisKits] as const;
+
+function FullStackKitCards() {
+  return (
+    <div className="rp-not-doc">
+      <div className={styles.cards}>
+        {fullStackKits.map(({ id, backend, title, meta, registryUrl, sourceUrl }) => (
+          <article className={styles.card} key={id}>
+            <div className={styles.kitCardBody}>
+              <strong className={styles.title} data-framework={backend}>
+                {title}
+              </strong>
+              <p className={styles.meta}>{meta}</p>
+              <div className={styles.actions}>
+                <a className={styles.button} href={registryUrl} target="_blank" rel="noreferrer">
+                  Registry JSON
+                  <ArrowUpRight aria-hidden="true" />
+                </a>
+                <a
+                  className={styles.button}
+                  href={sourceUrl}
+                  aria-label={`${title} · GitHub`}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span className={styles.github} aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function FullStackKitScaffold() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {laravelKits.map(
+          ({ label, scaffold }) => `\n**${label}**\n\n\`\`\`bash\n${scaffold}\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="laravel-kit">
+      {laravelKits.map(({ id, label, scaffold }) => (
+        <Tab key={id} label={label} value={id}>
+          <CodeBlockRuntime lang="bash" code={scaffold} />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+function FullStackKitInstall() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {laravelKits.map(
+          ({ label, registryUrl }) =>
+            `\n**${label}**\n\n\`\`\`bash\npnpm dlx shadcn@latest init ${registryUrl}\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="laravel-kit">
+      {laravelKits.map(({ id, label, registryUrl }) => (
+        <Tab key={id} label={label} value={id}>
+          <PackageManagerTabs command={`shadcn@latest init ${registryUrl}`} dlx />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+function AdonisKitScaffold() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {adonisKits.map(
+          ({ label, kitFlag }) =>
+            `\n**AdonisJS + ${label}**\n\n\`\`\`bash\npnpm dlx create-adonisjs@latest my-app -K=${kitFlag}\ncd my-app\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="adonis-kit">
+      {adonisKits.map(({ id, label, kitFlag }) => (
+        <Tab key={id} label={label} value={id}>
+          <PackageManagerTabs
+            command={{
+              npm: `npx create-adonisjs@latest my-app -K=${kitFlag}\ncd my-app`,
+              pnpm: `pnpm dlx create-adonisjs@latest my-app -K=${kitFlag}\ncd my-app`,
+              yarn: `yarn dlx create-adonisjs@latest my-app -K=${kitFlag}\ncd my-app`,
+              bun: `bunx create-adonisjs@latest my-app -K=${kitFlag}\ncd my-app`,
+            }}
+          />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+function AdonisKitOverlay() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {adonisKits.map(
+          ({ label, overlayRepo }) =>
+            `\n**AdonisJS + ${label}**\n\n\`\`\`bash\npnpm dlx giget@latest ${overlayRepo} . --force\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="adonis-kit">
+      {adonisKits.map(({ id, label, overlayRepo }) => (
+        <Tab key={id} label={label} value={id}>
+          <PackageManagerTabs command={`giget@latest ${overlayRepo} . --force`} dlx />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+function AdonisKitInstall() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {adonisKits.map(
+          ({ label, registryUrl }) =>
+            `\n**AdonisJS + ${label}**\n\n\`\`\`bash\npnpm dlx shadcn@latest add ${registryUrl} --overwrite --yes\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="adonis-kit">
+      {adonisKits.map(({ id, label, registryUrl }) => (
+        <Tab key={id} label={label} value={id}>
+          <PackageManagerTabs command={`shadcn@latest add ${registryUrl} --overwrite --yes`} dlx />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+function AdonisKitAddMore() {
+  if (import.meta.env.SSG_MD) {
+    return (
+      <>
+        {adonisKits.map(
+          ({ label, namespace }) =>
+            `\n**AdonisJS + ${label}**\n\n\`\`\`bash\npnpm dlx shadcn@latest add ${namespace}/tabs\n\`\`\`\n`,
+        )}
+      </>
+    );
+  }
+
+  return (
+    <Tabs groupId="adonis-kit">
+      {adonisKits.map(({ id, label, namespace }) => (
+        <Tab key={id} label={label} value={id}>
+          <PackageManagerTabs command={`shadcn@latest add ${namespace}/tabs`} dlx />
+        </Tab>
+      ))}
+    </Tabs>
+  );
+}
+
+export {
+  AdonisKitAddMore,
+  AdonisKitInstall,
+  AdonisKitOverlay,
+  AdonisKitScaffold,
+  FullStackKitCards,
+  FullStackKitInstall,
+  FullStackKitScaffold,
+  StarterCards,
+  StarterContents,
+  StarterCopy,
+  StarterEntry,
+  StarterInstall,
+};
