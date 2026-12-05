@@ -1,0 +1,21 @@
+@import '../lib/moduix/styles/style.css';
+@import './app.css' layer(base);
+
+@layer moduix.tokens {
+  :root {
+    --moduix-font-sans: var(--sans);
+    --moduix-font-mono: var(--mono);
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+  }
+}
+
+#app {
+  isolation: isolate;
+}

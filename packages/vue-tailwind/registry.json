@@ -673,8 +673,8 @@
         },
         {
           "path": "src/components/toast/toastStore.ts",
-          "type": "registry:component",
-          "target": "components/ui/toast/toastStore.ts"
+          "target": "@components/ui/toast/toastStore.ts",
+          "type": "registry:component"
         }
       ]
     },
@@ -3567,7 +3567,8 @@
         },
         {
           "path": "src/components/dialog/DialogPanel.vue",
-          "type": "registry:ui"
+          "target": "@components/ui/dialog/DialogPanel.vue",
+          "type": "registry:component"
         },
         {
           "path": "src/components/dialog/DialogTitle.vue",
@@ -3662,7 +3663,8 @@
         },
         {
           "path": "src/components/drawer/DrawerPanel.vue",
-          "type": "registry:ui"
+          "target": "@components/ui/drawer/DrawerPanel.vue",
+          "type": "registry:component"
         },
         {
           "path": "src/components/drawer/DrawerGrabber.vue",

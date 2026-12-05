@@ -5,7 +5,8 @@
     "wrangler.jsonc",
     "package-lock.json",
     "website/docs/**/*.mdx",
-    ".agents/skills/sketch-*/**"
+    ".agents/skills/sketch-*/**",
+    "kits/*/**"
   ],
   "singleQuote": true,
   "semi": true,

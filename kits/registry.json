@@ -1,0 +1,227 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "moduix-kits",
+  "homepage": "https://moduix.dev/docs/starters",
+  "items": [
+    {
+      "name": "laravel-rust-react",
+      "type": "registry:base",
+      "title": "Laravel Rust + React",
+      "description": "Configures a Laravel Rust Inertia React app with moduix Tailwind v4 tokens, components.json registries, and starter UI components.",
+      "extends": "none",
+      "config": {
+        "style": "new-york",
+        "rsc": false,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "resources/css/app.css",
+          "baseColor": "neutral",
+          "cssVariables": true,
+          "prefix": ""
+        },
+        "aliases": {
+          "components": "@/components",
+          "ui": "@/components/ui",
+          "lib": "@/lib",
+          "hooks": "@/hooks",
+          "utils": "@/lib/moduix/cn"
+        },
+        "iconLibrary": "lucide",
+        "registries": {
+          "@moduix-react-tailwind": "https://moduix.dev/r/react-tailwind/{name}.json",
+          "@moduix-blocks": "https://moduix.dev/r/blocks/{name}.json"
+        }
+      },
+      "dependencies": ["lucide-react@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-react-tailwind/foundation",
+        "@moduix-react-tailwind/alert",
+        "@moduix-react-tailwind/avatar",
+        "@moduix-react-tailwind/badge",
+        "@moduix-react-tailwind/breadcrumbs",
+        "@moduix-react-tailwind/button",
+        "@moduix-react-tailwind/card",
+        "@moduix-react-tailwind/checkbox",
+        "@moduix-react-tailwind/collapsible",
+        "@moduix-react-tailwind/dialog",
+        "@moduix-react-tailwind/drawer",
+        "@moduix-react-tailwind/field",
+        "@moduix-react-tailwind/input",
+        "@moduix-react-tailwind/menu",
+        "@moduix-react-tailwind/navigation-menu",
+        "@moduix-react-tailwind/select",
+        "@moduix-react-tailwind/separator",
+        "@moduix-react-tailwind/sidebar",
+        "@moduix-react-tailwind/skeleton",
+        "@moduix-react-tailwind/spinner",
+        "@moduix-react-tailwind/toast",
+        "@moduix-react-tailwind/toggle",
+        "@moduix-react-tailwind/toggle-group",
+        "@moduix-react-tailwind/tooltip"
+      ],
+      "files": [
+        {
+          "path": "laravel-rust-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        }
+      ]
+    },
+    {
+      "name": "laravel-go-react",
+      "type": "registry:base",
+      "title": "Laravel Go + React",
+      "description": "Configures a Laravel Go Inertia React app with moduix Tailwind v4 tokens, components.json registries, and starter UI components.",
+      "extends": "none",
+      "config": {
+        "style": "new-york",
+        "rsc": false,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "resources/css/app.css",
+          "baseColor": "neutral",
+          "cssVariables": true,
+          "prefix": ""
+        },
+        "aliases": {
+          "components": "@/components",
+          "ui": "@/components/ui",
+          "lib": "@/lib",
+          "hooks": "@/hooks",
+          "utils": "@/lib/moduix/cn"
+        },
+        "iconLibrary": "lucide",
+        "registries": {
+          "@moduix-react-tailwind": "https://moduix.dev/r/react-tailwind/{name}.json",
+          "@moduix-blocks": "https://moduix.dev/r/blocks/{name}.json"
+        }
+      },
+      "dependencies": ["lucide-react@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-react-tailwind/foundation",
+        "@moduix-react-tailwind/alert",
+        "@moduix-react-tailwind/avatar",
+        "@moduix-react-tailwind/badge",
+        "@moduix-react-tailwind/breadcrumbs",
+        "@moduix-react-tailwind/button",
+        "@moduix-react-tailwind/card",
+        "@moduix-react-tailwind/checkbox",
+        "@moduix-react-tailwind/collapsible",
+        "@moduix-react-tailwind/dialog",
+        "@moduix-react-tailwind/drawer",
+        "@moduix-react-tailwind/field",
+        "@moduix-react-tailwind/input",
+        "@moduix-react-tailwind/menu",
+        "@moduix-react-tailwind/navigation-menu",
+        "@moduix-react-tailwind/select",
+        "@moduix-react-tailwind/separator",
+        "@moduix-react-tailwind/sidebar",
+        "@moduix-react-tailwind/skeleton",
+        "@moduix-react-tailwind/spinner",
+        "@moduix-react-tailwind/toast",
+        "@moduix-react-tailwind/toggle",
+        "@moduix-react-tailwind/toggle-group",
+        "@moduix-react-tailwind/tooltip"
+      ],
+      "files": [
+        {
+          "path": "laravel-go-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        }
+      ]
+    },
+    {
+      "name": "adonis-react",
+      "type": "registry:item",
+      "title": "AdonisJS + React",
+      "description": "Adds moduix CSS Modules foundation tokens and starter UI components to an AdonisJS v7 Inertia React app.",
+      "dependencies": ["lucide-react@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-react/foundation",
+        "@moduix-react/alert",
+        "@moduix-react/avatar",
+        "@moduix-react/badge",
+        "@moduix-react/breadcrumbs",
+        "@moduix-react/button",
+        "@moduix-react/card",
+        "@moduix-react/checkbox",
+        "@moduix-react/collapsible",
+        "@moduix-react/dialog",
+        "@moduix-react/drawer",
+        "@moduix-react/field",
+        "@moduix-react/input",
+        "@moduix-react/menu",
+        "@moduix-react/navigation-menu",
+        "@moduix-react/select",
+        "@moduix-react/separator",
+        "@moduix-react/sidebar",
+        "@moduix-react/skeleton",
+        "@moduix-react/spinner",
+        "@moduix-react/toast",
+        "@moduix-react/toggle",
+        "@moduix-react/toggle-group",
+        "@moduix-react/tooltip"
+      ],
+      "files": [
+        {
+          "path": "adonis-react/inertia/css/moduix.css",
+          "type": "registry:file",
+          "target": "~/inertia/css/moduix.css"
+        },
+        {
+          "path": "adonis-react/inertia/app.tsx",
+          "type": "registry:file",
+          "target": "~/inertia/app.tsx"
+        }
+      ]
+    },
+    {
+      "name": "adonis-vue",
+      "type": "registry:item",
+      "title": "AdonisJS + Vue",
+      "description": "Adds moduix CSS Modules foundation tokens and starter UI components to an AdonisJS v7 Inertia Vue app.",
+      "dependencies": ["@lucide/vue@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-vue/foundation",
+        "@moduix-vue/alert",
+        "@moduix-vue/avatar",
+        "@moduix-vue/badge",
+        "@moduix-vue/breadcrumbs",
+        "@moduix-vue/button",
+        "@moduix-vue/card",
+        "@moduix-vue/checkbox",
+        "@moduix-vue/collapsible",
+        "@moduix-vue/dialog",
+        "@moduix-vue/drawer",
+        "@moduix-vue/field",
+        "@moduix-vue/input",
+        "@moduix-vue/menu",
+        "@moduix-vue/navigation-menu",
+        "@moduix-vue/select",
+        "@moduix-vue/separator",
+        "@moduix-vue/sidebar",
+        "@moduix-vue/skeleton",
+        "@moduix-vue/spinner",
+        "@moduix-vue/toast",
+        "@moduix-vue/toggle",
+        "@moduix-vue/toggle-group",
+        "@moduix-vue/tooltip"
+      ],
+      "files": [
+        {
+          "path": "adonis-vue/inertia/css/moduix.css",
+          "type": "registry:file",
+          "target": "~/inertia/css/moduix.css"
+        },
+        {
+          "path": "adonis-vue/inertia/app.ts",
+          "type": "registry:file",
+          "target": "~/inertia/app.ts"
+        }
+      ]
+    }
+  ]
+}

@@ -302,7 +302,8 @@
         },
         {
           "path": "src/components/dialog/DialogPanel.svelte",
-          "type": "registry:ui"
+          "target": "@components/ui/dialog/DialogPanel.svelte",
+          "type": "registry:component"
         },
         {
           "path": "src/components/dialog/DialogDescription.svelte",
@@ -2311,7 +2312,8 @@
         },
         {
           "path": "src/components/drawer/DrawerPanel.svelte",
-          "type": "registry:ui"
+          "target": "@components/ui/drawer/DrawerPanel.svelte",
+          "type": "registry:component"
         },
         {
           "path": "src/components/drawer/DrawerGrabber.svelte",
@@ -5667,8 +5669,8 @@
         },
         {
           "path": "src/components/toast/toastStore.ts",
-          "type": "registry:component",
-          "target": "components/ui/toast/toastStore.ts"
+          "target": "@components/ui/toast/toastStore.ts",
+          "type": "registry:component"
         }
       ]
     },

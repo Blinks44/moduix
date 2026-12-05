@@ -133,6 +133,22 @@
   &[data-framework='svelte']::before {
     background: #ff3e00;
   }
+
+  &[data-framework='rust']::before {
+    background: #f97316;
+  }
+
+  &[data-framework='go']::before {
+    background: #00add8;
+  }
+
+  &[data-framework='adonis']::before {
+    background: #5a45ff;
+  }
+}
+
+.kitCardBody {
+  padding: 1rem;
 }
 
 .meta {

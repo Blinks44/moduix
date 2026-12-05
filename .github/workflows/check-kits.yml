@@ -1,0 +1,75 @@
+name: Check Kits
+
+on:
+  pull_request:
+    paths:
+      - 'kits/**'
+      - 'scripts/check-kits.mjs'
+      - '.github/workflows/check-kits.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'kits/**'
+      - 'scripts/check-kits.mjs'
+      - '.github/workflows/check-kits.yml'
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-kits-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check-kits:
+    name: ${{ matrix.kit }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - kit: laravel-rust-react
+            backend: rust
+          - kit: laravel-go-react
+            backend: go
+          - kit: adonis-react
+            backend: node
+          - kit: adonis-vue
+            backend: node
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Setup pnpm and Node.js
+        uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3
+        with:
+          cache: true
+          require-lockfile: true
+
+      - name: Setup Rust toolchain
+        if: matrix.backend == 'rust'
+        uses: dtolnay/rust-toolchain@39008827e6b4319a349e9a42dfc90579dd25f1ca # stable
+
+      - name: Setup Go toolchain
+        if: matrix.backend == 'go'
+        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        with:
+          go-version: stable
+
+      - name: Install Laravel CLI
+        if: matrix.backend == 'rust' || matrix.backend == 'go'
+        run: |
+          curl -fsSL https://laravel.com/install.sh | sh
+          echo "$HOME/.laravel/bin" >> "$GITHUB_PATH"
+
+      - name: Build hosted registries
+        run: pnpm run build:registry
+
+      - name: Scaffold, install kit, and verify
+        run: node scripts/check-kits.mjs ${{ matrix.kit }} --scaffold --backend
