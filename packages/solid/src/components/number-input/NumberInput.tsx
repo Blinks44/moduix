@@ -4,8 +4,8 @@ import {
   useNumberInputContext,
 } from '@ark-ui/solid/number-input';
 import { clsx } from 'clsx';
-import { children, splitProps } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { children, splitProps } from 'solid-js';
 import { MinusIcon, PlusIcon } from '@/lib/moduix/icons/ui';
 import styles from './NumberInput.module.css';
 

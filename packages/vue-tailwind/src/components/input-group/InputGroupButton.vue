@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
-import Button from '../button/Button.vue';
 import type { Props as ButtonProps } from '../button/Button.vue';
+import Button from '../button/Button.vue';
 import { useInputGroupSize } from './context';
 import { inputGroupButtonClass } from './variants';
 

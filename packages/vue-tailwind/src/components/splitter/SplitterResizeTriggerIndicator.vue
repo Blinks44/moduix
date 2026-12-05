@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SplitterResizeTriggerIndicator as ArkSplitterResizeTriggerIndicator } from '@ark-ui/vue/splitter';
 import type { SplitterResizeTriggerIndicatorProps } from '@ark-ui/vue/splitter';
-import { useAttrs } from 'vue';
+import { SplitterResizeTriggerIndicator as ArkSplitterResizeTriggerIndicator } from '@ark-ui/vue/splitter';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

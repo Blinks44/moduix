@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DatePickerTableBody as ArkDatePickerTableBody } from '@ark-ui/vue/date-picker';
 import type { DatePickerTableBodyProps } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerTableBody as ArkDatePickerTableBody } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

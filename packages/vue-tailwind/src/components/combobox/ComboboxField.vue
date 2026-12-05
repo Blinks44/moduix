@@ -5,8 +5,8 @@ import type {
   ComboboxInputProps,
   ComboboxTriggerProps,
 } from '@ark-ui/vue/combobox';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import ComboboxClearTrigger from './ComboboxClearTrigger.vue';
 import ComboboxControl from './ComboboxControl.vue';
 import ComboboxInput from './ComboboxInput.vue';

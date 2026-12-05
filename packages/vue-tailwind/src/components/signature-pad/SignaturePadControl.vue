@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SignaturePadControl as ArkSignaturePadControl } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadControlProps } from '@ark-ui/vue/signature-pad';
-import { useAttrs } from 'vue';
+import { SignaturePadControl as ArkSignaturePadControl } from '@ark-ui/vue/signature-pad';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

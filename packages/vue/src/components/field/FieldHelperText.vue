@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FieldHelperText as ArkFieldHelperText } from '@ark-ui/vue/field';
 import type { FieldHelperTextProps as ArkFieldHelperTextProps } from '@ark-ui/vue/field';
+import { FieldHelperText as ArkFieldHelperText } from '@ark-ui/vue/field';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Field.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -3,8 +3,8 @@
 import { ark, type HTMLArkProps } from '@ark-ui/react/factory';
 import type { ChartTooltipBodyContext, ChartValue } from '@tanstack/charts';
 import { motion as createMotionRenderer } from '@tanstack/charts/motion';
-import { RendererChart as ChartPrimitive } from '@tanstack/charts/react/tooltip';
 import type { RendererChartProps } from '@tanstack/charts/react/tooltip';
+import { RendererChart as ChartPrimitive } from '@tanstack/charts/react/tooltip';
 import { svgChartRenderer } from '@tanstack/charts/svg/renderer';
 import type { ComponentRef, CSSProperties } from 'react';
 import { forwardRef } from 'react';

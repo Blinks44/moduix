@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SliderTrack as ArkSliderTrack } from '@ark-ui/vue/slider';
 import type { SliderTrackProps } from '@ark-ui/vue/slider';
+import { SliderTrack as ArkSliderTrack } from '@ark-ui/vue/slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Slider.module.css';
 
 defineOptions({ inheritAttrs: false });

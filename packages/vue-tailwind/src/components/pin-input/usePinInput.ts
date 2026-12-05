@@ -1,7 +1,7 @@
-import { usePinInput as usePinInputPrimitive } from '@ark-ui/vue/pin-input';
 import type { UsePinInputProps, UsePinInputReturn } from '@ark-ui/vue/pin-input';
-import { computed, toValue } from 'vue';
+import { usePinInput as usePinInputPrimitive } from '@ark-ui/vue/pin-input';
 import type { MaybeRef } from 'vue';
+import { computed, toValue } from 'vue';
 
 const usePinInput = (
   props: MaybeRef<UsePinInputProps> = {},

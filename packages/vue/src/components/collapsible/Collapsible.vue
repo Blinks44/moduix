@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CollapsibleRoot as ArkCollapsibleRoot } from '@ark-ui/vue/collapsible';
 import type { CollapsibleRootEmits, CollapsibleRootProps } from '@ark-ui/vue/collapsible';
+import { CollapsibleRoot as ArkCollapsibleRoot } from '@ark-ui/vue/collapsible';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Collapsible.module.css';
 
 defineOptions({ inheritAttrs: false });

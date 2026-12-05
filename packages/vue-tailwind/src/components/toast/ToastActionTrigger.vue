@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ToastActionTrigger as ArkToastActionTrigger } from '@ark-ui/vue/toast';
 import type { ToastActionTriggerProps } from '@ark-ui/vue/toast';
-import { useAttrs } from 'vue';
+import { ToastActionTrigger as ArkToastActionTrigger } from '@ark-ui/vue/toast';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

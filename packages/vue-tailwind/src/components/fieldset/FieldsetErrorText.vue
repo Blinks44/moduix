@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldsetErrorText as ArkFieldsetErrorText } from '@ark-ui/vue/fieldset';
 import type { FieldsetErrorTextProps } from '@ark-ui/vue/fieldset';
-import { useAttrs } from 'vue';
+import { FieldsetErrorText as ArkFieldsetErrorText } from '@ark-ui/vue/fieldset';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

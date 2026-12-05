@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NumberInputRootProvider as ArkNumberInputRootProvider } from '@ark-ui/vue/number-input';
 import type { NumberInputRootProviderProps } from '@ark-ui/vue/number-input';
-import { useAttrs } from 'vue';
+import { NumberInputRootProvider as ArkNumberInputRootProvider } from '@ark-ui/vue/number-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { NumberInputSize } from './NumberInput.vue';
 

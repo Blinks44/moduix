@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import { SimpleGrid } from '../../src';
 const rootRef = ref<ComponentPublicInstance>();
 defineExpose({ rootRef });

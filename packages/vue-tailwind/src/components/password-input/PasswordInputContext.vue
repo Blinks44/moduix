@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { usePasswordInputContext } from '@ark-ui/vue/password-input';
 import type { UsePasswordInputContext } from '@ark-ui/vue/password-input';
+import { usePasswordInputContext } from '@ark-ui/vue/password-input';
 import type { UnwrapRef } from 'vue';
 
 defineSlots<{ default: (context: UnwrapRef<UsePasswordInputContext>) => unknown }>();

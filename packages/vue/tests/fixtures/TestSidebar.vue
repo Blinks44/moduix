@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import { Sidebar, SidebarPanel, SidebarResizeTrigger, SidebarTrigger, SidebarInset } from '@/index';
 
 const rootRef = ref<ComponentPublicInstance>();

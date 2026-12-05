@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ColorPickerChannelInput as ArkColorPickerChannelInput } from '@ark-ui/vue/color-picker';
 import type { ColorPickerChannelInputProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerChannelInput as ArkColorPickerChannelInput } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ColorPicker.module.css';
 
 defineOptions({ inheritAttrs: false });

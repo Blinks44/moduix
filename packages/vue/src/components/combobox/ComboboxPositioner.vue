@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ComboboxPositioner as ArkComboboxPositioner } from '@ark-ui/vue/combobox';
 import type { ComboboxPositionerProps } from '@ark-ui/vue/combobox';
+import { ComboboxPositioner as ArkComboboxPositioner } from '@ark-ui/vue/combobox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 import styles from './Combobox.module.css';
 

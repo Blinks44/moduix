@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SliderMarkerGroup as ArkSliderMarkerGroup } from '@ark-ui/vue/slider';
 import type { SliderMarkerGroupProps } from '@ark-ui/vue/slider';
+import { SliderMarkerGroup as ArkSliderMarkerGroup } from '@ark-ui/vue/slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Slider.module.css';
 
 defineOptions({ inheritAttrs: false });

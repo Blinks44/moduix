@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TreeViewNodeCheckboxIndicator as ArkTreeViewNodeCheckboxIndicator } from '@ark-ui/vue/tree-view';
 import type { TreeViewNodeCheckboxIndicatorProps } from '@ark-ui/vue/tree-view';
+import { TreeViewNodeCheckboxIndicator as ArkTreeViewNodeCheckboxIndicator } from '@ark-ui/vue/tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon, IndeterminateIcon } from '@/lib/moduix/icons/ui';
 import styles from './TreeView.module.css';
 

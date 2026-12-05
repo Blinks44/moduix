@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PopoverPositioner as ArkPopoverPositioner } from '@ark-ui/vue/popover';
 import type { PopoverPositionerProps } from '@ark-ui/vue/popover';
+import { PopoverPositioner as ArkPopoverPositioner } from '@ark-ui/vue/popover';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 

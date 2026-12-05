@@ -16,8 +16,8 @@ import { scaleLinear } from '@tanstack/charts/scales/linear';
 import { scalePoint } from '@tanstack/charts/scales/point';
 import { tooltip } from '@tanstack/charts/tooltip';
 import { curveLinearClosed } from 'd3-shape';
-import { computed, defineComponent, h, ref } from 'vue';
 import type { VNodeChild } from 'vue';
+import { computed, defineComponent, h, ref } from 'vue';
 import { Button } from '@/components/button';
 import {
   Chart,

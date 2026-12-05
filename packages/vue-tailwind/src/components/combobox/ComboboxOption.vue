@@ -1,8 +1,8 @@
 <script lang="ts">
 import type { CollectionItem } from '@ark-ui/vue/collection';
 import type { ComboboxItemProps } from '@ark-ui/vue/combobox';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export interface Props<T extends CollectionItem>
   extends /* @vue-ignore */ Omit<ComboboxItemProps, 'asChild' | 'children'> {

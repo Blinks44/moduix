@@ -1,13 +1,13 @@
+import type {
+  AngleSliderRootProps,
+  UseAngleSliderProps,
+  UseAngleSliderReturn,
+} from '@ark-ui/vue/angle-slider';
 import {
   AngleSliderContext,
   AngleSliderHiddenInput,
   useAngleSlider,
   useAngleSliderContext,
-} from '@ark-ui/vue/angle-slider';
-import type {
-  AngleSliderRootProps,
-  UseAngleSliderProps,
-  UseAngleSliderReturn,
 } from '@ark-ui/vue/angle-slider';
 import AngleSlider from './AngleSlider.vue';
 import AngleSliderControl from './AngleSliderControl.vue';

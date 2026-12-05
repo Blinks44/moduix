@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ClipboardRootProvider as ArkClipboardRootProvider } from '@ark-ui/vue/clipboard';
 import type { ClipboardRootProviderProps } from '@ark-ui/vue/clipboard';
-import { useAttrs } from 'vue';
+import { ClipboardRootProvider as ArkClipboardRootProvider } from '@ark-ui/vue/clipboard';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 import { parseDate } from '@ark-ui/vue/date-picker';
 import { today } from '@internationalized/date';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Button } from '@/components/button';
 import {
   DatePicker,

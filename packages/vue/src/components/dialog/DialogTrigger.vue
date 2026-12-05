@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DialogTrigger as ArkDialogTrigger } from '@ark-ui/vue/dialog';
 import type { DialogTriggerProps } from '@ark-ui/vue/dialog';
-import { useAttrs } from 'vue';
+import { DialogTrigger as ArkDialogTrigger } from '@ark-ui/vue/dialog';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

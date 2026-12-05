@@ -6,8 +6,8 @@ import {
   RadioGroupRoot as ArkRadioGroup,
 } from '@ark-ui/vue/radio-group';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent } from 'vue';
 import {
   Checkbox,
   CheckboxControl,

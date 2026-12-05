@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { DialogRootProvider as ArkDialogRootProvider } from '@ark-ui/vue/dialog';
 import type { DialogRootProviderEmits, DialogRootProviderProps } from '@ark-ui/vue/dialog';
+import { DialogRootProvider as ArkDialogRootProvider } from '@ark-ui/vue/dialog';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SignaturePadLabel as ArkSignaturePadLabel } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadLabelProps } from '@ark-ui/vue/signature-pad';
-import { useAttrs } from 'vue';
+import { SignaturePadLabel as ArkSignaturePadLabel } from '@ark-ui/vue/signature-pad';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

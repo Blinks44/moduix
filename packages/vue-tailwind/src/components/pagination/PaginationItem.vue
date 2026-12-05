@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PaginationItem as ArkPaginationItem } from '@ark-ui/vue/pagination';
 import type { PaginationItemProps } from '@ark-ui/vue/pagination';
-import { useAttrs } from 'vue';
+import { PaginationItem as ArkPaginationItem } from '@ark-ui/vue/pagination';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToggleIndicator as ArkToggleIndicator } from '@ark-ui/vue/toggle';
 import type { ToggleIndicatorProps } from '@ark-ui/vue/toggle';
+import { ToggleIndicator as ArkToggleIndicator } from '@ark-ui/vue/toggle';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toggle.module.css';
 
 defineOptions({ inheritAttrs: false });

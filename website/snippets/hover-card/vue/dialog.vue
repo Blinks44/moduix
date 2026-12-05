@@ -17,8 +17,8 @@ import {
   HoverCardTrigger,
 } from '@moduix/vue/hover-card';
 import { Stack } from '@moduix/vue/stack';
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import styles from '@/components/examples/hover-card/hover-card-dialog.module.css';
 
 const titleRef = ref<ComponentPublicInstance | null>(null);

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { Field, FieldLabel } from '@moduix/vue/field';
 import { InputGroup, InputGroupClearTrigger, InputGroupInput } from '@moduix/vue/input-group';
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import styles from '@/components/examples/input-group/input-group-clear-trigger.module.css';
 
 const query = ref('moduix');

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TimerControl as ArkTimerControl } from '@ark-ui/vue/timer';
 import type { TimerControlProps } from '@ark-ui/vue/timer';
+import { TimerControl as ArkTimerControl } from '@ark-ui/vue/timer';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Timer.module.css';
 
 defineOptions({ inheritAttrs: false });

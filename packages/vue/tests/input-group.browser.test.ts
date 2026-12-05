@@ -2,8 +2,8 @@ import { page } from '@rstest/browser';
 import { expect, test, rs } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, nextTick, ref } from 'vue';
 import {
   Field,
   FieldLabel,

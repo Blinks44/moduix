@@ -1,5 +1,5 @@
-import { For, createSignal } from 'solid-js';
 import type { JSX } from 'solid-js';
+import { For, createSignal } from 'solid-js';
 import type { Meta, StoryObj } from 'storybook-solidjs-vite';
 import { Button } from '@/components/button/Button';
 import {

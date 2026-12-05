@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PopoverContent as ArkPopoverContent } from '@ark-ui/vue/popover';
 import type { PopoverContentProps } from '@ark-ui/vue/popover';
+import { PopoverContent as ArkPopoverContent } from '@ark-ui/vue/popover';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Popover.module.css';
 
 defineOptions({ inheritAttrs: false });

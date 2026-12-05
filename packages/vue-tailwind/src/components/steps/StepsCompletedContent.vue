@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { StepsCompletedContent as ArkStepsCompletedContent } from '@ark-ui/vue/steps';
 import type { StepsCompletedContentProps } from '@ark-ui/vue/steps';
-import { useAttrs } from 'vue';
+import { StepsCompletedContent as ArkStepsCompletedContent } from '@ark-ui/vue/steps';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

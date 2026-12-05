@@ -1,11 +1,11 @@
 <script setup lang="ts">
+import type { PaginationItemLabelDetails } from '@moduix/vue/pagination';
 import {
   Pagination,
   PaginationItems,
   PaginationNextTrigger,
   PaginationPrevTrigger,
 } from '@moduix/vue/pagination';
-import type { PaginationItemLabelDetails } from '@moduix/vue/pagination';
 
 const translations = {
   nextTriggerLabel: 'Next page',

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent } from 'vue';
 import { Image, ImageSource } from '@/components/image';
 
 const mountainImage = 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4';

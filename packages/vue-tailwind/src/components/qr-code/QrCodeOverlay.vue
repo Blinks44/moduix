@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { QrCodeOverlay as ArkQrCodeOverlay } from '@ark-ui/vue/qr-code';
 import type { QrCodeOverlayProps } from '@ark-ui/vue/qr-code';
-import { useAttrs } from 'vue';
+import { QrCodeOverlay as ArkQrCodeOverlay } from '@ark-ui/vue/qr-code';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

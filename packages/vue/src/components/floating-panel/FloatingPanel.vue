@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { FloatingPanelRoot as ArkFloatingPanelRoot } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelRootEmits, FloatingPanelRootProps } from '@ark-ui/vue/floating-panel';
+import { FloatingPanelRoot as ArkFloatingPanelRoot } from '@ark-ui/vue/floating-panel';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

@@ -1,7 +1,7 @@
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import { Heading } from '@/index';
 
 test('preserves h1 defaults, refs, and owned hooks when consumer props conflict', () => {

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DialogTitle as ArkDialogTitle } from '@ark-ui/vue/dialog';
 import type { DialogTitleProps } from '@ark-ui/vue/dialog';
+import { DialogTitle as ArkDialogTitle } from '@ark-ui/vue/dialog';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './CommandPalette.module.css';
 
 defineOptions({ inheritAttrs: false });

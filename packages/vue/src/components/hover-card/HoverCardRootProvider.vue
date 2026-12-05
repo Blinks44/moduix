@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { HoverCardRootProvider as ArkHoverCardRootProvider } from '@ark-ui/vue/hover-card';
 import type {
   HoverCardRootProviderEmits,
   HoverCardRootProviderProps,
 } from '@ark-ui/vue/hover-card';
+import { HoverCardRootProvider as ArkHoverCardRootProvider } from '@ark-ui/vue/hover-card';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

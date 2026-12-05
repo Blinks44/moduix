@@ -2,8 +2,9 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, h, nextTick, ref, shallowRef } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, defineComponent, h, nextTick, ref, shallowRef } from 'vue';
+import type { TimerItemProps } from '@/index';
 import {
   Timer,
   TimerActionTrigger,
@@ -17,7 +18,6 @@ import {
   useTimer,
   useTimerContext,
 } from '@/index';
-import type { TimerItemProps } from '@/index';
 import SsrTimer from './fixtures/SsrTimer.vue';
 
 const timerComponents = {

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { FloatingPanelPositioner as ArkFloatingPanelPositioner } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelPositionerProps } from '@ark-ui/vue/floating-panel';
+import { FloatingPanelPositioner as ArkFloatingPanelPositioner } from '@ark-ui/vue/floating-panel';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { useAttrs } from 'vue';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';

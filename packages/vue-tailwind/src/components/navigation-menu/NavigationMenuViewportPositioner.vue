@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NavigationMenuViewportPositioner as ArkNavigationMenuViewportPositioner } from '@ark-ui/vue/navigation-menu';
 import type { NavigationMenuViewportPositionerProps } from '@ark-ui/vue/navigation-menu';
-import { useAttrs } from 'vue';
+import { NavigationMenuViewportPositioner as ArkNavigationMenuViewportPositioner } from '@ark-ui/vue/navigation-menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

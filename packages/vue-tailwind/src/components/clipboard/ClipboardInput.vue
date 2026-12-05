@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ClipboardInput as ArkClipboardInput } from '@ark-ui/vue/clipboard';
 import type { ClipboardInputProps } from '@ark-ui/vue/clipboard';
-import { useAttrs } from 'vue';
+import { ClipboardInput as ArkClipboardInput } from '@ark-ui/vue/clipboard';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

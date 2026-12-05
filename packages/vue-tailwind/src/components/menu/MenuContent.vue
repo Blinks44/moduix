@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuContent as ArkMenuContent } from '@ark-ui/vue/menu';
 import type { MenuContentProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuContent as ArkMenuContent } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { menuContentVariants } from './Menu.variants';
 

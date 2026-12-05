@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { StepsContent as ArkStepsContent } from '@ark-ui/vue/steps';
 import type { StepsContentProps } from '@ark-ui/vue/steps';
+import { StepsContent as ArkStepsContent } from '@ark-ui/vue/steps';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Steps.module.css';
 
 defineOptions({ inheritAttrs: false });

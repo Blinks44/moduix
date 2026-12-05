@@ -1,7 +1,7 @@
 <script lang="ts">
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export type BreadcrumbsPathLink = {
   href: string;

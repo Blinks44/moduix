@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FloatingPanelCloseTrigger as ArkFloatingPanelCloseTrigger } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelCloseTriggerProps } from '@ark-ui/vue/floating-panel';
-import { useAttrs } from 'vue';
+import { FloatingPanelCloseTrigger as ArkFloatingPanelCloseTrigger } from '@ark-ui/vue/floating-panel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { cn } from '@/lib/moduix/cn';
 import CloseButton from '../close-button/CloseButton.vue';

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PasswordInputInput as ArkPasswordInputInput } from '@ark-ui/vue/password-input';
 import type { PasswordInputInputProps } from '@ark-ui/vue/password-input';
+import { PasswordInputInput as ArkPasswordInputInput } from '@ark-ui/vue/password-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './PasswordInput.module.css';
 
 defineOptions({ inheritAttrs: false });

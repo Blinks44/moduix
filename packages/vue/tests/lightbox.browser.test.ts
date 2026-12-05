@@ -2,9 +2,10 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, mergeProps, ref, shallowRef } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, defineComponent, mergeProps, ref, shallowRef } from 'vue';
 import { resolveRootNode } from '@/components/lightbox/lightbox-bind';
+import type { LightboxImageSelectDetails } from '@/index';
 import {
   Lightbox,
   LightboxBackdrop,
@@ -25,7 +26,6 @@ import {
   useLightbox,
   useLightboxContext,
 } from '@/index';
-import type { LightboxImageSelectDetails } from '@/index';
 import SsrLightbox from './fixtures/SsrLightbox.vue';
 
 const lightboxComponents = {

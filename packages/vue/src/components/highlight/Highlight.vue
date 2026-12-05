@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { Highlight as ArkHighlight } from '@ark-ui/vue/highlight';
 import type { HighlightProps as ArkHighlightProps } from '@ark-ui/vue/highlight';
+import { Highlight as ArkHighlight } from '@ark-ui/vue/highlight';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Highlight.module.css';
 
 defineOptions({ inheritAttrs: false });

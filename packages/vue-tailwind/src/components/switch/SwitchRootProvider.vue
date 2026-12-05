@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SwitchRootProvider as ArkSwitchRootProvider } from '@ark-ui/vue/switch';
 import type { SwitchRootProviderProps as ArkSwitchRootProviderProps } from '@ark-ui/vue/switch';
-import { useAttrs } from 'vue';
+import { SwitchRootProvider as ArkSwitchRootProvider } from '@ark-ui/vue/switch';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { SwitchSize } from './Switch.vue';
 

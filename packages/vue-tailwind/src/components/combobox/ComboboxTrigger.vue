@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ComboboxTrigger as ArkComboboxTrigger } from '@ark-ui/vue/combobox';
 import type { ComboboxTriggerProps } from '@ark-ui/vue/combobox';
-import { useAttrs } from 'vue';
+import { ComboboxTrigger as ArkComboboxTrigger } from '@ark-ui/vue/combobox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronUpDownIcon } from '@/lib/moduix/icons/ui';
 

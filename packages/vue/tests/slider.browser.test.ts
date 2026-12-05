@@ -3,8 +3,8 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, defineComponent, nextTick, ref } from 'vue';
 import {
   Slider,
   SliderContext,

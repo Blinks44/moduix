@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ImageCropperRootProvider as ArkImageCropperRootProvider } from '@ark-ui/vue/image-cropper';
 import type { ImageCropperRootProviderProps } from '@ark-ui/vue/image-cropper';
-import { useAttrs } from 'vue';
+import { ImageCropperRootProvider as ArkImageCropperRootProvider } from '@ark-ui/vue/image-cropper';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

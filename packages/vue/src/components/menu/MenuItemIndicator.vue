@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuItemIndicator as ArkMenuItemIndicator } from '@ark-ui/vue/menu';
 import type { MenuItemIndicatorProps } from '@ark-ui/vue/menu';
+import { MenuItemIndicator as ArkMenuItemIndicator } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Menu.module.css';
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AccordionRoot as ArkAccordionRoot } from '@ark-ui/vue/accordion';
 import type { AccordionRootEmits, AccordionRootProps } from '@ark-ui/vue/accordion';
-import { useAttrs } from 'vue';
+import { AccordionRoot as ArkAccordionRoot } from '@ark-ui/vue/accordion';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

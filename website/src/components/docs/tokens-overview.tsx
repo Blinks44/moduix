@@ -1,6 +1,6 @@
 import { useI18n } from '@rspress/core/runtime';
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import styles from './tokens-overview.module.css';
 
 type ColorToken = {

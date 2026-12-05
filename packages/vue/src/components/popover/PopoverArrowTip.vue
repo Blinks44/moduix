@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PopoverArrowTip as ArkPopoverArrowTip } from '@ark-ui/vue/popover';
 import type { PopoverArrowTipProps } from '@ark-ui/vue/popover';
+import { PopoverArrowTip as ArkPopoverArrowTip } from '@ark-ui/vue/popover';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Popover.module.css';
 
 defineOptions({ inheritAttrs: false });

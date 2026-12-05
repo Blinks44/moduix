@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FloatingPanelStageTrigger as ArkFloatingPanelStageTrigger } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelStageTriggerProps } from '@ark-ui/vue/floating-panel';
-import { useAttrs } from 'vue';
+import { FloatingPanelStageTrigger as ArkFloatingPanelStageTrigger } from '@ark-ui/vue/floating-panel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { controlButtonClass, stageIcons } from './floating-panel.types';
 

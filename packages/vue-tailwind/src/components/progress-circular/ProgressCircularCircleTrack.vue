@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ProgressCircleTrack as ArkProgressCircleTrack } from '@ark-ui/vue/progress';
 import type { ProgressCircleTrackProps } from '@ark-ui/vue/progress';
-import { useAttrs } from 'vue';
+import { ProgressCircleTrack as ArkProgressCircleTrack } from '@ark-ui/vue/progress';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

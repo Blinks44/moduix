@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { QrCodePattern as ArkQrCodePattern } from '@ark-ui/vue/qr-code';
 import type { QrCodePatternProps } from '@ark-ui/vue/qr-code';
+import { QrCodePattern as ArkQrCodePattern } from '@ark-ui/vue/qr-code';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

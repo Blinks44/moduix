@@ -10,8 +10,8 @@
     DrawerTitle,
     DrawerTrigger,
   } from '@/components/ui/drawer';
-  import AppShellNavigation from './app-shell-navigation.svelte';
   import type { AppPage } from './app-shell-navigation.svelte';
+  import AppShellNavigation from './app-shell-navigation.svelte';
 
   let {
     page,

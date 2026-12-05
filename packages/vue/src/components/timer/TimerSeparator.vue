@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TimerSeparator as ArkTimerSeparator } from '@ark-ui/vue/timer';
 import type { TimerSeparatorProps } from '@ark-ui/vue/timer';
+import { TimerSeparator as ArkTimerSeparator } from '@ark-ui/vue/timer';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Timer.module.css';
 
 defineOptions({ inheritAttrs: false });

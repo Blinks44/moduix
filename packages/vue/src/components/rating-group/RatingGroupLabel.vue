@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { RatingGroupLabel as ArkRatingGroupLabel } from '@ark-ui/vue/rating-group';
 import type { RatingGroupLabelProps } from '@ark-ui/vue/rating-group';
+import { RatingGroupLabel as ArkRatingGroupLabel } from '@ark-ui/vue/rating-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './RatingGroup.module.css';
 
 defineOptions({ inheritAttrs: false });

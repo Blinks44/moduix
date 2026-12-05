@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CheckboxLabel as ArkCheckboxLabel } from '@ark-ui/vue/checkbox';
 import type { CheckboxLabelProps } from '@ark-ui/vue/checkbox';
+import { CheckboxLabel as ArkCheckboxLabel } from '@ark-ui/vue/checkbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Checkbox.module.css';
 
 defineOptions({ inheritAttrs: false });

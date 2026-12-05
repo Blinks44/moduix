@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TreeViewBranchTrigger as ArkTreeViewBranchTrigger } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchTriggerProps } from '@ark-ui/vue/tree-view';
+import { TreeViewBranchTrigger as ArkTreeViewBranchTrigger } from '@ark-ui/vue/tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 import styles from './TreeView.module.css';
 

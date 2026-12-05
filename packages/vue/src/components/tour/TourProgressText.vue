@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TourProgressText as ArkTourProgressText } from '@ark-ui/vue/tour';
 import type { TourProgressTextProps } from '@ark-ui/vue/tour';
+import { TourProgressText as ArkTourProgressText } from '@ark-ui/vue/tour';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tour.module.css';
 
 defineOptions({ inheritAttrs: false });

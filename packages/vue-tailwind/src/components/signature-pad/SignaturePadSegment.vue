@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SignaturePadSegment as ArkSignaturePadSegment } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadSegmentProps } from '@ark-ui/vue/signature-pad';
-import { useAttrs } from 'vue';
+import { SignaturePadSegment as ArkSignaturePadSegment } from '@ark-ui/vue/signature-pad';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

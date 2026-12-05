@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FileUploadLabel as ArkFileUploadLabel } from '@ark-ui/vue/file-upload';
 import type { FileUploadLabelProps } from '@ark-ui/vue/file-upload';
-import { useAttrs } from 'vue';
+import { FileUploadLabel as ArkFileUploadLabel } from '@ark-ui/vue/file-upload';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

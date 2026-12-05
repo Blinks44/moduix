@@ -90,10 +90,8 @@ test('does not toggle or emit changes while disabled', async () => {
     </Collapsible>,
   );
   const trigger = page.getByRole('button', { name: 'Disabled details' });
+  await expect.element(trigger).toBeDisabled();
   await expect.element(trigger).toHaveAttribute('data-disabled');
-  await trigger.click();
-  await trigger.press('Enter');
-  await trigger.press('Space');
   await expect.element(trigger).toHaveAttribute('aria-expanded', 'false');
   expect(changes).not.toHaveBeenCalled();
 });

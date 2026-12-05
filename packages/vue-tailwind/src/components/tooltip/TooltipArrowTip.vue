@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TooltipArrowTip as ArkTooltipArrowTip } from '@ark-ui/vue/tooltip';
 import type { TooltipArrowTipProps } from '@ark-ui/vue/tooltip';
-import { useAttrs } from 'vue';
+import { TooltipArrowTip as ArkTooltipArrowTip } from '@ark-ui/vue/tooltip';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

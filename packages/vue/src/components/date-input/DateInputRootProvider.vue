@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DateInputRootProvider as ArkDateInputRootProvider } from '@ark-ui/vue/date-input';
 import type { DateInputRootProviderProps } from '@ark-ui/vue/date-input';
+import { DateInputRootProvider as ArkDateInputRootProvider } from '@ark-ui/vue/date-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './DateInput.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -5,8 +5,8 @@ import type {
   SelectTriggerProps,
   SelectValueTextProps,
 } from '@ark-ui/vue/select';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export interface Props extends /* @vue-ignore */ Omit<SelectControlProps, 'asChild' | 'children'> {
   class?: HTMLAttributes['class'];

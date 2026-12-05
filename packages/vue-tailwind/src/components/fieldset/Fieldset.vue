@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldsetRoot as ArkFieldsetRoot } from '@ark-ui/vue/fieldset';
 import type { FieldsetRootProps } from '@ark-ui/vue/fieldset';
-import { useAttrs } from 'vue';
+import { FieldsetRoot as ArkFieldsetRoot } from '@ark-ui/vue/fieldset';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

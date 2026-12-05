@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { MarqueeViewport as ArkMarqueeViewport } from '@ark-ui/vue/marquee';
 import type { MarqueeViewportProps } from '@ark-ui/vue/marquee';
+import { MarqueeViewport as ArkMarqueeViewport } from '@ark-ui/vue/marquee';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

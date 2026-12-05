@@ -1,7 +1,7 @@
 import type { CreateToasterReturn, ToastPlacement } from '@ark-ui/vue/toast';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { PropType } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Button } from '@/components/button';
 import {
   Toast,

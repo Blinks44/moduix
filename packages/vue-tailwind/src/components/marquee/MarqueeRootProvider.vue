@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MarqueeRootProvider as ArkMarqueeRootProvider } from '@ark-ui/vue/marquee';
 import type { MarqueeRootProviderProps } from '@ark-ui/vue/marquee';
-import { useAttrs } from 'vue';
+import { MarqueeRootProvider as ArkMarqueeRootProvider } from '@ark-ui/vue/marquee';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

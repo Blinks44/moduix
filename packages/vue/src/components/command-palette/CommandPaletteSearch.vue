@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { ComboboxInputProps } from '@ark-ui/vue/combobox';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { SearchIcon } from '@/lib/moduix/icons/ui';
 import styles from './CommandPalette.module.css';

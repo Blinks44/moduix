@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TocItem as ArkTocItem } from '@ark-ui/vue/toc';
 import type { TocItemProps } from '@ark-ui/vue/toc';
+import { TocItem as ArkTocItem } from '@ark-ui/vue/toc';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toc.module.css';
 
 defineOptions({ inheritAttrs: false });

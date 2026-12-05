@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { CSSProperties } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   Pagination,
   PaginationContext,

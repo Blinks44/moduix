@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DatePickerWeekNumberHeaderCell as ArkDatePickerWeekNumberHeaderCell } from '@ark-ui/vue/date-picker';
 import type { DatePickerWeekNumberHeaderCellProps } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerWeekNumberHeaderCell as ArkDatePickerWeekNumberHeaderCell } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { tableHeaderClass } from './DatePicker.variants';
 

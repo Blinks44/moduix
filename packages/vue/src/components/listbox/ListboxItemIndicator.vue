@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ListboxItemIndicator as ArkListboxItemIndicator } from '@ark-ui/vue/listbox';
 import type { ListboxItemIndicatorProps } from '@ark-ui/vue/listbox';
+import { ListboxItemIndicator as ArkListboxItemIndicator } from '@ark-ui/vue/listbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Listbox.module.css';
 

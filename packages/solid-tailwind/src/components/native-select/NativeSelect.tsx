@@ -1,5 +1,5 @@
-import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import type { FieldSelectProps } from '@ark-ui/solid/field';
+import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import type { JSX } from 'solid-js';
 import { onMount, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TocLink as ArkTocLink } from '@ark-ui/vue/toc';
 import type { TocLinkProps } from '@ark-ui/vue/toc';
+import { TocLink as ArkTocLink } from '@ark-ui/vue/toc';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toc.module.css';
 
 defineOptions({ inheritAttrs: false });

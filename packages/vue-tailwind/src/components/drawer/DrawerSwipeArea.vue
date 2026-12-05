@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DrawerSwipeArea as ArkDrawerSwipeArea } from '@ark-ui/vue/drawer';
 import type { DrawerSwipeAreaProps } from '@ark-ui/vue/drawer';
-import { useAttrs } from 'vue';
+import { DrawerSwipeArea as ArkDrawerSwipeArea } from '@ark-ui/vue/drawer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

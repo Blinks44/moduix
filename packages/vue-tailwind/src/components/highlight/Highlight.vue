@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { Highlight as ArkHighlight } from '@ark-ui/vue/highlight';
 import type { HighlightProps as ArkHighlightProps } from '@ark-ui/vue/highlight';
-import { useAttrs } from 'vue';
+import { Highlight as ArkHighlight } from '@ark-ui/vue/highlight';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

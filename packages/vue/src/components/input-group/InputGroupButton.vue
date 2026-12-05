@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
-import Button from '../button/Button.vue';
+import { computed, useAttrs } from 'vue';
 import type { Props as ButtonProps } from '../button/Button.vue';
+import Button from '../button/Button.vue';
 import { useInputGroupSize } from './context';
 import styles from './InputGroup.module.css';
 

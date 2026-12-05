@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ColorPickerChannelSliderTrack as ArkColorPickerChannelSliderTrack } from '@ark-ui/vue/color-picker';
 import type { ColorPickerChannelSliderTrackProps } from '@ark-ui/vue/color-picker';
-import { useAttrs } from 'vue';
+import { ColorPickerChannelSliderTrack as ArkColorPickerChannelSliderTrack } from '@ark-ui/vue/color-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

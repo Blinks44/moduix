@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToggleGroupRootProvider as ArkToggleGroupRootProvider } from '@ark-ui/vue/toggle-group';
 import type { ToggleGroupRootProviderProps as ArkToggleGroupRootProviderProps } from '@ark-ui/vue/toggle-group';
+import { ToggleGroupRootProvider as ArkToggleGroupRootProvider } from '@ark-ui/vue/toggle-group';
 import { clsx } from 'clsx';
-import { provide, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { provide, useAttrs } from 'vue';
 import type { ToggleSize, ToggleVariant } from '../toggle/Toggle.vue';
 import { ToggleGroupStyleContextKey, type ToggleGroupStyleContextValue } from './context';
 import styles from './ToggleGroup.module.css';

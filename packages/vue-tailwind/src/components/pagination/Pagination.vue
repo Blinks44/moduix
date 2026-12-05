@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PaginationRoot as ArkPaginationRoot } from '@ark-ui/vue/pagination';
 import type { PaginationRootEmits, PaginationRootProps } from '@ark-ui/vue/pagination';
-import { useAttrs } from 'vue';
+import { PaginationRoot as ArkPaginationRoot } from '@ark-ui/vue/pagination';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FileUploadItem as ArkFileUploadItem } from '@ark-ui/vue/file-upload';
 import type { FileUploadItemProps } from '@ark-ui/vue/file-upload';
+import { FileUploadItem as ArkFileUploadItem } from '@ark-ui/vue/file-upload';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './FileUpload.module.css';
 
 defineOptions({ inheritAttrs: false });

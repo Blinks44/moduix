@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { useEditableContext } from '@ark-ui/vue/editable';
 import type { EditableControlProps } from '@ark-ui/vue/editable';
-import { useAttrs } from 'vue';
+import { useEditableContext } from '@ark-ui/vue/editable';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import EditableCancelTrigger from './EditableCancelTrigger.vue';
 import EditableControl from './EditableControl.vue';
 import EditableEditTrigger from './EditableEditTrigger.vue';

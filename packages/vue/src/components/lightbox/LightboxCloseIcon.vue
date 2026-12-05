@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DialogCloseTrigger as ArkDialogCloseTrigger } from '@ark-ui/vue/dialog';
 import type { DialogCloseTriggerProps } from '@ark-ui/vue/dialog';
+import { DialogCloseTrigger as ArkDialogCloseTrigger } from '@ark-ui/vue/dialog';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import CloseButton from '../close-button/CloseButton.vue';
 import styles from './Lightbox.module.css';

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DrawerTrigger as ArkDrawerTrigger } from '@ark-ui/vue/drawer';
 import type { DrawerTriggerProps } from '@ark-ui/vue/drawer';
-import { useAttrs } from 'vue';
+import { DrawerTrigger as ArkDrawerTrigger } from '@ark-ui/vue/drawer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ListboxEmpty as ArkListboxEmpty } from '@ark-ui/vue/listbox';
 import type { ListboxEmptyProps } from '@ark-ui/vue/listbox';
+import { ListboxEmpty as ArkListboxEmpty } from '@ark-ui/vue/listbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Listbox.module.css';
 
 defineOptions({ inheritAttrs: false });

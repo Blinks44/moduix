@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TourArrow as ArkTourArrow } from '@ark-ui/vue/tour';
 import type { TourArrowProps } from '@ark-ui/vue/tour';
+import { TourArrow as ArkTourArrow } from '@ark-ui/vue/tour';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tour.module.css';
 import TourArrowTip from './TourArrowTip.vue';
 

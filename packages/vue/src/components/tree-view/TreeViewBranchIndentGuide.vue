@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TreeViewBranchIndentGuide as ArkTreeViewBranchIndentGuide } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchIndentGuideProps } from '@ark-ui/vue/tree-view';
+import { TreeViewBranchIndentGuide as ArkTreeViewBranchIndentGuide } from '@ark-ui/vue/tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './TreeView.module.css';
 
 defineOptions({ inheritAttrs: false });

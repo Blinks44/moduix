@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TreeViewLabel as ArkTreeViewLabel } from '@ark-ui/vue/tree-view';
 import type { TreeViewLabelProps } from '@ark-ui/vue/tree-view';
+import { TreeViewLabel as ArkTreeViewLabel } from '@ark-ui/vue/tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './TreeView.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuContextTrigger as ArkMenuContextTrigger } from '@ark-ui/vue/menu';
 import type { MenuContextTriggerProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuContextTrigger as ArkMenuContextTrigger } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

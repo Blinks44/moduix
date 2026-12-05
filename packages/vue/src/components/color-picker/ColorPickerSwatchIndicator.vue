@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ColorPickerSwatchIndicator as ArkColorPickerSwatchIndicator } from '@ark-ui/vue/color-picker';
 import type { ColorPickerSwatchIndicatorProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerSwatchIndicator as ArkColorPickerSwatchIndicator } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './ColorPicker.module.css';
 

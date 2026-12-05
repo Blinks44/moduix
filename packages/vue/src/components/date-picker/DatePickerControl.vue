@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DatePickerControl as ArkDatePickerControl } from '@ark-ui/vue/date-picker';
 import type { DatePickerControlProps } from '@ark-ui/vue/date-picker';
+import { DatePickerControl as ArkDatePickerControl } from '@ark-ui/vue/date-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './DatePicker.module.css';
 
 defineOptions({ inheritAttrs: false });

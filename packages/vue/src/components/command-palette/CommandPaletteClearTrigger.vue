@@ -1,12 +1,12 @@
 <script setup lang="ts">
+import type { ComboboxClearTriggerProps } from '@ark-ui/vue/combobox';
 import {
   ComboboxClearTrigger as ArkComboboxClearTrigger,
   useComboboxContext,
 } from '@ark-ui/vue/combobox';
-import type { ComboboxClearTriggerProps } from '@ark-ui/vue/combobox';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { CloseIcon } from '@/lib/moduix/icons/ui';
 import closeButtonStyles from '../close-button/CloseButton.module.css';

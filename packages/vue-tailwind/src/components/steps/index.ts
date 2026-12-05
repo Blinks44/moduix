@@ -1,3 +1,4 @@
+import type { Steps as ArkSteps } from '@ark-ui/vue/steps';
 import {
   StepsContext,
   StepsItemContext,
@@ -5,7 +6,6 @@ import {
   useStepsContext,
   useStepsItemContext,
 } from '@ark-ui/vue/steps';
-import type { Steps as ArkSteps } from '@ark-ui/vue/steps';
 import Steps from './Steps.vue';
 import StepsCompletedContent from './StepsCompletedContent.vue';
 import StepsContent from './StepsContent.vue';

@@ -1,7 +1,7 @@
 import { AlignCenter, AlignLeft, AlignRight, Bell, Star } from '@lucide/vue';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   ToggleGroup,
   ToggleGroupContext,

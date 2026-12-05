@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FileUploadItemDeleteTrigger as ArkFileUploadItemDeleteTrigger } from '@ark-ui/vue/file-upload';
 import type { FileUploadItemDeleteTriggerProps } from '@ark-ui/vue/file-upload';
-import { useAttrs } from 'vue';
+import { FileUploadItemDeleteTrigger as ArkFileUploadItemDeleteTrigger } from '@ark-ui/vue/file-upload';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { TrashIcon } from '@/lib/moduix/icons/ui';
 

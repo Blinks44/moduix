@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ComboboxList as ArkComboboxList } from '@ark-ui/vue/combobox';
 import type { ComboboxListProps } from '@ark-ui/vue/combobox';
-import { useAttrs } from 'vue';
+import { ComboboxList as ArkComboboxList } from '@ark-ui/vue/combobox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

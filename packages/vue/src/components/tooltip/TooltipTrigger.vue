@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TooltipTrigger as ArkTooltipTrigger } from '@ark-ui/vue/tooltip';
 import type { TooltipTriggerProps } from '@ark-ui/vue/tooltip';
+import { TooltipTrigger as ArkTooltipTrigger } from '@ark-ui/vue/tooltip';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tooltip.module.css';
 
 defineOptions({ inheritAttrs: false });

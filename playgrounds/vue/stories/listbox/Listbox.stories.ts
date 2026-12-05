@@ -1,12 +1,12 @@
+import type { ListCollection } from '@ark-ui/vue/collection';
 import {
   createGridCollection,
   createListCollection,
   useListCollection,
 } from '@ark-ui/vue/collection';
-import type { ListCollection } from '@ark-ui/vue/collection';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component, PropType } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   Listbox,
   ListboxClearTrigger,

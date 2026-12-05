@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
-import ComboboxContent from './ComboboxContent.vue';
+import { useAttrs } from 'vue';
 import type { Props as ComboboxContentProps } from './ComboboxContent.vue';
+import ComboboxContent from './ComboboxContent.vue';
 import ComboboxPositioner from './ComboboxPositioner.vue';
 
 defineOptions({ inheritAttrs: false });

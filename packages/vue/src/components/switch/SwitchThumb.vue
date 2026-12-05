@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SwitchThumb as ArkSwitchThumb } from '@ark-ui/vue/switch';
 import type { SwitchThumbProps as ArkSwitchThumbProps } from '@ark-ui/vue/switch';
+import { SwitchThumb as ArkSwitchThumb } from '@ark-ui/vue/switch';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Switch.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CarouselAutoplayIndicator as ArkCarouselAutoplayIndicator } from '@ark-ui/vue/carousel';
 import type { CarouselAutoplayIndicatorProps } from '@ark-ui/vue/carousel';
+import { CarouselAutoplayIndicator as ArkCarouselAutoplayIndicator } from '@ark-ui/vue/carousel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Carousel.module.css';
 
 defineOptions({ inheritAttrs: false });

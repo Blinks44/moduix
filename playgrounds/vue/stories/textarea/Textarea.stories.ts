@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Field, FieldErrorText, FieldHelperText, FieldLabel } from '@/components/field';
 import { Textarea } from '@/components/textarea';
 import styles from './Textarea.stories.module.css';

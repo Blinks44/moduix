@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { cn } from '@/lib/moduix/cn';
 import { CloseIcon } from '@/lib/moduix/icons/ui';
-import CloseButton from '../close-button/CloseButton.vue';
 import type { Props as CloseButtonProps } from '../close-button/CloseButton.vue';
+import CloseButton from '../close-button/CloseButton.vue';
 import { useInputGroupSize, type InputGroupSize } from './context';
 import { inputGroupClearTriggerClass } from './variants';
 

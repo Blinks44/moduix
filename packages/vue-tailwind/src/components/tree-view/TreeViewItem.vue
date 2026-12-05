@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewItem as ArkTreeViewItem } from '@ark-ui/vue/tree-view';
 import type { TreeViewItemProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewItem as ArkTreeViewItem } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { treeViewRowVariants } from './TreeView.variants';
 

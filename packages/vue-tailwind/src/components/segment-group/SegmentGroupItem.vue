@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SegmentGroupItem as ArkSegmentGroupItem } from '@ark-ui/vue/segment-group';
 import type { SegmentGroupItemProps } from '@ark-ui/vue/segment-group';
-import { useAttrs } from 'vue';
+import { SegmentGroupItem as ArkSegmentGroupItem } from '@ark-ui/vue/segment-group';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

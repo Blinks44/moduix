@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { EditablePreview as ArkEditablePreview } from '@ark-ui/vue/editable';
 import type { EditablePreviewProps } from '@ark-ui/vue/editable';
+import { EditablePreview as ArkEditablePreview } from '@ark-ui/vue/editable';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Editable.module.css';
 
 defineOptions({ inheritAttrs: false });

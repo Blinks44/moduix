@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { DialogContentProps } from '@ark-ui/vue/dialog';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import CommandPaletteBackdrop from './CommandPaletteBackdrop.vue';
 import CommandPaletteContent from './CommandPaletteContent.vue';
 import CommandPalettePositioner from './CommandPalettePositioner.vue';

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { QrCodeRootProvider as ArkQrCodeRootProvider } from '@ark-ui/vue/qr-code';
 import type { QrCodeRootProviderProps } from '@ark-ui/vue/qr-code';
+import { QrCodeRootProvider as ArkQrCodeRootProvider } from '@ark-ui/vue/qr-code';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './QrCode.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TimerActionTrigger as ArkTimerActionTrigger } from '@ark-ui/vue/timer';
 import type { TimerActionTriggerProps } from '@ark-ui/vue/timer';
-import { useAttrs } from 'vue';
+import { TimerActionTrigger as ArkTimerActionTrigger } from '@ark-ui/vue/timer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

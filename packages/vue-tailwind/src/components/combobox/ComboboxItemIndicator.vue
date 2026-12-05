@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ComboboxItemIndicator as ArkComboboxItemIndicator } from '@ark-ui/vue/combobox';
 import type { ComboboxItemIndicatorProps } from '@ark-ui/vue/combobox';
-import { useAttrs } from 'vue';
+import { ComboboxItemIndicator as ArkComboboxItemIndicator } from '@ark-ui/vue/combobox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 

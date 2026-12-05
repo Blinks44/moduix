@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { EditableSubmitTrigger as ArkEditableSubmitTrigger } from '@ark-ui/vue/editable';
 import type { EditableSubmitTriggerProps } from '@ark-ui/vue/editable';
+import { EditableSubmitTrigger as ArkEditableSubmitTrigger } from '@ark-ui/vue/editable';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Editable.module.css';
 

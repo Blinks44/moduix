@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DrawerGrabber as ArkDrawerGrabber } from '@ark-ui/vue/drawer';
 import type { DrawerGrabberProps } from '@ark-ui/vue/drawer';
+import { DrawerGrabber as ArkDrawerGrabber } from '@ark-ui/vue/drawer';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Drawer.module.css';
 
 defineOptions({ inheritAttrs: false });

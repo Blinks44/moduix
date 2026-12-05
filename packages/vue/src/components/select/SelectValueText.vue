@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SelectValueText as ArkSelectValueText } from '@ark-ui/vue/select';
 import type { SelectValueTextProps } from '@ark-ui/vue/select';
+import { SelectValueText as ArkSelectValueText } from '@ark-ui/vue/select';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Select.module.css';
 
 defineOptions({ inheritAttrs: false });

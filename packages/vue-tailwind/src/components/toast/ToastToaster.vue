@@ -1,7 +1,7 @@
 <script lang="ts">
 import type { ToasterBaseProps } from '@ark-ui/vue/toast';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 
 export interface Props
@@ -21,8 +21,8 @@ const VNodeOutlet = defineComponent((props: { value: VNodeChild }) => () => prop
 </script>
 
 <script setup lang="ts">
-import { Toaster as ArkToaster } from '@ark-ui/vue/toast';
 import type { ToastOptions } from '@ark-ui/vue/toast';
+import { Toaster as ArkToaster } from '@ark-ui/vue/toast';
 import { computed, toValue, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import Spinner from '../spinner/Spinner.vue';

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SwitchThumb as ArkSwitchThumb } from '@ark-ui/vue/switch';
 import type { SwitchThumbProps as ArkSwitchThumbProps } from '@ark-ui/vue/switch';
-import { useAttrs } from 'vue';
+import { SwitchThumb as ArkSwitchThumb } from '@ark-ui/vue/switch';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

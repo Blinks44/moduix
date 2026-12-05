@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ListboxItemGroupLabel as ArkListboxItemGroupLabel } from '@ark-ui/vue/listbox';
 import type { ListboxItemGroupLabelProps } from '@ark-ui/vue/listbox';
+import { ListboxItemGroupLabel as ArkListboxItemGroupLabel } from '@ark-ui/vue/listbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Listbox.module.css';
 
 defineOptions({ inheritAttrs: false });

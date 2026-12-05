@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ProgressRange as ArkProgressRange } from '@ark-ui/vue/progress';
 import type { ProgressRangeProps } from '@ark-ui/vue/progress';
+import { ProgressRange as ArkProgressRange } from '@ark-ui/vue/progress';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ProgressLinear.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SelectItemIndicator as ArkSelectItemIndicator } from '@ark-ui/vue/select';
 import type { SelectItemIndicatorProps } from '@ark-ui/vue/select';
+import { SelectItemIndicator as ArkSelectItemIndicator } from '@ark-ui/vue/select';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Select.module.css';
 

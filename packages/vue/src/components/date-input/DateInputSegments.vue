@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DateInputSegmentContext as ArkDateInputSegmentContext } from '@ark-ui/vue/date-input';
 import type { DateInputSegmentGroupProps } from '@ark-ui/vue/date-input';
-import { useAttrs } from 'vue';
+import { DateInputSegmentContext as ArkDateInputSegmentContext } from '@ark-ui/vue/date-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import DateInputSegment from './DateInputSegment.vue';
 import DateInputSegmentGroup from './DateInputSegmentGroup.vue';
 

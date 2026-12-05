@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { EditableRootProvider as ArkEditableRootProvider } from '@ark-ui/vue/editable';
 import type { EditableRootProviderProps } from '@ark-ui/vue/editable';
-import { useAttrs } from 'vue';
+import { EditableRootProvider as ArkEditableRootProvider } from '@ark-ui/vue/editable';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

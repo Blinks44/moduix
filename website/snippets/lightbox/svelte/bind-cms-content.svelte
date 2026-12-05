@@ -1,4 +1,5 @@
 <script lang="ts">
+  import type { LightboxImageSelectDetails } from '@moduix/svelte/lightbox';
   import {
     Lightbox,
     LightboxBackdrop,
@@ -8,7 +9,6 @@
     LightboxImage,
     LightboxPositioner,
   } from '@moduix/svelte/lightbox';
-  import type { LightboxImageSelectDetails } from '@moduix/svelte/lightbox';
   import styles from '@/components/examples/lightbox/lightbox-bind-cms-content.module.css';
 
   const images = [

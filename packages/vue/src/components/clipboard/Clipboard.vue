@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ClipboardRoot as ArkClipboardRoot } from '@ark-ui/vue/clipboard';
 import type { ClipboardCopyStatusDetails, ClipboardRootProps } from '@ark-ui/vue/clipboard';
+import { ClipboardRoot as ArkClipboardRoot } from '@ark-ui/vue/clipboard';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Clipboard.module.css';
 
 defineOptions({ inheritAttrs: false });

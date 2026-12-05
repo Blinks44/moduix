@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SelectContent as ArkSelectContent } from '@ark-ui/vue/select';
 import type { SelectContentProps } from '@ark-ui/vue/select';
-import { useAttrs } from 'vue';
+import { SelectContent as ArkSelectContent } from '@ark-ui/vue/select';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

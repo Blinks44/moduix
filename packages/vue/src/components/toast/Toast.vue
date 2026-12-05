@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToastRoot as ArkToastRoot } from '@ark-ui/vue/toast';
 import type { ToastRootProps } from '@ark-ui/vue/toast';
+import { ToastRoot as ArkToastRoot } from '@ark-ui/vue/toast';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toast.module.css';
 
 defineOptions({ inheritAttrs: false });

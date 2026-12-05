@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PaginationEllipsis as ArkPaginationEllipsis } from '@ark-ui/vue/pagination';
 import type { PaginationEllipsisProps } from '@ark-ui/vue/pagination';
-import { useAttrs } from 'vue';
+import { PaginationEllipsis as ArkPaginationEllipsis } from '@ark-ui/vue/pagination';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { EllipsisIcon } from '@/lib/moduix/icons/ui';
 

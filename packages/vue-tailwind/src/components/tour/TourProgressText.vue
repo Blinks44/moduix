@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TourProgressText as ArkTourProgressText } from '@ark-ui/vue/tour';
 import type { TourProgressTextProps } from '@ark-ui/vue/tour';
-import { useAttrs } from 'vue';
+import { TourProgressText as ArkTourProgressText } from '@ark-ui/vue/tour';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

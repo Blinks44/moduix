@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CollapsibleTrigger as ArkCollapsibleTrigger } from '@ark-ui/vue/collapsible';
 import type { CollapsibleTriggerProps } from '@ark-ui/vue/collapsible';
+import { CollapsibleTrigger as ArkCollapsibleTrigger } from '@ark-ui/vue/collapsible';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Collapsible.module.css';
 
 defineOptions({ inheritAttrs: false });

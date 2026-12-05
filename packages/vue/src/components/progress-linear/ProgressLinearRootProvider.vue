@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ProgressRootProvider as ArkProgressRootProvider } from '@ark-ui/vue/progress';
 import type { ProgressRootProviderProps } from '@ark-ui/vue/progress';
+import { ProgressRootProvider as ArkProgressRootProvider } from '@ark-ui/vue/progress';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ProgressLinear.module.css';
 
 defineOptions({ inheritAttrs: false });

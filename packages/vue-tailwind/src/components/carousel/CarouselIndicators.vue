@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { useCarouselContext } from '@ark-ui/vue/carousel';
 import type { CarouselIndicatorGroupProps } from '@ark-ui/vue/carousel';
-import { useAttrs } from 'vue';
+import { useCarouselContext } from '@ark-ui/vue/carousel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import CarouselIndicator from './CarouselIndicator.vue';
 import CarouselIndicatorGroup from './CarouselIndicatorGroup.vue';
 

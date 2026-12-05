@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { JsonTreeViewRootProvider as ArkJsonTreeViewRootProvider } from '@ark-ui/vue/json-tree-view';
 import type { JsonTreeViewRootProviderProps } from '@ark-ui/vue/json-tree-view';
+import { JsonTreeViewRootProvider as ArkJsonTreeViewRootProvider } from '@ark-ui/vue/json-tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './JsonTreeView.module.css';
 
 defineOptions({ inheritAttrs: false });

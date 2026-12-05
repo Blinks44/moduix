@@ -5,8 +5,8 @@ import type {
   DatePickerInputProps,
   DatePickerTriggerProps,
 } from '@ark-ui/vue/date-picker';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import DatePickerClearTrigger from './DatePickerClearTrigger.vue';
 import DatePickerControl from './DatePickerControl.vue';
 import DatePickerInput from './DatePickerInput.vue';

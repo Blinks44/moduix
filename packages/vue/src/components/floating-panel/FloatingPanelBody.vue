@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FloatingPanelBody as ArkFloatingPanelBody } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelBodyProps } from '@ark-ui/vue/floating-panel';
+import { FloatingPanelBody as ArkFloatingPanelBody } from '@ark-ui/vue/floating-panel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './FloatingPanel.module.css';
 
 defineOptions({ inheritAttrs: false });

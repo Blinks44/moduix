@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ProgressCircleTrack as ArkProgressCircleTrack } from '@ark-ui/vue/progress';
 import type { ProgressCircleTrackProps } from '@ark-ui/vue/progress';
+import { ProgressCircleTrack as ArkProgressCircleTrack } from '@ark-ui/vue/progress';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ProgressCircular.module.css';
 
 defineOptions({ inheritAttrs: false });

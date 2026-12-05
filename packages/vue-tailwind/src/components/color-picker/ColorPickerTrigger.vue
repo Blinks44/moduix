@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ColorPickerTrigger as ArkColorPickerTrigger } from '@ark-ui/vue/color-picker';
 import type { ColorPickerTriggerProps } from '@ark-ui/vue/color-picker';
-import { useAttrs } from 'vue';
+import { ColorPickerTrigger as ArkColorPickerTrigger } from '@ark-ui/vue/color-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import ColorPickerValueSwatch from './ColorPickerValueSwatch.vue';
 

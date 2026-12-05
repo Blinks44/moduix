@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TocRoot as ArkTocRoot } from '@ark-ui/vue/toc';
 import type { TocRootEmits, TocRootProps } from '@ark-ui/vue/toc';
+import { TocRoot as ArkTocRoot } from '@ark-ui/vue/toc';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toc.module.css';
 
 defineOptions({ inheritAttrs: false });

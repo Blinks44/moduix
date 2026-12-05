@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
-import SelectContent from './SelectContent.vue';
+import { useAttrs } from 'vue';
 import type { Props as SelectContentProps } from './SelectContent.vue';
+import SelectContent from './SelectContent.vue';
 import SelectPositioner from './SelectPositioner.vue';
 
 defineOptions({ inheritAttrs: false });

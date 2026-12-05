@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { RadioGroupItemText as ArkRadioGroupItemText } from '@ark-ui/vue/radio-group';
 import type { RadioGroupItemTextProps } from '@ark-ui/vue/radio-group';
-import { useAttrs } from 'vue';
+import { RadioGroupItemText as ArkRadioGroupItemText } from '@ark-ui/vue/radio-group';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

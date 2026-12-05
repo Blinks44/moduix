@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ImageCropper as ArkImageCropper } from '@ark-ui/vue/image-cropper';
 import type { ImageCropperSelectionProps } from '@ark-ui/vue/image-cropper';
-import { useAttrs } from 'vue';
+import { ImageCropper as ArkImageCropper } from '@ark-ui/vue/image-cropper';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import ImageCropperGrid from './ImageCropperGrid.vue';
 import ImageCropperHandle from './ImageCropperHandle.vue';
 import ImageCropperSelection from './ImageCropperSelection.vue';

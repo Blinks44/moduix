@@ -1,5 +1,5 @@
-import { For, createSignal } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { For, createSignal } from 'solid-js';
 import type { Meta, StoryObj } from 'storybook-solidjs-vite';
 import { Button } from '@/components/button';
 import { Field, FieldErrorText, FieldHelperText } from '@/components/field';

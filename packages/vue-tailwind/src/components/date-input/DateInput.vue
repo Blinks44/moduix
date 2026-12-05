@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DateInputRoot as ArkDateInputRoot } from '@ark-ui/vue/date-input';
 import type { DateInputRootEmits, DateInputRootProps } from '@ark-ui/vue/date-input';
-import { useAttrs } from 'vue';
+import { DateInputRoot as ArkDateInputRoot } from '@ark-ui/vue/date-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

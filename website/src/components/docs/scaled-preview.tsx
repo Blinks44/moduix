@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import styles from './scaled-preview.module.css';
 
 // Lays live content out at its natural width and scales it down to fit the frame, inert.

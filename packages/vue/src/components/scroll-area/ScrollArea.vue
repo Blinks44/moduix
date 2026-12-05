@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ScrollAreaRoot as ArkScrollAreaRoot } from '@ark-ui/vue/scroll-area';
 import type { ScrollAreaRootProps } from '@ark-ui/vue/scroll-area';
+import { ScrollAreaRoot as ArkScrollAreaRoot } from '@ark-ui/vue/scroll-area';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ScrollArea.module.css';
 
 defineOptions({ inheritAttrs: false });

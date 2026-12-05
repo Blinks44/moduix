@@ -1,6 +1,6 @@
 import { useFieldContext } from '@ark-ui/svelte/field';
-import { useSignaturePad as useSignaturePadPrimitive } from '@ark-ui/svelte/signature-pad';
 import type { UseSignaturePadProps } from '@ark-ui/svelte/signature-pad';
+import { useSignaturePad as useSignaturePadPrimitive } from '@ark-ui/svelte/signature-pad';
 import type { SignaturePadApi } from './context';
 
 type SignaturePadHookProps = UseSignaturePadProps | (() => UseSignaturePadProps) | undefined;

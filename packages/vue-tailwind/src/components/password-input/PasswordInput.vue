@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { PasswordInputRoot as ArkPasswordInputRoot } from '@ark-ui/vue/password-input';
 import type {
   PasswordInputRootProps,
   PasswordInputVisibilityChangeDetails,
 } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
+import { PasswordInputRoot as ArkPasswordInputRoot } from '@ark-ui/vue/password-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

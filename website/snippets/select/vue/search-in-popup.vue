@@ -10,8 +10,8 @@ import {
   SelectPositioner,
   createListCollection,
 } from '@moduix/vue/select';
-import { computed, nextTick, ref, watch } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { computed, nextTick, ref, watch } from 'vue';
 import styles from '@/components/examples/select/select-search-in-popup.module.css';
 
 const fruits = [

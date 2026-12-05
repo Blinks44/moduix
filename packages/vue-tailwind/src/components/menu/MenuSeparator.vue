@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuSeparator as ArkMenuSeparator } from '@ark-ui/vue/menu';
 import type { MenuSeparatorProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuSeparator as ArkMenuSeparator } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

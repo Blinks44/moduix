@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { QrCodeOverlay as ArkQrCodeOverlay } from '@ark-ui/vue/qr-code';
 import type { QrCodeOverlayProps } from '@ark-ui/vue/qr-code';
+import { QrCodeOverlay as ArkQrCodeOverlay } from '@ark-ui/vue/qr-code';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './QrCode.module.css';
 
 defineOptions({ inheritAttrs: false });

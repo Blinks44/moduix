@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SelectLabel as ArkSelectLabel } from '@ark-ui/vue/select';
 import type { SelectLabelProps } from '@ark-ui/vue/select';
-import { useAttrs } from 'vue';
+import { SelectLabel as ArkSelectLabel } from '@ark-ui/vue/select';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ScrollAreaThumb as ArkScrollAreaThumb } from '@ark-ui/vue/scroll-area';
 import type { ScrollAreaThumbProps } from '@ark-ui/vue/scroll-area';
+import { ScrollAreaThumb as ArkScrollAreaThumb } from '@ark-ui/vue/scroll-area';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ScrollArea.module.css';
 
 defineOptions({ inheritAttrs: false });

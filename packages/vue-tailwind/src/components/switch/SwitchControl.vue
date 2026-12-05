@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SwitchControl as ArkSwitchControl } from '@ark-ui/vue/switch';
 import type { SwitchControlProps as ArkSwitchControlProps } from '@ark-ui/vue/switch';
-import { useAttrs } from 'vue';
+import { SwitchControl as ArkSwitchControl } from '@ark-ui/vue/switch';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import SwitchThumb from './SwitchThumb.vue';
 

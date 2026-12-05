@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuCheckboxItem as ArkMenuCheckboxItem } from '@ark-ui/vue/menu';
 import type { MenuCheckboxItemProps, MenuCheckboxItemEmits } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuCheckboxItem as ArkMenuCheckboxItem } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { menuItemStyles } from './Menu.variants';
 

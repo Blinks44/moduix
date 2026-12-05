@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { cn } from '@/lib/moduix/cn';
 import CloseButton from '../close-button/CloseButton.vue';

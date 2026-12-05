@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PinInputRoot as ArkPinInputRoot } from '@ark-ui/vue/pin-input';
 import type { PinInputRootEmits, PinInputRootProps } from '@ark-ui/vue/pin-input';
-import { useAttrs } from 'vue';
+import { PinInputRoot as ArkPinInputRoot } from '@ark-ui/vue/pin-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

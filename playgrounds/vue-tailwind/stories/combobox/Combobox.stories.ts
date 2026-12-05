@@ -1,8 +1,8 @@
 import { createListCollection, useListCollection } from '@ark-ui/vue/collection';
 import { useFilter } from '@ark-ui/vue/locale';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { computed, defineComponent, onBeforeUnmount, ref, watch } from 'vue';
 import type { Component, PropType } from 'vue';
+import { computed, defineComponent, onBeforeUnmount, ref, watch } from 'vue';
 import {
   Combobox,
   ComboboxClearTrigger,

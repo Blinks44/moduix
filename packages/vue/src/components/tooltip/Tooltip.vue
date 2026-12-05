@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { TooltipRoot as ArkTooltipRoot } from '@ark-ui/vue/tooltip';
 import type { TooltipRootEmits, TooltipRootProps } from '@ark-ui/vue/tooltip';
+import { TooltipRoot as ArkTooltipRoot } from '@ark-ui/vue/tooltip';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

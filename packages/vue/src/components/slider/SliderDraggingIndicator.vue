@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SliderDraggingIndicator as ArkSliderDraggingIndicator } from '@ark-ui/vue/slider';
 import type { SliderDraggingIndicatorProps } from '@ark-ui/vue/slider';
+import { SliderDraggingIndicator as ArkSliderDraggingIndicator } from '@ark-ui/vue/slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Slider.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { CSSProperties, UnwrapRef } from 'vue';
+import { defineComponent, ref } from 'vue';
+import type { UseAvatarContext } from '@/components/avatar';
 import {
   Avatar,
   AvatarContext,
@@ -9,7 +10,6 @@ import {
   AvatarRootProvider,
   useAvatar,
 } from '@/components/avatar';
-import type { UseAvatarContext } from '@/components/avatar';
 import styles from './Avatar.stories.module.css';
 
 const meta = {

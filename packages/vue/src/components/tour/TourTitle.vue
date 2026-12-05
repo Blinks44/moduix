@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TourTitle as ArkTourTitle } from '@ark-ui/vue/tour';
 import type { TourTitleProps } from '@ark-ui/vue/tour';
+import { TourTitle as ArkTourTitle } from '@ark-ui/vue/tour';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tour.module.css';
 
 defineOptions({ inheritAttrs: false });

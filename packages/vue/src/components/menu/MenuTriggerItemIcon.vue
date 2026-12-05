@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 import styles from './Menu.module.css';
 

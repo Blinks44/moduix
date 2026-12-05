@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { HoverCardContent as ArkHoverCardContent } from '@ark-ui/vue/hover-card';
 import type { HoverCardContentProps } from '@ark-ui/vue/hover-card';
-import { useAttrs } from 'vue';
+import { HoverCardContent as ArkHoverCardContent } from '@ark-ui/vue/hover-card';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

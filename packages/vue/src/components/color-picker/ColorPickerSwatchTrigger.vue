@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ColorPickerSwatchTrigger as ArkColorPickerSwatchTrigger } from '@ark-ui/vue/color-picker';
 import type { ColorPickerSwatchTriggerProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerSwatchTrigger as ArkColorPickerSwatchTrigger } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ColorPicker.module.css';
 import ColorPickerSwatch from './ColorPickerSwatch.vue';
 import ColorPickerSwatchIndicator from './ColorPickerSwatchIndicator.vue';

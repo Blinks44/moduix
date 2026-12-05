@@ -1,8 +1,8 @@
 import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { nextTick, ref } from 'vue';
 import { CloseButton } from '@/index';
 
 test('respects stopImmediatePropagation from a consumer capture listener', async () => {

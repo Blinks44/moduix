@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PaginationLastTrigger as ArkPaginationLastTrigger } from '@ark-ui/vue/pagination';
 import type { PaginationLastTriggerProps } from '@ark-ui/vue/pagination';
-import { useAttrs } from 'vue';
+import { PaginationLastTrigger as ArkPaginationLastTrigger } from '@ark-ui/vue/pagination';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 

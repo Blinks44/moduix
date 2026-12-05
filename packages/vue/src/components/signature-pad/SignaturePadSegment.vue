@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SignaturePadSegment as ArkSignaturePadSegment } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadSegmentProps } from '@ark-ui/vue/signature-pad';
+import { SignaturePadSegment as ArkSignaturePadSegment } from '@ark-ui/vue/signature-pad';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './SignaturePad.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { TooltipContentProps } from '@ark-ui/vue/tooltip';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import TooltipContent from './TooltipContent.vue';
 import TooltipPositioner from './TooltipPositioner.vue';
 

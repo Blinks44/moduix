@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { UnpicSourceProps } from '@unpic/core';
 import { transformSourceProps } from '@unpic/core';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, SourceHTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 export interface Props
   extends

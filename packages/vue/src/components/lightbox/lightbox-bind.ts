@@ -1,5 +1,5 @@
-import { toValue } from 'vue';
 import type { Ref } from 'vue';
+import { toValue } from 'vue';
 
 export type LightboxImageSelectDetails = {
   alt?: string;

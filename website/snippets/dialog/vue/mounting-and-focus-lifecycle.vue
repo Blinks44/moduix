@@ -12,8 +12,8 @@ import {
 } from '@moduix/vue/dialog';
 import { Field, FieldLabel } from '@moduix/vue/field';
 import { Input } from '@moduix/vue/input';
-import { useTemplateRef } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { useTemplateRef } from 'vue';
 
 const input = useTemplateRef<ComponentPublicInstance>('input');
 const finalFocus = useTemplateRef<ComponentPublicInstance>('finalFocus');

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { JsonTreeViewRoot as ArkJsonTreeViewRoot } from '@ark-ui/vue/json-tree-view';
 import type { JsonTreeViewRootProps } from '@ark-ui/vue/json-tree-view';
-import { useAttrs } from 'vue';
+import { JsonTreeViewRoot as ArkJsonTreeViewRoot } from '@ark-ui/vue/json-tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { jsonTreeViewRootClass } from './JsonTreeView.variants';
 

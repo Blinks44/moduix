@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { useFieldContext } from '@ark-ui/vue/field';
-import { SignaturePadRoot as ArkSignaturePadRoot } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadRootEmits, SignaturePadRootProps } from '@ark-ui/vue/signature-pad';
+import { SignaturePadRoot as ArkSignaturePadRoot } from '@ark-ui/vue/signature-pad';
 import { clsx } from 'clsx';
-import { computed, provide, unref, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, provide, unref, useAttrs } from 'vue';
 import { signaturePadReadOnlyKey } from './context';
 import styles from './SignaturePad.module.css';
 

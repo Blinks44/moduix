@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ColorPickerTransparencyGrid as ArkColorPickerTransparencyGrid } from '@ark-ui/vue/color-picker';
 import type { ColorPickerTransparencyGridProps } from '@ark-ui/vue/color-picker';
-import { useAttrs } from 'vue';
+import { ColorPickerTransparencyGrid as ArkColorPickerTransparencyGrid } from '@ark-ui/vue/color-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

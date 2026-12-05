@@ -3,8 +3,8 @@ import type { UnpicImageProps } from '@unpic/core';
 import { transformProps } from '@unpic/core';
 import { transformBaseImageProps } from '@unpic/core/base';
 import { getProviderForUrl } from 'unpic';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, ImgHTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 type ImageTransformProps = UnpicImageProps<ImgHTMLAttributes> & {

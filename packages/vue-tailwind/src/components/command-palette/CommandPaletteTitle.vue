@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DialogTitle as ArkDialogTitle } from '@ark-ui/vue/dialog';
 import type { DialogTitleProps } from '@ark-ui/vue/dialog';
-import { useAttrs } from 'vue';
+import { DialogTitle as ArkDialogTitle } from '@ark-ui/vue/dialog';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

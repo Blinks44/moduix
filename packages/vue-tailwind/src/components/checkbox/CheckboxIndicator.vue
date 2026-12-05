@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { CheckboxIndicator as ArkCheckboxIndicator } from '@ark-ui/vue/checkbox';
 import type { CheckboxIndicatorProps } from '@ark-ui/vue/checkbox';
-import { useAttrs } from 'vue';
+import { CheckboxIndicator as ArkCheckboxIndicator } from '@ark-ui/vue/checkbox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { CheckIcon, IndeterminateIcon } from '@/lib/moduix/icons/ui';
 

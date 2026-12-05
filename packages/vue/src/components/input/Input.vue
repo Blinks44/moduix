@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { FieldInput as ArkFieldInput } from '@ark-ui/vue/field';
 import type { FieldInputProps } from '@ark-ui/vue/field';
+import { FieldInput as ArkFieldInput } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Input.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,10 +1,10 @@
 <script lang="ts">
+  import type { SignaturePadDrawEndDetails } from '@moduix/svelte/signature-pad';
   import {
     SignaturePad,
     SignaturePadCanvas,
     SignaturePadLabel,
   } from '@moduix/svelte/signature-pad';
-  import type { SignaturePadDrawEndDetails } from '@moduix/svelte/signature-pad';
   import { Stack } from '@moduix/svelte/stack';
   import styles from '@/components/examples/signature-pad/signature-pad-image-preview.module.css';
 

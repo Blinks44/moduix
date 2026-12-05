@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PasswordInputRootProvider as ArkPasswordInputRootProvider } from '@ark-ui/vue/password-input';
 import type { PasswordInputRootProviderProps } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
+import { PasswordInputRootProvider as ArkPasswordInputRootProvider } from '@ark-ui/vue/password-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { PasswordInputSize } from './PasswordInput.vue';
 

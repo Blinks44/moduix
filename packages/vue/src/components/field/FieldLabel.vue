@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FieldLabel as ArkFieldLabel } from '@ark-ui/vue/field';
 import type { FieldLabelProps as ArkFieldLabelProps } from '@ark-ui/vue/field';
+import { FieldLabel as ArkFieldLabel } from '@ark-ui/vue/field';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Field.module.css';
 
 defineOptions({ inheritAttrs: false });

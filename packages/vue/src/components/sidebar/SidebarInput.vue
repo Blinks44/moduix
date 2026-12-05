@@ -1,9 +1,9 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
-import Input from '../input/Input.vue';
+import { useAttrs } from 'vue';
 import type { Emits as InputEmits, Props as InputProps } from '../input/Input.vue';
+import Input from '../input/Input.vue';
 import styles from './Sidebar.module.css';
 
 defineOptions({ inheritAttrs: false });

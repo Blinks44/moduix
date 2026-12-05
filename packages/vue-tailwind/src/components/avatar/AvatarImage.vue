@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AvatarImage as ArkAvatarImage } from '@ark-ui/vue/avatar';
 import type { AvatarImageProps } from '@ark-ui/vue/avatar';
-import { useAttrs } from 'vue';
+import { AvatarImage as ArkAvatarImage } from '@ark-ui/vue/avatar';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -2,8 +2,8 @@ import type { TourStepDetails } from '@ark-ui/vue/tour';
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { defineComponent, nextTick, ref, shallowRef } from 'vue';
 import type { ComponentPublicInstance, HTMLAttributes } from 'vue';
+import { defineComponent, nextTick, ref, shallowRef } from 'vue';
 import {
   Tour,
   TourActionList,

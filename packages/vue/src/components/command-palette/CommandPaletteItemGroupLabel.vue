@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ComboboxItemGroupLabel as ArkComboboxItemGroupLabel } from '@ark-ui/vue/combobox';
 import type { ComboboxItemGroupLabelProps } from '@ark-ui/vue/combobox';
+import { ComboboxItemGroupLabel as ArkComboboxItemGroupLabel } from '@ark-ui/vue/combobox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './CommandPalette.module.css';
 
 defineOptions({ inheritAttrs: false });

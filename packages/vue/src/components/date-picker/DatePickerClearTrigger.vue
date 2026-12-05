@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DatePickerClearTrigger as ArkDatePickerClearTrigger } from '@ark-ui/vue/date-picker';
 import type { DatePickerClearTriggerProps } from '@ark-ui/vue/date-picker';
+import { DatePickerClearTrigger as ArkDatePickerClearTrigger } from '@ark-ui/vue/date-picker';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import CloseButton from '../close-button/CloseButton.vue';
 import styles from './DatePicker.module.css';
 

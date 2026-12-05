@@ -4,8 +4,8 @@ import {
   useTagsInputContext,
   useTagsInputItemContext,
 } from '@ark-ui/solid/tags-input';
-import { children, For, splitProps } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { children, For, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';
 import { CloseIcon } from '@/lib/moduix/icons/ui';
 import { CloseButton } from '../close-button';

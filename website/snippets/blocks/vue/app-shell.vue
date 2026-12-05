@@ -10,8 +10,8 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from '@/components/ui/drawer';
-import AppShellNavigation from './app-shell-navigation.vue';
 import type { AppPage } from './app-shell-navigation.vue';
+import AppShellNavigation from './app-shell-navigation.vue';
 import styles from './app-shell.module.css';
 
 withDefaults(defineProps<{ page: AppPage; workspace?: string }>(), { workspace: 'Acme Projects' });

@@ -1,7 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref, useAttrs } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref, useAttrs } from 'vue';
 import { Field, FieldErrorText, FieldHelperText } from '@/components/field';
+import type { SignaturePadDrawEndDetails } from '@/components/signature-pad';
 import {
   SignaturePad,
   SignaturePadCanvas,
@@ -15,7 +16,6 @@ import {
   SignaturePadSegment,
   useSignaturePad,
 } from '@/components/signature-pad';
-import type { SignaturePadDrawEndDetails } from '@/components/signature-pad';
 import { RotateCcwIcon } from '@/lib/moduix/icons/ui';
 
 const meta = {

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FileUploadRootProvider as ArkFileUploadRootProvider } from '@ark-ui/vue/file-upload';
 import type { FileUploadRootProviderProps } from '@ark-ui/vue/file-upload';
-import { useAttrs } from 'vue';
+import { FileUploadRootProvider as ArkFileUploadRootProvider } from '@ark-ui/vue/file-upload';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

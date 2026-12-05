@@ -1,7 +1,7 @@
 <script lang="ts">
 import type { TimerAreaProps, TimerItemProps } from '@ark-ui/vue/timer';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export interface Props extends /* @vue-ignore */ Omit<TimerAreaProps, 'asChild' | 'children'> {
   class?: HTMLAttributes['class'];

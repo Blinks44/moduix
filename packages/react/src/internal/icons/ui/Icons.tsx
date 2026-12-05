@@ -1,6 +1,6 @@
+import type { ComponentPropsWithoutRef } from 'react';
 /** Portions of this file are derived from Lucide Icons. See THIRD_PARTY_NOTICES.md. */
 import { forwardRef } from 'react';
-import type { ComponentPropsWithoutRef } from 'react';
 
 type IconProps = ComponentPropsWithoutRef<'svg'>;
 

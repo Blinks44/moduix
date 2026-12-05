@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TourActionTrigger as ArkTourActionTrigger } from '@ark-ui/vue/tour';
 import type { TourActionTriggerProps } from '@ark-ui/vue/tour';
-import { useAttrs } from 'vue';
+import { TourActionTrigger as ArkTourActionTrigger } from '@ark-ui/vue/tour';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

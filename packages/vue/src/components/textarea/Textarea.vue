@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { FieldTextarea as ArkFieldTextarea } from '@ark-ui/vue/field';
 import type { FieldTextareaProps } from '@ark-ui/vue/field';
+import { FieldTextarea as ArkFieldTextarea } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Textarea.module.css';
 
 defineOptions({ inheritAttrs: false });

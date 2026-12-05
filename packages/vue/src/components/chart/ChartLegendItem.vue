@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes, StyleValue } from 'vue';
+import { computed, useAttrs } from 'vue';
 import styles from './Chart.module.css';
 
 defineOptions({ inheritAttrs: false });

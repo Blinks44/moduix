@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { FieldInputProps } from '@ark-ui/vue/field';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import Input from '../input/Input.vue';
 import { useInputGroupSize, type InputGroupSize } from './context';
 import styles from './InputGroup.module.css';

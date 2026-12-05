@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SegmentGroupLabel as ArkSegmentGroupLabel } from '@ark-ui/vue/segment-group';
 import type { SegmentGroupLabelProps } from '@ark-ui/vue/segment-group';
-import { useAttrs } from 'vue';
+import { SegmentGroupLabel as ArkSegmentGroupLabel } from '@ark-ui/vue/segment-group';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

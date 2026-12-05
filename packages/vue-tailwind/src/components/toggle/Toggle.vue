@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ToggleRoot as ArkToggleRoot } from '@ark-ui/vue/toggle';
 import type { ToggleRootEmits, ToggleRootProps } from '@ark-ui/vue/toggle';
-import { useAttrs } from 'vue';
+import { ToggleRoot as ArkToggleRoot } from '@ark-ui/vue/toggle';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { toggleVariants } from './Toggle.variants';
 

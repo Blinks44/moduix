@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { RatingGroupRootProvider as ArkRatingGroupRootProvider } from '@ark-ui/vue/rating-group';
 import type { RatingGroupRootProviderProps as ArkRatingGroupRootProviderProps } from '@ark-ui/vue/rating-group';
+import { RatingGroupRootProvider as ArkRatingGroupRootProvider } from '@ark-ui/vue/rating-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './RatingGroup.module.css';
 import type { RatingGroupSize } from './RatingGroup.vue';
 

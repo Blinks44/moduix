@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TourBackdrop as ArkTourBackdrop } from '@ark-ui/vue/tour';
 import type { TourBackdropProps } from '@ark-ui/vue/tour';
+import { TourBackdrop as ArkTourBackdrop } from '@ark-ui/vue/tour';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 

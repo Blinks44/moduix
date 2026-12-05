@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { ark, type HTMLArkProps } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Popover.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DateInputSegmentGroup as ArkDateInputSegmentGroup } from '@ark-ui/vue/date-input';
 import type { DateInputSegmentGroupProps } from '@ark-ui/vue/date-input';
+import { DateInputSegmentGroup as ArkDateInputSegmentGroup } from '@ark-ui/vue/date-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './DateInput.module.css';
 
 defineOptions({ inheritAttrs: false });

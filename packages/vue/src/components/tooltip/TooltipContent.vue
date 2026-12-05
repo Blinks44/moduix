@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TooltipContent as ArkTooltipContent } from '@ark-ui/vue/tooltip';
 import type { TooltipContentProps } from '@ark-ui/vue/tooltip';
+import { TooltipContent as ArkTooltipContent } from '@ark-ui/vue/tooltip';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tooltip.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { ToggleGroupRoot as ArkToggleGroupRoot } from '@ark-ui/vue/toggle-group';
 import type {
   ToggleGroupRootEmits,
   ToggleGroupRootProps as ArkToggleGroupRootProps,
 } from '@ark-ui/vue/toggle-group';
-import { provide, useAttrs } from 'vue';
+import { ToggleGroupRoot as ArkToggleGroupRoot } from '@ark-ui/vue/toggle-group';
 import type { HTMLAttributes } from 'vue';
+import { provide, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { ToggleSize, ToggleVariant } from '../toggle/Toggle.vue';
 import { ToggleGroupStyleContextKey, type ToggleGroupStyleContextValue } from './context';

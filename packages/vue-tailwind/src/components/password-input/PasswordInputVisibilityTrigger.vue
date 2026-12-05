@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PasswordInputVisibilityTrigger as ArkPasswordInputVisibilityTrigger } from '@ark-ui/vue/password-input';
 import type { PasswordInputVisibilityTriggerProps } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
+import { PasswordInputVisibilityTrigger as ArkPasswordInputVisibilityTrigger } from '@ark-ui/vue/password-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

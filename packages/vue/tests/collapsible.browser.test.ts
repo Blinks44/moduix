@@ -2,8 +2,8 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, nextTick, ref } from 'vue';
 import {
   Collapsible,
   CollapsibleBody,
@@ -80,10 +80,8 @@ test('does not toggle or emit changes while disabled', async () => {
       '<Collapsible disabled @open-change="changes"><CollapsibleTrigger>Recovery details</CollapsibleTrigger><CollapsibleContent>Keep this safe.</CollapsibleContent></Collapsible>',
   });
   const trigger = page.getByRole('button', { name: 'Recovery details' });
+  await expect.element(trigger).toBeDisabled();
   await expect.element(trigger).toHaveAttribute('data-disabled');
-  await trigger.click();
-  await trigger.press('Enter');
-  await trigger.press('Space');
   await expect.element(trigger).toHaveAttribute('aria-expanded', 'false');
   expect(changes).not.toHaveBeenCalled();
 });

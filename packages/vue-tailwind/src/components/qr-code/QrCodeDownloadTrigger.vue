@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { QrCodeDownloadTrigger as ArkQrCodeDownloadTrigger } from '@ark-ui/vue/qr-code';
 import type { QrCodeDownloadTriggerProps } from '@ark-ui/vue/qr-code';
-import { useAttrs } from 'vue';
+import { QrCodeDownloadTrigger as ArkQrCodeDownloadTrigger } from '@ark-ui/vue/qr-code';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

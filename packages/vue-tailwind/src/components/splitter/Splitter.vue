@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SplitterRoot as ArkSplitterRoot } from '@ark-ui/vue/splitter';
 import type { SplitterRootEmits, SplitterRootProps } from '@ark-ui/vue/splitter';
-import { computed, useAttrs } from 'vue';
+import { SplitterRoot as ArkSplitterRoot } from '@ark-ui/vue/splitter';
 import type { HTMLAttributes, StyleValue } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

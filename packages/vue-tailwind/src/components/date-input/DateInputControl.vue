@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DateInputControl as ArkDateInputControl } from '@ark-ui/vue/date-input';
 import type { DateInputControlProps } from '@ark-ui/vue/date-input';
-import { useAttrs } from 'vue';
+import { DateInputControl as ArkDateInputControl } from '@ark-ui/vue/date-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

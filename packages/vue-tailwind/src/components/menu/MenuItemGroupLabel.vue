@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuItemGroupLabel as ArkMenuItemGroupLabel } from '@ark-ui/vue/menu';
 import type { MenuItemGroupLabelProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuItemGroupLabel as ArkMenuItemGroupLabel } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SignaturePadRootProvider as ArkSignaturePadRootProvider } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadRootProviderProps as ArkSignaturePadRootProviderProps } from '@ark-ui/vue/signature-pad';
-import { computed, provide, useAttrs } from 'vue';
+import { SignaturePadRootProvider as ArkSignaturePadRootProvider } from '@ark-ui/vue/signature-pad';
 import type { HTMLAttributes } from 'vue';
+import { computed, provide, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { signaturePadReadOnlyKey } from './context';
 

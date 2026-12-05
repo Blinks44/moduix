@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { RatingGroupItem as ArkRatingGroupItem } from '@ark-ui/vue/rating-group';
 import type { RatingGroupItemProps } from '@ark-ui/vue/rating-group';
+import { RatingGroupItem as ArkRatingGroupItem } from '@ark-ui/vue/rating-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './RatingGroup.module.css';
 
 defineOptions({ inheritAttrs: false });

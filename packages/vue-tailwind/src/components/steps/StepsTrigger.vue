@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { StepsTrigger as ArkStepsTrigger } from '@ark-ui/vue/steps';
 import type { StepsTriggerProps } from '@ark-ui/vue/steps';
-import { useAttrs } from 'vue';
+import { StepsTrigger as ArkStepsTrigger } from '@ark-ui/vue/steps';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

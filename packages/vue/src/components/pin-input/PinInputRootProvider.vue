@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PinInputRootProvider as ArkPinInputRootProvider } from '@ark-ui/vue/pin-input';
 import type { PinInputRootProviderProps } from '@ark-ui/vue/pin-input';
+import { PinInputRootProvider as ArkPinInputRootProvider } from '@ark-ui/vue/pin-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './PinInput.module.css';
 import type { PinInputSize } from './PinInput.vue';
 

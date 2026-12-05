@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DatePickerLabel as ArkDatePickerLabel } from '@ark-ui/vue/date-picker';
 import type { DatePickerLabelProps } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerLabel as ArkDatePickerLabel } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

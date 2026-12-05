@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ProgressRootProvider as ArkProgressRootProvider } from '@ark-ui/vue/progress';
 import type { ProgressRootProviderProps } from '@ark-ui/vue/progress';
-import { useAttrs } from 'vue';
+import { ProgressRootProvider as ArkProgressRootProvider } from '@ark-ui/vue/progress';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

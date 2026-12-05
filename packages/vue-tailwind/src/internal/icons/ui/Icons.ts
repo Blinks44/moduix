@@ -1,6 +1,6 @@
+import type { FunctionalComponent, SVGAttributes } from 'vue';
 /** Portions of this file are derived from Lucide Icons. See THIRD_PARTY_NOTICES.md. */
 import { h } from 'vue';
-import type { FunctionalComponent, SVGAttributes } from 'vue';
 
 type IconProps = SVGAttributes;
 

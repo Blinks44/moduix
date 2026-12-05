@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ColorPickerEyeDropperTrigger as ArkColorPickerEyeDropperTrigger } from '@ark-ui/vue/color-picker';
 import type { ColorPickerEyeDropperTriggerProps } from '@ark-ui/vue/color-picker';
-import { useAttrs } from 'vue';
+import { ColorPickerEyeDropperTrigger as ArkColorPickerEyeDropperTrigger } from '@ark-ui/vue/color-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { PipetteIcon } from '@/lib/moduix/icons/ui';
 

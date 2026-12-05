@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PopoverTitle as ArkPopoverTitle } from '@ark-ui/vue/popover';
 import type { PopoverTitleProps } from '@ark-ui/vue/popover';
-import { useAttrs } from 'vue';
+import { PopoverTitle as ArkPopoverTitle } from '@ark-ui/vue/popover';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

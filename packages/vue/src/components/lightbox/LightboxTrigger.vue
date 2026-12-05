@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DialogTrigger as ArkDialogTrigger } from '@ark-ui/vue/dialog';
 import type { DialogTriggerProps } from '@ark-ui/vue/dialog';
+import { DialogTrigger as ArkDialogTrigger } from '@ark-ui/vue/dialog';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Lightbox.module.css';
 
 defineOptions({ inheritAttrs: false });

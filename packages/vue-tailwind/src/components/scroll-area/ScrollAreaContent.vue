@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ScrollAreaContent as ArkScrollAreaContent } from '@ark-ui/vue/scroll-area';
 import type { ScrollAreaContentProps } from '@ark-ui/vue/scroll-area';
+import { ScrollAreaContent as ArkScrollAreaContent } from '@ark-ui/vue/scroll-area';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

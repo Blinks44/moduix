@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SwapRoot as ArkSwapRoot } from '@ark-ui/vue/swap';
 import type { SwapRootProps } from '@ark-ui/vue/swap';
+import { SwapRoot as ArkSwapRoot } from '@ark-ui/vue/swap';
 import { useAttrs, type HTMLAttributes } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 

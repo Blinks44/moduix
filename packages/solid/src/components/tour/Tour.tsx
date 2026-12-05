@@ -9,8 +9,8 @@ import {
   waitForPromise,
 } from '@ark-ui/solid/tour';
 import { clsx } from 'clsx';
-import { For, children, splitProps } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { For, children, splitProps } from 'solid-js';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import {
   OverlayPortal,
