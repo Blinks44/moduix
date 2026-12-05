@@ -335,3 +335,16 @@ test('hydrates stable hosts and ids and remains interactive', async () => {
     host.remove();
   }
 });
+
+test('measures initially open content on mount before the first close', async () => {
+  render(TestAccordion, { props: { collapsible: true } });
+
+  const content = screen
+    .getByText('First content')
+    .closest('[data-slot="accordion-item-content"]') as HTMLElement;
+
+  await expect
+    .poll(() => Number.parseFloat(content.style.getPropertyValue('--height')))
+    .toBeGreaterThan(0);
+  expect(content.getAttribute('data-state')).toBeNull();
+});

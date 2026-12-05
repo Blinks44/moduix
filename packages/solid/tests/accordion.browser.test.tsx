@@ -265,3 +265,16 @@ test('keeps provider and root and item context composition connected', async () 
     true,
   );
 });
+
+test('measures initially open content on mount before the first close', async () => {
+  render(() => <TestAccordion collapsible />);
+
+  const content = screen
+    .getByText('First content')
+    .closest('[data-slot="accordion-item-content"]') as HTMLElement;
+
+  await expect
+    .poll(() => Number.parseFloat(content.style.getPropertyValue('--height')))
+    .toBeGreaterThan(0);
+  expect(content.getAttribute('data-state')).toBeNull();
+});

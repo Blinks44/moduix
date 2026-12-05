@@ -6,11 +6,12 @@ import {
   useAccordionContext,
   useAccordionItemContext,
 } from '@ark-ui/react/accordion';
+import { useCollapsibleContext } from '@ark-ui/react/collapsible';
 import type { HTMLArkProps } from '@ark-ui/react/factory';
 import { ark } from '@ark-ui/react/factory';
 import { clsx } from 'clsx';
 import type { ComponentProps, ComponentRef } from 'react';
-import { forwardRef } from 'react';
+import { forwardRef, useEffect, useRef } from 'react';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 import styles from './Accordion.module.css';
 
@@ -90,6 +91,19 @@ const AccordionItemContent = forwardRef<
   ComponentRef<typeof AccordionPrimitive.ItemContent>,
   ComponentProps<typeof AccordionPrimitive.ItemContent>
 >(function AccordionItemContent({ className, ...props }, ref) {
+  const collapsible = useCollapsibleContext();
+  const didMeasure = useRef(false);
+
+  // Upstream workaround (@zag-js/collapsible): initially open panels keep --height/--width at 0
+  // until the first toggle, causing a 1-frame collapse on first close. Remove once fixed upstream.
+  useEffect(() => {
+    if (didMeasure.current) return;
+    didMeasure.current = true;
+    if (collapsible.open) {
+      collapsible.measureSize();
+    }
+  }, [collapsible]);
+
   return (
     <AccordionPrimitive.ItemContent
       ref={ref}

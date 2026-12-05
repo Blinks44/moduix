@@ -6,7 +6,7 @@ import {
 import type { HTMLArkProps } from '@ark-ui/solid/factory';
 import { ark } from '@ark-ui/solid/factory';
 import type { ComponentProps } from 'solid-js';
-import { children, splitProps } from 'solid-js';
+import { children, onMount, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 
@@ -71,6 +71,15 @@ function CollapsibleIndicator(props: ComponentProps<typeof CollapsiblePrimitive.
 
 function CollapsibleContent(props: ComponentProps<typeof CollapsiblePrimitive.Content>) {
   const [local, others] = splitProps(props, ['class']);
+  const collapsible = useCollapsibleContext();
+
+  // Upstream workaround (@zag-js/collapsible): initially open panels keep --height/--width at 0
+  // until the first toggle, causing a 1-frame collapse on first close. Remove once fixed upstream.
+  onMount(() => {
+    if (collapsible().open) {
+      collapsible().measureSize();
+    }
+  });
 
   return (
     <CollapsiblePrimitive.Content
