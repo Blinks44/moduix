@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PopoverCloseTrigger as ArkPopoverCloseTrigger } from '@ark-ui/vue/popover';
 import type { PopoverCloseTriggerProps } from '@ark-ui/vue/popover';
+import { PopoverCloseTrigger as ArkPopoverCloseTrigger } from '@ark-ui/vue/popover';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import CloseButton from '../close-button/CloseButton.vue';
 import styles from './Popover.module.css';

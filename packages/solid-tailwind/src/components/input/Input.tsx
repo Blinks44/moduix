@@ -1,5 +1,5 @@
-import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import type { FieldInputProps } from '@ark-ui/solid/field';
+import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import { cva } from 'class-variance-authority';
 import { splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';

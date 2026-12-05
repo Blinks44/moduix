@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FileUploadTrigger as ArkFileUploadTrigger } from '@ark-ui/vue/file-upload';
 import type { FileUploadTriggerProps } from '@ark-ui/vue/file-upload';
-import { useAttrs } from 'vue';
+import { FileUploadTrigger as ArkFileUploadTrigger } from '@ark-ui/vue/file-upload';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

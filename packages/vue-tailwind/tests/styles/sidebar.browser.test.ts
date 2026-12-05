@@ -1,8 +1,8 @@
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
-import { defineComponent } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent } from 'vue';
 import {
   Select,
   SelectIndicator,

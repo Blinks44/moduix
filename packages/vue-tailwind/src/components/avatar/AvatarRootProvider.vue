@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AvatarRootProvider as ArkAvatarRootProvider } from '@ark-ui/vue/avatar';
 import type { AvatarRootProviderProps } from '@ark-ui/vue/avatar';
-import { useAttrs } from 'vue';
+import { AvatarRootProvider as ArkAvatarRootProvider } from '@ark-ui/vue/avatar';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { avatarVariants } from './Avatar.variants';
 import type { AvatarSize } from './Avatar.vue';

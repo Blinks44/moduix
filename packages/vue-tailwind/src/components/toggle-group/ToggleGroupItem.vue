@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ToggleGroupItem as ArkToggleGroupItem } from '@ark-ui/vue/toggle-group';
 import type { ToggleGroupItemProps as ArkToggleGroupItemProps } from '@ark-ui/vue/toggle-group';
-import { computed, useAttrs } from 'vue';
+import { ToggleGroupItem as ArkToggleGroupItem } from '@ark-ui/vue/toggle-group';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { toggleVariants } from '../toggle/Toggle.variants';
 import type { ToggleSize, ToggleVariant } from '../toggle/Toggle.vue';

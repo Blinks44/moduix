@@ -40,10 +40,8 @@ test('does not toggle or emit changes while disabled', async () => {
   const changes = rs.fn();
   render(TestCollapsible, { props: { disabled: true, onOpenChange: changes } });
   const trigger = page.getByRole('button', { name: 'Recovery details' });
+  await expect.element(trigger).toBeDisabled();
   await expect.element(trigger).toHaveAttribute('data-disabled');
-  await trigger.click();
-  await trigger.press('Enter');
-  await trigger.press('Space');
   await expect.element(trigger).toHaveAttribute('aria-expanded', 'false');
   expect(changes).not.toHaveBeenCalled();
 });

@@ -1,5 +1,5 @@
-import { createToaster } from '@ark-ui/svelte/toast';
 import type { CreateToasterReturn, ToastOptions } from '@ark-ui/svelte/toast';
+import { createToaster } from '@ark-ui/svelte/toast';
 import type { Snippet } from 'svelte';
 
 export type ToastMessage = string | Snippet;

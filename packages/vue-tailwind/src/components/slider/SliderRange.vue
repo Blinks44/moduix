@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SliderRange as ArkSliderRange } from '@ark-ui/vue/slider';
 import type { SliderRangeProps } from '@ark-ui/vue/slider';
-import { useAttrs } from 'vue';
+import { SliderRange as ArkSliderRange } from '@ark-ui/vue/slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

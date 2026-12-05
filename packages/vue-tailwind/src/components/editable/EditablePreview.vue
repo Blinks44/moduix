@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { EditablePreview as ArkEditablePreview } from '@ark-ui/vue/editable';
 import type { EditablePreviewProps } from '@ark-ui/vue/editable';
-import { useAttrs } from 'vue';
+import { EditablePreview as ArkEditablePreview } from '@ark-ui/vue/editable';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

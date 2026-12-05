@@ -1,8 +1,9 @@
 import type { TourStepDetails } from '@ark-ui/vue/tour';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component, PropType } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Button } from '@/components/button';
+import type { UseTourReturn } from '@/components/tour';
 import {
   Tour,
   TourActionList,
@@ -20,7 +21,6 @@ import {
   useTour,
   waitForEvent,
 } from '@/components/tour';
-import type { UseTourReturn } from '@/components/tour';
 import styles from './Tour.stories.module.css';
 
 const meta = {

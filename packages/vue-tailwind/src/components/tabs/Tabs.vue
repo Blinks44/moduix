@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabsRoot as ArkTabsRoot } from '@ark-ui/vue/tabs';
 import type { TabsRootEmits, TabsRootProps } from '@ark-ui/vue/tabs';
+import { TabsRoot as ArkTabsRoot } from '@ark-ui/vue/tabs';
 import { cva } from 'class-variance-authority';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

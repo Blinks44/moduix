@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DialogCloseTrigger as ArkDialogCloseTrigger } from '@ark-ui/vue/dialog';
 import type { DialogCloseTriggerProps } from '@ark-ui/vue/dialog';
-import { useAttrs } from 'vue';
+import { DialogCloseTrigger as ArkDialogCloseTrigger } from '@ark-ui/vue/dialog';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { cn } from '@/lib/moduix/cn';
 import CloseButton from '../close-button/CloseButton.vue';

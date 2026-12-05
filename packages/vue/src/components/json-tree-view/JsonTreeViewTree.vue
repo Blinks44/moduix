@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { JsonTreeViewTree as ArkJsonTreeViewTree } from '@ark-ui/vue/json-tree-view';
 import type { JsonTreeViewTreeProps } from '@ark-ui/vue/json-tree-view';
+import { JsonTreeViewTree as ArkJsonTreeViewTree } from '@ark-ui/vue/json-tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 import styles from './JsonTreeView.module.css';
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
-import { useAttrs } from 'vue';
+import { ark } from '@ark-ui/vue/factory';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { useInputGroupSize, type InputGroupAddonAlign } from './context';
 import { inputGroupAddonVariants } from './variants';

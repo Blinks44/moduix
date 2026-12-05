@@ -1,8 +1,8 @@
 import type { UnpicImageProps, UnpicSourceProps } from '@unpic/core';
 import { transformProps, transformSourceProps } from '@unpic/core';
 import { transformBaseImageProps } from '@unpic/core/base';
-import { createMemo, splitProps } from 'solid-js';
 import type { JSX } from 'solid-js';
+import { createMemo, splitProps } from 'solid-js';
 import { getProviderForUrl } from 'unpic';
 import { cn } from '@/lib/moduix/cn';
 

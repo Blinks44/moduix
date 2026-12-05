@@ -1,13 +1,13 @@
 'use client';
 
 import { Portal } from '@ark-ui/react/portal';
+import type { CreateToasterReturn, ToastOptions } from '@ark-ui/react/toast';
 import {
   Toast as ToastPrimitive,
   Toaster as ToasterPrimitive,
   createToaster,
   useToastContext,
 } from '@ark-ui/react/toast';
-import type { CreateToasterReturn, ToastOptions } from '@ark-ui/react/toast';
 import type { ComponentProps, ComponentRef } from 'react';
 import { forwardRef } from 'react';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';

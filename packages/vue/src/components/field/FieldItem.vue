@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FieldItem as ArkFieldItem } from '@ark-ui/vue/field';
 import type { FieldItemProps as ArkFieldItemProps } from '@ark-ui/vue/field';
+import { FieldItem as ArkFieldItem } from '@ark-ui/vue/field';
 import { clsx } from 'clsx';
-import { ref, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { ref, useAttrs } from 'vue';
 import styles from './Field.module.css';
 
 defineOptions({ inheritAttrs: false });

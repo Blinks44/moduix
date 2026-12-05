@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes, StyleValue, SVGAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import styles from './Toc.module.css';
 
 defineOptions({ inheritAttrs: false });

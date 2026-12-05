@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { useDialogContext } from '@ark-ui/vue/dialog';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, ImgHTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Lightbox.module.css';
 
 defineOptions({ inheritAttrs: false });

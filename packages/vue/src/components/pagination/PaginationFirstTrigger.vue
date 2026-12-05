@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PaginationFirstTrigger as ArkPaginationFirstTrigger } from '@ark-ui/vue/pagination';
 import type { PaginationFirstTriggerProps } from '@ark-ui/vue/pagination';
+import { PaginationFirstTrigger as ArkPaginationFirstTrigger } from '@ark-ui/vue/pagination';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronLeftIcon } from '@/lib/moduix/icons/ui';
 import styles from './Pagination.module.css';
 

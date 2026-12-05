@@ -1,11 +1,11 @@
 <script lang="ts">
+  import type { PaginationItemLabelDetails } from '@moduix/svelte/pagination';
   import {
     Pagination,
     PaginationItems,
     PaginationNextTrigger,
     PaginationPrevTrigger,
   } from '@moduix/svelte/pagination';
-  import type { PaginationItemLabelDetails } from '@moduix/svelte/pagination';
 
   const translations = {
     nextTriggerLabel: 'Next page',

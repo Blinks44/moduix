@@ -34,13 +34,13 @@ import {
 import { usePinInput } from '@moduix/vue/pin-input';
 import { Popover, PopoverCloseIcon } from '@moduix/vue/popover';
 import { SelectContext, SelectRootProvider, SelectValueText, useSelect } from '@moduix/vue/select';
+import type { SignaturePadRootProviderProps } from '@moduix/vue/signature-pad';
 import {
   SignaturePadCanvas,
   SignaturePadClearTrigger,
   SignaturePadRootProvider,
   useSignaturePad,
 } from '@moduix/vue/signature-pad';
-import type { SignaturePadRootProviderProps } from '@moduix/vue/signature-pad';
 import { Spinner } from '@moduix/vue/spinner';
 import {
   Tour,

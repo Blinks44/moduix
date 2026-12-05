@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SliderControl as ArkSliderControl } from '@ark-ui/vue/slider';
 import type { SliderControlProps } from '@ark-ui/vue/slider';
+import { SliderControl as ArkSliderControl } from '@ark-ui/vue/slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Slider.module.css';
 
 defineOptions({ inheritAttrs: false });

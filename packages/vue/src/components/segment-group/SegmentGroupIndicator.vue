@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SegmentGroupIndicator as ArkSegmentGroupIndicator } from '@ark-ui/vue/segment-group';
 import type { SegmentGroupIndicatorProps } from '@ark-ui/vue/segment-group';
+import { SegmentGroupIndicator as ArkSegmentGroupIndicator } from '@ark-ui/vue/segment-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './SegmentGroup.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
-import { defineComponent, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   Dialog,
   DialogBackdrop,

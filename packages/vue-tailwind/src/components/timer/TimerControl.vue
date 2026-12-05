@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TimerControl as ArkTimerControl } from '@ark-ui/vue/timer';
 import type { TimerControlProps } from '@ark-ui/vue/timer';
-import { useAttrs } from 'vue';
+import { TimerControl as ArkTimerControl } from '@ark-ui/vue/timer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

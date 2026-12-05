@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TourCloseTrigger as ArkTourCloseTrigger } from '@ark-ui/vue/tour';
 import type { TourCloseTriggerProps } from '@ark-ui/vue/tour';
-import { useAttrs } from 'vue';
+import { TourCloseTrigger as ArkTourCloseTrigger } from '@ark-ui/vue/tour';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TocList as ArkTocList } from '@ark-ui/vue/toc';
 import type { TocListProps } from '@ark-ui/vue/toc';
-import { useAttrs } from 'vue';
+import { TocList as ArkTocList } from '@ark-ui/vue/toc';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

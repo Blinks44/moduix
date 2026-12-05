@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FloatingPanelTrigger as ArkFloatingPanelTrigger } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelTriggerProps } from '@ark-ui/vue/floating-panel';
-import { useAttrs } from 'vue';
+import { FloatingPanelTrigger as ArkFloatingPanelTrigger } from '@ark-ui/vue/floating-panel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PasswordInputControl as ArkPasswordInputControl } from '@ark-ui/vue/password-input';
 import type { PasswordInputControlProps } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
+import { PasswordInputControl as ArkPasswordInputControl } from '@ark-ui/vue/password-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

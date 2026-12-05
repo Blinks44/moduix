@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { PopoverRootProvider as ArkPopoverRootProvider } from '@ark-ui/vue/popover';
 import type { PopoverRootProviderEmits, PopoverRootProviderProps } from '@ark-ui/vue/popover';
+import { PopoverRootProvider as ArkPopoverRootProvider } from '@ark-ui/vue/popover';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

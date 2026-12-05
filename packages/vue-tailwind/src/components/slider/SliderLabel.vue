@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SliderLabel as ArkSliderLabel } from '@ark-ui/vue/slider';
 import type { SliderLabelProps } from '@ark-ui/vue/slider';
-import { useAttrs } from 'vue';
+import { SliderLabel as ArkSliderLabel } from '@ark-ui/vue/slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

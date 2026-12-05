@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FieldsetRootProvider as ArkFieldsetRootProvider } from '@ark-ui/vue/fieldset';
 import type { FieldsetRootProviderProps } from '@ark-ui/vue/fieldset';
+import { FieldsetRootProvider as ArkFieldsetRootProvider } from '@ark-ui/vue/fieldset';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Fieldset.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CollapsibleIndicator as ArkCollapsibleIndicator } from '@ark-ui/vue/collapsible';
 import type { CollapsibleIndicatorProps } from '@ark-ui/vue/collapsible';
+import { CollapsibleIndicator as ArkCollapsibleIndicator } from '@ark-ui/vue/collapsible';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 import styles from './Collapsible.module.css';
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TourContent as ArkTourContent } from '@ark-ui/vue/tour';
 import type { TourContentProps } from '@ark-ui/vue/tour';
-import { useAttrs } from 'vue';
+import { TourContent as ArkTourContent } from '@ark-ui/vue/tour';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

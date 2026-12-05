@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SwapRootProvider as ArkSwapRootProvider } from '@ark-ui/vue/swap';
 import type { SwapRootProviderProps } from '@ark-ui/vue/swap';
+import { SwapRootProvider as ArkSwapRootProvider } from '@ark-ui/vue/swap';
 import { useAttrs, type HTMLAttributes } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { SwapAnimation } from './Swap.vue';

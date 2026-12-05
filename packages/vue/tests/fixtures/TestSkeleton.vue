@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { ref } from 'vue';
 import { Skeleton } from '@/index';
 
 const loading = ref(true);

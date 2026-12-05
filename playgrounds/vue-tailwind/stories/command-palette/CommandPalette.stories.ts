@@ -1,8 +1,8 @@
 import { useListCollection } from '@ark-ui/vue/collection';
 import { useFilter } from '@ark-ui/vue/locale';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component, PropType } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Button } from '@/components/button';
 import {
   CommandPalette,

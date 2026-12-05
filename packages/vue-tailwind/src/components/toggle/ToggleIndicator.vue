@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ToggleIndicator as ArkToggleIndicator } from '@ark-ui/vue/toggle';
 import type { ToggleIndicatorProps } from '@ark-ui/vue/toggle';
-import { useAttrs } from 'vue';
+import { ToggleIndicator as ArkToggleIndicator } from '@ark-ui/vue/toggle';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

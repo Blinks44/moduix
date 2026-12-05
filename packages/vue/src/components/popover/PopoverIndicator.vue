@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { PopoverIndicator as ArkPopoverIndicator } from '@ark-ui/vue/popover';
 import type { PopoverIndicatorProps } from '@ark-ui/vue/popover';
+import { PopoverIndicator as ArkPopoverIndicator } from '@ark-ui/vue/popover';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

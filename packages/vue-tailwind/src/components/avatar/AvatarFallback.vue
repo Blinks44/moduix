@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AvatarFallback as ArkAvatarFallback } from '@ark-ui/vue/avatar';
 import type { AvatarFallbackProps } from '@ark-ui/vue/avatar';
-import { useAttrs } from 'vue';
+import { AvatarFallback as ArkAvatarFallback } from '@ark-ui/vue/avatar';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

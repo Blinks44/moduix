@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { CheckboxLabel as ArkCheckboxLabel } from '@ark-ui/vue/checkbox';
 import type { CheckboxLabelProps } from '@ark-ui/vue/checkbox';
-import { useAttrs } from 'vue';
+import { CheckboxLabel as ArkCheckboxLabel } from '@ark-ui/vue/checkbox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

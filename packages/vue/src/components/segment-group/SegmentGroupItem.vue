@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SegmentGroupItem as ArkSegmentGroupItem } from '@ark-ui/vue/segment-group';
 import type { SegmentGroupItemProps } from '@ark-ui/vue/segment-group';
+import { SegmentGroupItem as ArkSegmentGroupItem } from '@ark-ui/vue/segment-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './SegmentGroup.module.css';
 
 defineOptions({ inheritAttrs: false });

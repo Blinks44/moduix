@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PaginationRootProvider as ArkPaginationRootProvider } from '@ark-ui/vue/pagination';
 import type { PaginationRootProviderProps } from '@ark-ui/vue/pagination';
+import { PaginationRootProvider as ArkPaginationRootProvider } from '@ark-ui/vue/pagination';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Pagination.module.css';
 
 defineOptions({ inheritAttrs: false });

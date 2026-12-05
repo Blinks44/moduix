@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { NavigationMenuViewportPositioner as ArkNavigationMenuViewportPositioner } from '@ark-ui/vue/navigation-menu';
 import type { NavigationMenuViewportPositionerProps } from '@ark-ui/vue/navigation-menu';
+import { NavigationMenuViewportPositioner as ArkNavigationMenuViewportPositioner } from '@ark-ui/vue/navigation-menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './NavigationMenu.module.css';
 
 defineOptions({ inheritAttrs: false });

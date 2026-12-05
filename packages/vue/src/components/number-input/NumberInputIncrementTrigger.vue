@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { NumberInputIncrementTrigger as ArkNumberInputIncrementTrigger } from '@ark-ui/vue/number-input';
 import type { NumberInputIncrementTriggerProps } from '@ark-ui/vue/number-input';
+import { NumberInputIncrementTrigger as ArkNumberInputIncrementTrigger } from '@ark-ui/vue/number-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { PlusIcon } from '@/lib/moduix/icons/ui';
 import styles from './NumberInput.module.css';
 

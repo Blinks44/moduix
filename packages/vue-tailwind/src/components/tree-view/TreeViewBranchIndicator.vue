@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewBranchIndicator as ArkTreeViewBranchIndicator } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchIndicatorProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewBranchIndicator as ArkTreeViewBranchIndicator } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 

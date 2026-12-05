@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { CalendarDate } from '@internationalized/date';
 import type { DateValue } from '@internationalized/date';
+import { CalendarDate } from '@internationalized/date';
 import {
   DateInput,
   DateInputControl,

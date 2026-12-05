@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PopoverArrow as ArkPopoverArrow } from '@ark-ui/vue/popover';
 import type { PopoverArrowProps } from '@ark-ui/vue/popover';
-import { useAttrs } from 'vue';
+import { PopoverArrow as ArkPopoverArrow } from '@ark-ui/vue/popover';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import PopoverArrowTip from './PopoverArrowTip.vue';
 

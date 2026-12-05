@@ -2,8 +2,9 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, nextTick, defineComponent, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, nextTick, defineComponent, ref } from 'vue';
+import type { PaginationPageChangeDetails } from '@/index';
 import {
   Pagination,
   PaginationContext,
@@ -18,7 +19,6 @@ import {
   usePagination,
   usePaginationContext,
 } from '@/index';
-import type { PaginationPageChangeDetails } from '@/index';
 import SsrPagination from './fixtures/SsrPagination.vue';
 import PaginationConsumer from './pagination-consumer.vue';
 

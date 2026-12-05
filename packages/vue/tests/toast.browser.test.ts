@@ -1,15 +1,15 @@
+import type { CreateToasterReturn } from '@ark-ui/vue/toast';
 import {
   Toaster as ArkToaster,
   ToastRoot as ArkToastRoot,
   ToastTitle as ArkToastTitle,
 } from '@ark-ui/vue/toast';
-import type { CreateToasterReturn } from '@ark-ui/vue/toast';
 import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen, within } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, h, nextTick, ref } from 'vue';
 import type { ComponentPublicInstance, VNodeChild } from 'vue';
+import { createSSRApp, defineComponent, h, nextTick, ref } from 'vue';
 import {
   Toast,
   Popover,

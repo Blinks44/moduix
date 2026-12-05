@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TooltipPositioner as ArkTooltipPositioner } from '@ark-ui/vue/tooltip';
 import type { TooltipPositionerProps } from '@ark-ui/vue/tooltip';
+import { TooltipPositioner as ArkTooltipPositioner } from '@ark-ui/vue/tooltip';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 

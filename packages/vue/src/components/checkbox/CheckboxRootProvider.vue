@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CheckboxRootProvider as ArkCheckboxRootProvider } from '@ark-ui/vue/checkbox';
 import type { CheckboxRootProviderProps } from '@ark-ui/vue/checkbox';
+import { CheckboxRootProvider as ArkCheckboxRootProvider } from '@ark-ui/vue/checkbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Checkbox.module.css';
 import type { CheckboxSize } from './Checkbox.vue';
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ProgressView as ArkProgressView } from '@ark-ui/vue/progress';
 import type { ProgressViewProps } from '@ark-ui/vue/progress';
+import { ProgressView as ArkProgressView } from '@ark-ui/vue/progress';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

@@ -1,7 +1,7 @@
 import { Button } from '@moduix/solid-tailwind/button';
 import { Drawer, DrawerCloseIcon, DrawerPanel, DrawerTitle } from '@moduix/solid-tailwind/drawer';
-import { createSignal, For } from 'solid-js';
 import type { JSX } from 'solid-js';
+import { createSignal, For } from 'solid-js';
 
 export type Page = 'Projects' | 'Team' | 'Reports' | 'Settings';
 

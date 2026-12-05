@@ -1,7 +1,7 @@
 import { createListCollection } from '@ark-ui/vue/collection';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, onMounted, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, onMounted, ref } from 'vue';
 import { Avatar, AvatarFallback } from '@/components/avatar';
 import { Button } from '@/components/button';
 import {

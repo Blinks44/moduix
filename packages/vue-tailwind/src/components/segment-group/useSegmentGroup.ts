@@ -3,8 +3,8 @@ import {
   type UseSegmentGroupProps,
   type UseSegmentGroupReturn,
 } from '@ark-ui/vue/segment-group';
-import { computed, toValue } from 'vue';
 import type { MaybeRef } from 'vue';
+import { computed, toValue } from 'vue';
 
 const useSegmentGroup = (
   props: MaybeRef<UseSegmentGroupProps> = {},

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldItem as ArkFieldItem } from '@ark-ui/vue/field';
 import type { FieldItemProps as ArkFieldItemProps } from '@ark-ui/vue/field';
-import { ref, useAttrs } from 'vue';
+import { FieldItem as ArkFieldItem } from '@ark-ui/vue/field';
 import type { HTMLAttributes } from 'vue';
+import { ref, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

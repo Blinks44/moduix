@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuIndicator as ArkMenuIndicator } from '@ark-ui/vue/menu';
 import type { MenuIndicatorProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuIndicator as ArkMenuIndicator } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 

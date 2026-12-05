@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TabTrigger as ArkTabTrigger } from '@ark-ui/vue/tabs';
 import type { TabTriggerProps } from '@ark-ui/vue/tabs';
-import { useAttrs } from 'vue';
+import { TabTrigger as ArkTabTrigger } from '@ark-ui/vue/tabs';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

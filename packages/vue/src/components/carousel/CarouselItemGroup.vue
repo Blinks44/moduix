@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CarouselItemGroup as ArkCarouselItemGroup } from '@ark-ui/vue/carousel';
 import type { CarouselItemGroupProps } from '@ark-ui/vue/carousel';
+import { CarouselItemGroup as ArkCarouselItemGroup } from '@ark-ui/vue/carousel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Carousel.module.css';
 
 defineOptions({ inheritAttrs: false });

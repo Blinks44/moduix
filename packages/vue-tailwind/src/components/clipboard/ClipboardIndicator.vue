@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ClipboardIndicator as ArkClipboardIndicator } from '@ark-ui/vue/clipboard';
 import type { ClipboardIndicatorProps } from '@ark-ui/vue/clipboard';
-import { useAttrs } from 'vue';
+import { ClipboardIndicator as ArkClipboardIndicator } from '@ark-ui/vue/clipboard';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { CheckIcon, CopyIcon } from '@/lib/moduix/icons/ui';
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SelectPositioner as ArkSelectPositioner } from '@ark-ui/vue/select';
 import type { SelectPositionerProps } from '@ark-ui/vue/select';
-import { useAttrs } from 'vue';
+import { SelectPositioner as ArkSelectPositioner } from '@ark-ui/vue/select';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 

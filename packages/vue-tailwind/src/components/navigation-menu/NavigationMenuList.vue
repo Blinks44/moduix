@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NavigationMenuList as ArkNavigationMenuList } from '@ark-ui/vue/navigation-menu';
 import type { NavigationMenuListProps } from '@ark-ui/vue/navigation-menu';
-import { useAttrs } from 'vue';
+import { NavigationMenuList as ArkNavigationMenuList } from '@ark-ui/vue/navigation-menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

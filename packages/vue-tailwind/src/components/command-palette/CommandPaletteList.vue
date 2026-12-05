@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ComboboxContent as ArkComboboxContent } from '@ark-ui/vue/combobox';
 import type { ComboboxContentProps } from '@ark-ui/vue/combobox';
-import { useAttrs } from 'vue';
+import { ComboboxContent as ArkComboboxContent } from '@ark-ui/vue/combobox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import ScrollArea from '../scroll-area/ScrollArea.vue';
 import ScrollAreaContent from '../scroll-area/ScrollAreaContent.vue';

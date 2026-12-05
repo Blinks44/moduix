@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NavigationMenuTrigger as ArkNavigationMenuTrigger } from '@ark-ui/vue/navigation-menu';
 import type { NavigationMenuTriggerProps } from '@ark-ui/vue/navigation-menu';
-import { useAttrs } from 'vue';
+import { NavigationMenuTrigger as ArkNavigationMenuTrigger } from '@ark-ui/vue/navigation-menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

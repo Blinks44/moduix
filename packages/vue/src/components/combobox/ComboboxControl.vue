@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ComboboxControl as ArkComboboxControl } from '@ark-ui/vue/combobox';
 import type { ComboboxControlProps } from '@ark-ui/vue/combobox';
+import { ComboboxControl as ArkComboboxControl } from '@ark-ui/vue/combobox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Combobox.module.css';
 
 defineOptions({ inheritAttrs: false });

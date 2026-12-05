@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { CloseIcon } from '@/lib/moduix/icons/ui';
 import styles from './CloseButton.module.css';

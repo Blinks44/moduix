@@ -39,13 +39,13 @@ import {
   SelectValueText,
   useSelect,
 } from '@moduix/vue-tailwind/select';
+import type { SignaturePadRootProviderProps } from '@moduix/vue-tailwind/signature-pad';
 import {
   SignaturePadCanvas,
   SignaturePadClearTrigger,
   SignaturePadRootProvider,
   useSignaturePad,
 } from '@moduix/vue-tailwind/signature-pad';
-import type { SignaturePadRootProviderProps } from '@moduix/vue-tailwind/signature-pad';
 import { Spinner } from '@moduix/vue-tailwind/spinner';
 import {
   Tour,

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ColorPicker.module.css';
 import ColorPickerChannelSlider from './ColorPickerChannelSlider.vue';
 

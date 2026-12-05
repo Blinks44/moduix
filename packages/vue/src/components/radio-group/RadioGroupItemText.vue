@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { RadioGroupItemText as ArkRadioGroupItemText } from '@ark-ui/vue/radio-group';
 import type { RadioGroupItemTextProps } from '@ark-ui/vue/radio-group';
+import { RadioGroupItemText as ArkRadioGroupItemText } from '@ark-ui/vue/radio-group';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './RadioGroup.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { ColorPickerRoot as ArkColorPickerRoot } from '@ark-ui/vue/color-picker';
 import type { ColorPickerRootEmits, ColorPickerRootProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerRoot as ArkColorPickerRoot } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
+import type { HTMLAttributes } from 'vue';
 import { provide } from 'vue';
 import { useAttrs } from 'vue';
-import type { HTMLAttributes } from 'vue';
 import { OverlayPortalContextKey, type PortalRef } from '@/lib/moduix/overlayPortal/context';
 import styles from './ColorPicker.module.css';
 

@@ -1,11 +1,11 @@
 <script setup lang="ts">
+import type { PaginationPageChangeDetails } from '@moduix/vue/pagination';
 import {
   Pagination,
   PaginationItems,
   PaginationNextTrigger,
   PaginationPrevTrigger,
 } from '@moduix/vue/pagination';
-import type { PaginationPageChangeDetails } from '@moduix/vue/pagination';
 import { ref } from 'vue';
 import styles from '@/components/examples/pagination/pagination-controlled.module.css';
 

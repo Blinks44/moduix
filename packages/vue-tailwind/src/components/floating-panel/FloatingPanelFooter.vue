@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { useFloatingPanelContext } from '@ark-ui/vue/floating-panel';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

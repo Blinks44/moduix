@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PasswordInputIndicator as ArkPasswordInputIndicator } from '@ark-ui/vue/password-input';
 import type { PasswordInputIndicatorProps } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
+import { PasswordInputIndicator as ArkPasswordInputIndicator } from '@ark-ui/vue/password-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { EyeClosedIcon, EyeIcon } from '@/lib/moduix/icons/ui';
 

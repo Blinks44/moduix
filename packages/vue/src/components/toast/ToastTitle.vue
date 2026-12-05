@@ -1,7 +1,7 @@
 <script lang="ts">
 import type { ToastTitleProps } from '@ark-ui/vue/toast';
-import { defineComponent } from 'vue';
 import type { HTMLAttributes, VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export interface Props extends /* @vue-ignore */ ToastTitleProps {
   class?: HTMLAttributes['class'];

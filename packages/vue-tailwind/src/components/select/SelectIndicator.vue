@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SelectIndicator as ArkSelectIndicator } from '@ark-ui/vue/select';
 import type { SelectIndicatorProps } from '@ark-ui/vue/select';
-import { useAttrs } from 'vue';
+import { SelectIndicator as ArkSelectIndicator } from '@ark-ui/vue/select';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronUpDownIcon } from '@/lib/moduix/icons/ui';
 

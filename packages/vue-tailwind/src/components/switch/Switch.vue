@@ -1,11 +1,11 @@
 <script setup lang="ts">
+import type { SwitchHiddenInputProps, SwitchRootEmits, SwitchRootProps } from '@ark-ui/vue/switch';
 import {
   SwitchHiddenInput as ArkSwitchHiddenInput,
   SwitchRoot as ArkSwitchRoot,
 } from '@ark-ui/vue/switch';
-import type { SwitchHiddenInputProps, SwitchRootEmits, SwitchRootProps } from '@ark-ui/vue/switch';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import SwitchControl from './SwitchControl.vue';
 import SwitchLabel from './SwitchLabel.vue';

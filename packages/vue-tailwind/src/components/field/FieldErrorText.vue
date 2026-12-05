@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldErrorText as ArkFieldErrorText } from '@ark-ui/vue/field';
 import type { FieldErrorTextProps as ArkFieldErrorTextProps } from '@ark-ui/vue/field';
-import { useAttrs } from 'vue';
+import { FieldErrorText as ArkFieldErrorText } from '@ark-ui/vue/field';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

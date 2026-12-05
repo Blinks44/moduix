@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewNodeCheckbox as ArkTreeViewNodeCheckbox } from '@ark-ui/vue/tree-view';
 import type { TreeViewNodeCheckboxProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewNodeCheckbox as ArkTreeViewNodeCheckbox } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

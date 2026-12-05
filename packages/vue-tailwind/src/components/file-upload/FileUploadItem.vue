@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FileUploadItem as ArkFileUploadItem } from '@ark-ui/vue/file-upload';
 import type { FileUploadItemProps } from '@ark-ui/vue/file-upload';
-import { useAttrs } from 'vue';
+import { FileUploadItem as ArkFileUploadItem } from '@ark-ui/vue/file-upload';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

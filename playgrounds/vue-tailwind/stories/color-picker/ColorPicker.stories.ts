@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, shallowRef } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, shallowRef } from 'vue';
 import {
   ColorPicker,
   parseColor,

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { HoverCardArrow as ArkHoverCardArrow } from '@ark-ui/vue/hover-card';
 import type { HoverCardArrowProps } from '@ark-ui/vue/hover-card';
-import { useAttrs } from 'vue';
+import { HoverCardArrow as ArkHoverCardArrow } from '@ark-ui/vue/hover-card';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import HoverCardArrowTip from './HoverCardArrowTip.vue';
 

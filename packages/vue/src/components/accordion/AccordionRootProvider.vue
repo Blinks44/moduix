@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AccordionRootProvider as ArkAccordionRootProvider } from '@ark-ui/vue/accordion';
 import type { AccordionRootProviderProps } from '@ark-ui/vue/accordion';
+import { AccordionRootProvider as ArkAccordionRootProvider } from '@ark-ui/vue/accordion';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Accordion.module.css';
 
 defineOptions({ inheritAttrs: false });

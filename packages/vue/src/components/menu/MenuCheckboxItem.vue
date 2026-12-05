@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuCheckboxItem as ArkMenuCheckboxItem } from '@ark-ui/vue/menu';
 import type { MenuCheckboxItemProps, MenuCheckboxItemEmits } from '@ark-ui/vue/menu';
+import { MenuCheckboxItem as ArkMenuCheckboxItem } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Menu.module.css';
 
 defineOptions({ inheritAttrs: false });

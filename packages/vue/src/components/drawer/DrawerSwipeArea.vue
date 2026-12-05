@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DrawerSwipeArea as ArkDrawerSwipeArea } from '@ark-ui/vue/drawer';
 import type { DrawerSwipeAreaProps } from '@ark-ui/vue/drawer';
+import { DrawerSwipeArea as ArkDrawerSwipeArea } from '@ark-ui/vue/drawer';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Drawer.module.css';
 
 defineOptions({ inheritAttrs: false });

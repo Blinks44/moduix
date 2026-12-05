@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TabContent as ArkTabContent } from '@ark-ui/vue/tabs';
 import type { TabContentProps } from '@ark-ui/vue/tabs';
-import { useAttrs } from 'vue';
+import { TabContent as ArkTabContent } from '@ark-ui/vue/tabs';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

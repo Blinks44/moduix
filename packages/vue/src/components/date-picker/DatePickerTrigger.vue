@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DatePickerTrigger as ArkDatePickerTrigger } from '@ark-ui/vue/date-picker';
 import type { DatePickerTriggerProps } from '@ark-ui/vue/date-picker';
+import { DatePickerTrigger as ArkDatePickerTrigger } from '@ark-ui/vue/date-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CalendarIcon } from '@/lib/moduix/icons/ui';
 import styles from './DatePicker.module.css';
 

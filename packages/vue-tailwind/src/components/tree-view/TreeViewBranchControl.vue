@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewBranchControl as ArkTreeViewBranchControl } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchControlProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewBranchControl as ArkTreeViewBranchControl } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { treeViewRowVariants } from './TreeView.variants';
 

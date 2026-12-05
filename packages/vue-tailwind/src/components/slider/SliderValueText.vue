@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SliderValueText as ArkSliderValueText } from '@ark-ui/vue/slider';
 import type { SliderValueTextProps } from '@ark-ui/vue/slider';
-import { useAttrs } from 'vue';
+import { SliderValueText as ArkSliderValueText } from '@ark-ui/vue/slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

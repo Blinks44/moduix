@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AngleSliderThumb as ArkAngleSliderThumb } from '@ark-ui/vue/angle-slider';
 import type { AngleSliderThumbProps } from '@ark-ui/vue/angle-slider';
+import { AngleSliderThumb as ArkAngleSliderThumb } from '@ark-ui/vue/angle-slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './AngleSlider.module.css';
 
 defineOptions({ inheritAttrs: false });

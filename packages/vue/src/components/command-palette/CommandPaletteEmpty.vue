@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ComboboxEmpty as ArkComboboxEmpty } from '@ark-ui/vue/combobox';
 import type { ComboboxEmptyProps } from '@ark-ui/vue/combobox';
+import { ComboboxEmpty as ArkComboboxEmpty } from '@ark-ui/vue/combobox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './CommandPalette.module.css';
 
 defineOptions({ inheritAttrs: false });

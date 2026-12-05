@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { computed, defineComponent, ref, useAttrs } from 'vue';
 import type { Component } from 'vue';
+import { computed, defineComponent, ref, useAttrs } from 'vue';
 import {
   Checkbox,
   CheckboxControl,

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CarouselRoot as ArkCarouselRoot } from '@ark-ui/vue/carousel';
 import type { CarouselRootEmits, CarouselRootProps } from '@ark-ui/vue/carousel';
+import { CarouselRoot as ArkCarouselRoot } from '@ark-ui/vue/carousel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Carousel.module.css';
 
 defineOptions({ inheritAttrs: false });

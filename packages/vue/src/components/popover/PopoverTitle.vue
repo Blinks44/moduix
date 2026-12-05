@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PopoverTitle as ArkPopoverTitle } from '@ark-ui/vue/popover';
 import type { PopoverTitleProps } from '@ark-ui/vue/popover';
+import { PopoverTitle as ArkPopoverTitle } from '@ark-ui/vue/popover';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Popover.module.css';
 
 defineOptions({ inheritAttrs: false });

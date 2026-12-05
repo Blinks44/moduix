@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TimerRoot as ArkTimerRoot } from '@ark-ui/vue/timer';
 import type { TimerRootProps, UseTimerReturn } from '@ark-ui/vue/timer';
-import { useAttrs } from 'vue';
+import { TimerRoot as ArkTimerRoot } from '@ark-ui/vue/timer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

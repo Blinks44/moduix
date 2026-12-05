@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ListboxEmpty as ArkListboxEmpty } from '@ark-ui/vue/listbox';
 import type { ListboxEmptyProps } from '@ark-ui/vue/listbox';
-import { useAttrs } from 'vue';
+import { ListboxEmpty as ArkListboxEmpty } from '@ark-ui/vue/listbox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

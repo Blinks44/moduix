@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
-import Input from '../input/Input.vue';
 import type { Emits as InputEmits, Props as InputProps } from '../input/Input.vue';
+import Input from '../input/Input.vue';
 
 defineOptions({ inheritAttrs: false });
 

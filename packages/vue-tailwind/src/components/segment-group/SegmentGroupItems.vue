@@ -1,6 +1,6 @@
 <script lang="ts">
-import { defineComponent } from 'vue';
 import type { VNodeChild } from 'vue';
+import { defineComponent } from 'vue';
 
 export interface SegmentGroupItemOption {
   value: string;

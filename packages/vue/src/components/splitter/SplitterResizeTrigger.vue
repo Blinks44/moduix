@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SplitterResizeTrigger as ArkSplitterResizeTrigger } from '@ark-ui/vue/splitter';
 import type { SplitterResizeTriggerProps } from '@ark-ui/vue/splitter';
+import { SplitterResizeTrigger as ArkSplitterResizeTrigger } from '@ark-ui/vue/splitter';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Splitter.module.css';
 import SplitterResizeTriggerIndicator from './SplitterResizeTriggerIndicator.vue';
 

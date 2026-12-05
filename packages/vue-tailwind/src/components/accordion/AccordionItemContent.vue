@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AccordionItemContent as ArkAccordionItemContent } from '@ark-ui/vue/accordion';
 import type { AccordionItemContentProps } from '@ark-ui/vue/accordion';
-import { useAttrs } from 'vue';
+import { AccordionItemContent as ArkAccordionItemContent } from '@ark-ui/vue/accordion';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

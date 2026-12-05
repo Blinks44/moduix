@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { EditableControl as ArkEditableControl } from '@ark-ui/vue/editable';
 import type { EditableControlProps } from '@ark-ui/vue/editable';
+import { EditableControl as ArkEditableControl } from '@ark-ui/vue/editable';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Editable.module.css';
 
 defineOptions({ inheritAttrs: false });

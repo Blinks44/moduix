@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useDialogContext } from '@ark-ui/vue/dialog';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, ImgHTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

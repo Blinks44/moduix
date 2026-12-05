@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PasswordInputRootProvider as ArkPasswordInputRootProvider } from '@ark-ui/vue/password-input';
 import type { PasswordInputRootProviderProps } from '@ark-ui/vue/password-input';
+import { PasswordInputRootProvider as ArkPasswordInputRootProvider } from '@ark-ui/vue/password-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './PasswordInput.module.css';
 import type { PasswordInputSize } from './PasswordInput.vue';
 

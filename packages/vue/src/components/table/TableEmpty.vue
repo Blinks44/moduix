@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { computed, ref, useAttrs } from 'vue';
 import type { ComponentPublicInstance, HTMLAttributes } from 'vue';
+import { computed, ref, useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import styles from './Table.module.css';
 import TableRow from './TableRow.vue';

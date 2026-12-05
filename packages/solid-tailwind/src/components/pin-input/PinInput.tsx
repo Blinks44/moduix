@@ -5,8 +5,8 @@ import {
   type UsePinInputProps,
   type UsePinInputReturn,
 } from '@ark-ui/solid/pin-input';
-import { children, For, splitProps } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { children, For, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';
 import { SeparatorMarkIcon } from '@/lib/moduix/icons/ui';
 

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DatePickerViewTrigger as ArkDatePickerViewTrigger } from '@ark-ui/vue/date-picker';
 import type { DatePickerViewTriggerProps } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerViewTrigger as ArkDatePickerViewTrigger } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 import { actionClass } from './DatePicker.variants';

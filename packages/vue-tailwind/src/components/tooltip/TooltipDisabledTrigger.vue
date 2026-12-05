@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { TooltipTrigger as ArkTooltipTrigger } from '@ark-ui/vue/tooltip';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AngleSliderLabel as ArkAngleSliderLabel } from '@ark-ui/vue/angle-slider';
 import type { AngleSliderLabelProps } from '@ark-ui/vue/angle-slider';
+import { AngleSliderLabel as ArkAngleSliderLabel } from '@ark-ui/vue/angle-slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './AngleSlider.module.css';
 
 defineOptions({ inheritAttrs: false });

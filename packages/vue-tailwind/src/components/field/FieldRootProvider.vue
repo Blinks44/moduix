@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldRootProvider as ArkFieldRootProvider } from '@ark-ui/vue/field';
 import type { FieldRootProviderProps as ArkFieldRootProviderProps } from '@ark-ui/vue/field';
-import { useAttrs } from 'vue';
+import { FieldRootProvider as ArkFieldRootProvider } from '@ark-ui/vue/field';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { fieldRootClass } from './Field.variants';
 

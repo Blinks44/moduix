@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { QrCodeRoot as ArkQrCodeRoot } from '@ark-ui/vue/qr-code';
 import type { QrCodeRootEmits, QrCodeRootProps } from '@ark-ui/vue/qr-code';
-import { useAttrs } from 'vue';
+import { QrCodeRoot as ArkQrCodeRoot } from '@ark-ui/vue/qr-code';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

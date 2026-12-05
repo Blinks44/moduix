@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TocRoot as ArkTocRoot } from '@ark-ui/vue/toc';
 import type { TocRootEmits, TocRootProps } from '@ark-ui/vue/toc';
-import { useAttrs } from 'vue';
+import { TocRoot as ArkTocRoot } from '@ark-ui/vue/toc';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { tocRootVariants } from './Toc.variants';
 

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { EditableInput as ArkEditableInput } from '@ark-ui/vue/editable';
 import type { EditableInputProps } from '@ark-ui/vue/editable';
+import { EditableInput as ArkEditableInput } from '@ark-ui/vue/editable';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Editable.module.css';
 
 defineOptions({ inheritAttrs: false });

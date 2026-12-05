@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DialogContent as ArkDialogContent } from '@ark-ui/vue/dialog';
 import type { DialogContentProps } from '@ark-ui/vue/dialog';
+import { DialogContent as ArkDialogContent } from '@ark-ui/vue/dialog';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Dialog.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,7 +1,7 @@
 import { Plus } from '@lucide/vue';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Button } from '@/components/button';
 import { Spinner } from '@/components/spinner';
 import styles from './Button.stories.module.css';

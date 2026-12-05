@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { PopoverAnchor as ArkPopoverAnchor } from '@ark-ui/vue/popover';
 import type { PopoverAnchorProps } from '@ark-ui/vue/popover';
+import { PopoverAnchor as ArkPopoverAnchor } from '@ark-ui/vue/popover';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

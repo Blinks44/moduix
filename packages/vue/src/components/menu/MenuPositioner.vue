@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuPositioner as ArkMenuPositioner } from '@ark-ui/vue/menu';
 import type { MenuPositionerProps } from '@ark-ui/vue/menu';
+import { MenuPositioner as ArkMenuPositioner } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 import styles from './Menu.module.css';
 

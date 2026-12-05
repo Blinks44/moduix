@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewBranchIndentGuide as ArkTreeViewBranchIndentGuide } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchIndentGuideProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewBranchIndentGuide as ArkTreeViewBranchIndentGuide } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

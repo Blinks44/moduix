@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AngleSliderMarkerGroup as ArkAngleSliderMarkerGroup } from '@ark-ui/vue/angle-slider';
 import type { AngleSliderMarkerGroupProps } from '@ark-ui/vue/angle-slider';
+import { AngleSliderMarkerGroup as ArkAngleSliderMarkerGroup } from '@ark-ui/vue/angle-slider';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './AngleSlider.module.css';
 
 defineOptions({ inheritAttrs: false });

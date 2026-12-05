@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TagsInputClearTrigger as ArkTagsInputClearTrigger } from '@ark-ui/vue/tags-input';
 import type { TagsInputClearTriggerProps } from '@ark-ui/vue/tags-input';
-import { useAttrs } from 'vue';
+import { TagsInputClearTrigger as ArkTagsInputClearTrigger } from '@ark-ui/vue/tags-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import CloseButton from '../close-button/CloseButton.vue';
 

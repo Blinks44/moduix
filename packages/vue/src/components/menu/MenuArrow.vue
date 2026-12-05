@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuArrow as ArkMenuArrow } from '@ark-ui/vue/menu';
 import type { MenuArrowProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuArrow as ArkMenuArrow } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import MenuArrowTip from './MenuArrowTip.vue';
 
 defineOptions({ inheritAttrs: false });

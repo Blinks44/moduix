@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TagsInputItemDeleteTrigger as ArkTagsInputItemDeleteTrigger } from '@ark-ui/vue/tags-input';
 import type { TagsInputItemDeleteTriggerProps } from '@ark-ui/vue/tags-input';
-import { useAttrs } from 'vue';
+import { TagsInputItemDeleteTrigger as ArkTagsInputItemDeleteTrigger } from '@ark-ui/vue/tags-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { CloseIcon } from '@/lib/moduix/icons/ui';
 

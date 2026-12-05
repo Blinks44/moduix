@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component, PropType } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Field, FieldErrorText, FieldHelperText, FieldLabel } from '@/components/field';
 import { Fieldset, FieldsetLegend } from '@/components/fieldset';
 import {

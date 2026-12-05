@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ListboxItemGroupLabel as ArkListboxItemGroupLabel } from '@ark-ui/vue/listbox';
 import type { ListboxItemGroupLabelProps } from '@ark-ui/vue/listbox';
-import { useAttrs } from 'vue';
+import { ListboxItemGroupLabel as ArkListboxItemGroupLabel } from '@ark-ui/vue/listbox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DatePickerPresetTrigger as ArkDatePickerPresetTrigger } from '@ark-ui/vue/date-picker';
 import type { DatePickerPresetTriggerProps } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerPresetTrigger as ArkDatePickerPresetTrigger } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { actionClass } from './DatePicker.variants';
 

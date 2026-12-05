@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewItemIndicator as ArkTreeViewItemIndicator } from '@ark-ui/vue/tree-view';
 import type { TreeViewItemIndicatorProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewItemIndicator as ArkTreeViewItemIndicator } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 

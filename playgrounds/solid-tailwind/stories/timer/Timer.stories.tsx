@@ -1,5 +1,5 @@
-import { createSignal, Show } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { createSignal, Show } from 'solid-js';
 import type { Meta, StoryObj } from 'storybook-solidjs-vite';
 import {
   Timer,

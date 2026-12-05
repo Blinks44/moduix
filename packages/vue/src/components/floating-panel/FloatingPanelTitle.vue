@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FloatingPanelTitle as ArkFloatingPanelTitle } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelTitleProps } from '@ark-ui/vue/floating-panel';
+import { FloatingPanelTitle as ArkFloatingPanelTitle } from '@ark-ui/vue/floating-panel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './FloatingPanel.module.css';
 
 defineOptions({ inheritAttrs: false });

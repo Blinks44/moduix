@@ -2,8 +2,8 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, h, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, h, ref } from 'vue';
 import { SimpleGrid } from '@/index';
 import TestSimpleGrid from './fixtures/TestSimpleGrid.vue';
 

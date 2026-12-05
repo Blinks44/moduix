@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { HoverCardArrow as ArkHoverCardArrow } from '@ark-ui/vue/hover-card';
 import type { HoverCardArrowProps } from '@ark-ui/vue/hover-card';
+import { HoverCardArrow as ArkHoverCardArrow } from '@ark-ui/vue/hover-card';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './HoverCard.module.css';
 import HoverCardArrowTip from './HoverCardArrowTip.vue';
 

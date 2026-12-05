@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ColorPickerView as ArkColorPickerView } from '@ark-ui/vue/color-picker';
 import type { ColorPickerViewProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerView as ArkColorPickerView } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ColorPicker.module.css';
 
 defineOptions({ inheritAttrs: false });

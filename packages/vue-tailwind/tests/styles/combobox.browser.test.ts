@@ -2,8 +2,8 @@ import { createListCollection } from '@ark-ui/vue/collection';
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { defineComponent, ref } from 'vue';
 import type { Component, ComponentPublicInstance } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   Combobox,
   ComboboxClearTrigger,

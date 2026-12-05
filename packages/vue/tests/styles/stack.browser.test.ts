@@ -1,7 +1,7 @@
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { nextTick, ref } from 'vue';
 import { Stack } from '@/index';
 
 const isDesktop = () => window.matchMedia('(min-width: 640px)').matches;

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabTrigger as ArkTabTrigger } from '@ark-ui/vue/tabs';
 import type { TabTriggerProps } from '@ark-ui/vue/tabs';
+import { TabTrigger as ArkTabTrigger } from '@ark-ui/vue/tabs';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tabs.module.css';
 
 defineOptions({ inheritAttrs: false });

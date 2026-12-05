@@ -2,8 +2,8 @@ import type { UnpicImageProps, UnpicSourceProps } from '@unpic/core';
 import { transformProps, transformSourceProps } from '@unpic/core';
 import { transformBaseImageProps } from '@unpic/core/base';
 import { clsx } from 'clsx';
-import { createMemo, splitProps } from 'solid-js';
 import type { JSX } from 'solid-js';
+import { createMemo, splitProps } from 'solid-js';
 import { getProviderForUrl } from 'unpic';
 import styles from './Image.module.css';
 

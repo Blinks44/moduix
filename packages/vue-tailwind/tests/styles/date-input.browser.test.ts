@@ -2,8 +2,8 @@ import { CalendarDate } from '@internationalized/date';
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
-import { defineComponent, ref } from 'vue';
 import type { Component, ComponentPublicInstance } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   DateInput,
   DateInputContext,

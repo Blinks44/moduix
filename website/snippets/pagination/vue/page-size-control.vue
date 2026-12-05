@@ -6,6 +6,7 @@ import {
   PaginationNextTrigger,
   PaginationPrevTrigger,
 } from '@moduix/vue/pagination';
+import type { SelectValueChangeDetails } from '@moduix/vue/select';
 import {
   Select,
   SelectContent,
@@ -18,7 +19,6 @@ import {
   SelectValueText,
   createListCollection,
 } from '@moduix/vue/select';
-import type { SelectValueChangeDetails } from '@moduix/vue/select';
 import styles from '@/components/examples/pagination/pagination-page-size-control.module.css';
 
 const pageSizes = createListCollection({

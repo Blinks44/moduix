@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { DrawerTitle as ArkDrawerTitle } from '@ark-ui/vue/drawer';
 import type { DrawerTitleProps } from '@ark-ui/vue/drawer';
+import { DrawerTitle as ArkDrawerTitle } from '@ark-ui/vue/drawer';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Drawer.module.css';
 
 defineOptions({ inheritAttrs: false });

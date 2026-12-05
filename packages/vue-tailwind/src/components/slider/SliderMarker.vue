@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SliderMarker as ArkSliderMarker } from '@ark-ui/vue/slider';
 import type { SliderMarkerProps } from '@ark-ui/vue/slider';
-import { useAttrs } from 'vue';
+import { SliderMarker as ArkSliderMarker } from '@ark-ui/vue/slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

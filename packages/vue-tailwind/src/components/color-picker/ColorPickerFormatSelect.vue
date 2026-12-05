@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ColorPickerFormatSelect as ArkColorPickerFormatSelect } from '@ark-ui/vue/color-picker';
 import type { ColorPickerFormatSelectProps } from '@ark-ui/vue/color-picker';
-import { useAttrs } from 'vue';
+import { ColorPickerFormatSelect as ArkColorPickerFormatSelect } from '@ark-ui/vue/color-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 

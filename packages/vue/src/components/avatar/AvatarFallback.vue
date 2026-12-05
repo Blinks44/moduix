@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AvatarFallback as ArkAvatarFallback } from '@ark-ui/vue/avatar';
 import type { AvatarFallbackProps } from '@ark-ui/vue/avatar';
+import { AvatarFallback as ArkAvatarFallback } from '@ark-ui/vue/avatar';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Avatar.module.css';
 
 defineOptions({ inheritAttrs: false });

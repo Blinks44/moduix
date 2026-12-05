@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuItemText as ArkMenuItemText } from '@ark-ui/vue/menu';
 import type { MenuItemTextProps } from '@ark-ui/vue/menu';
+import { MenuItemText as ArkMenuItemText } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Menu.module.css';
 
 defineOptions({ inheritAttrs: false });

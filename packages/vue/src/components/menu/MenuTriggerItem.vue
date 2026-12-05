@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuTriggerItem as ArkMenuTriggerItem } from '@ark-ui/vue/menu';
 import type { MenuTriggerItemProps } from '@ark-ui/vue/menu';
+import { MenuTriggerItem as ArkMenuTriggerItem } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Menu.module.css';
 
 defineOptions({ inheritAttrs: false });

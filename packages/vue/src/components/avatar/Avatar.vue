@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AvatarRoot as ArkAvatarRoot } from '@ark-ui/vue/avatar';
 import type { AvatarRootEmits, AvatarRootProps } from '@ark-ui/vue/avatar';
+import { AvatarRoot as ArkAvatarRoot } from '@ark-ui/vue/avatar';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Avatar.module.css';
 
 defineOptions({ inheritAttrs: false });

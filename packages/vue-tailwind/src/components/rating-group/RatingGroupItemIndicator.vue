@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useRatingGroupItemContext } from '@ark-ui/vue/rating-group';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { RatingStarIcon } from '@/lib/moduix/icons/ui';
 

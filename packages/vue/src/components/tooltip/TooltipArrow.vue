@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TooltipArrow as ArkTooltipArrow } from '@ark-ui/vue/tooltip';
 import type { TooltipArrowProps } from '@ark-ui/vue/tooltip';
+import { TooltipArrow as ArkTooltipArrow } from '@ark-ui/vue/tooltip';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tooltip.module.css';
 import TooltipArrowTip from './TooltipArrowTip.vue';
 

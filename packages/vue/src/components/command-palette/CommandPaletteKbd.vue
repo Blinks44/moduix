@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import Kbd from '../kbd/Kbd.vue';
 import styles from './CommandPalette.module.css';
 

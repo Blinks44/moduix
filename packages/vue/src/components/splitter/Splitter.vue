@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SplitterRoot as ArkSplitterRoot } from '@ark-ui/vue/splitter';
 import type { SplitterRootEmits, SplitterRootProps } from '@ark-ui/vue/splitter';
+import { SplitterRoot as ArkSplitterRoot } from '@ark-ui/vue/splitter';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes, StyleValue } from 'vue';
+import { computed, useAttrs } from 'vue';
 import styles from './Splitter.module.css';
 
 defineOptions({ inheritAttrs: false });

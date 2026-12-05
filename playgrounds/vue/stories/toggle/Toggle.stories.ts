@@ -1,7 +1,7 @@
 import { Bell, Star } from '@lucide/vue';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref } from 'vue';
 import { Toggle, ToggleContext, ToggleIndicator, useToggleContext } from '@/components/toggle';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Toggle.stories.module.css';

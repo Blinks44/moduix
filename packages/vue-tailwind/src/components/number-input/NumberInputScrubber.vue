@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NumberInputScrubber as ArkNumberInputScrubber } from '@ark-ui/vue/number-input';
 import type { NumberInputScrubberProps } from '@ark-ui/vue/number-input';
-import { useAttrs } from 'vue';
+import { NumberInputScrubber as ArkNumberInputScrubber } from '@ark-ui/vue/number-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

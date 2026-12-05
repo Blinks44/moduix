@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { Button } from '@moduix/vue/button';
 import { Stack } from '@moduix/vue/stack';
-import { useTemplateRef } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { useTemplateRef } from 'vue';
 
 const labels = {
   target: 'Focus target',

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TagsInputInput as ArkTagsInputInput } from '@ark-ui/vue/tags-input';
 import type { TagsInputInputProps } from '@ark-ui/vue/tags-input';
-import { useAttrs } from 'vue';
+import { TagsInputInput as ArkTagsInputInput } from '@ark-ui/vue/tags-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

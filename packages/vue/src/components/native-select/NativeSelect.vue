@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import { ark } from '@ark-ui/vue/factory';
-import { useFieldContext } from '@ark-ui/vue/field';
 import type { FieldSelectProps } from '@ark-ui/vue/field';
+import { useFieldContext } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { computed, mergeProps, unref, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, mergeProps, unref, useAttrs } from 'vue';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 import styles from './NativeSelect.module.css';
 

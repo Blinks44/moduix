@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { computed, provide, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, provide, useAttrs } from 'vue';
 import { InputGroupSizeContextKey, type InputGroupSize } from './context';
 import styles from './InputGroup.module.css';
 

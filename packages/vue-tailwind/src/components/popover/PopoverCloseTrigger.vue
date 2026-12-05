@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { PopoverCloseTrigger as ArkPopoverCloseTrigger } from '@ark-ui/vue/popover';
 import type { PopoverCloseTriggerProps } from '@ark-ui/vue/popover';
-import { useAttrs } from 'vue';
+import { PopoverCloseTrigger as ArkPopoverCloseTrigger } from '@ark-ui/vue/popover';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

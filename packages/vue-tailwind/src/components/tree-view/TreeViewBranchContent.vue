@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewBranchContent as ArkTreeViewBranchContent } from '@ark-ui/vue/tree-view';
 import type { TreeViewBranchContentProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewBranchContent as ArkTreeViewBranchContent } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

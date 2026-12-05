@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { TourActions as ArkTourActions } from '@ark-ui/vue/tour';
 import type { TourActionsProps } from '@ark-ui/vue/tour';
+import { TourActions as ArkTourActions } from '@ark-ui/vue/tour';
 import type { HTMLAttributes } from 'vue';
 import TourActionTrigger from './TourActionTrigger.vue';
 

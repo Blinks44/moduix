@@ -1,5 +1,5 @@
-import { createToaster } from '@ark-ui/vue/toast';
 import type { CreateToasterReturn, ToastOptions } from '@ark-ui/vue/toast';
+import { createToaster } from '@ark-ui/vue/toast';
 
 export type ToastMessage = ToastOptions['title'];
 export type ToastMessageOptions = Omit<ToastOptions, 'title' | 'type'>;

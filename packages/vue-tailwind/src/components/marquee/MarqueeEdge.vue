@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MarqueeEdge as ArkMarqueeEdge } from '@ark-ui/vue/marquee';
 import type { MarqueeEdgeProps } from '@ark-ui/vue/marquee';
+import { MarqueeEdge as ArkMarqueeEdge } from '@ark-ui/vue/marquee';
 import { cva } from 'class-variance-authority';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,5 +1,5 @@
-import { computed, inject } from 'vue';
 import type { InjectionKey, Ref } from 'vue';
+import { computed, inject } from 'vue';
 import type { InputSize } from '../input';
 
 export type InputGroupSize = InputSize;

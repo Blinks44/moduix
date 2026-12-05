@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CheckboxGroup as ArkCheckboxGroup } from '@ark-ui/vue/checkbox';
 import type { CheckboxGroupProps } from '@ark-ui/vue/checkbox';
+import { CheckboxGroup as ArkCheckboxGroup } from '@ark-ui/vue/checkbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Checkbox.module.css';
 import type { CheckboxGroupEmits } from './checkbox.types';
 

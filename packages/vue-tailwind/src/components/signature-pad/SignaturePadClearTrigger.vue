@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SignaturePadClearTrigger as ArkSignaturePadClearTrigger } from '@ark-ui/vue/signature-pad';
 import type { SignaturePadClearTriggerProps } from '@ark-ui/vue/signature-pad';
-import { computed, inject, useAttrs } from 'vue';
+import { SignaturePadClearTrigger as ArkSignaturePadClearTrigger } from '@ark-ui/vue/signature-pad';
 import type { HTMLAttributes } from 'vue';
+import { computed, inject, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { RotateCcwIcon } from '@/lib/moduix/icons/ui';
 import CloseButton from '../close-button/CloseButton.vue';

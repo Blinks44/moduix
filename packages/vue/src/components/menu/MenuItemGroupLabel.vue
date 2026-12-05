@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuItemGroupLabel as ArkMenuItemGroupLabel } from '@ark-ui/vue/menu';
 import type { MenuItemGroupLabelProps } from '@ark-ui/vue/menu';
+import { MenuItemGroupLabel as ArkMenuItemGroupLabel } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Menu.module.css';
 
 defineOptions({ inheritAttrs: false });

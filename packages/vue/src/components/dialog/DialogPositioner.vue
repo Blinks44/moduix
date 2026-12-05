@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { DialogPositioner as ArkDialogPositioner } from '@ark-ui/vue/dialog';
 import type { DialogPositionerProps } from '@ark-ui/vue/dialog';
+import { DialogPositioner as ArkDialogPositioner } from '@ark-ui/vue/dialog';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 import styles from './Dialog.module.css';
 

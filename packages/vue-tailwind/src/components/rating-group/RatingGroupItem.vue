@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { RatingGroupItem as ArkRatingGroupItem } from '@ark-ui/vue/rating-group';
 import type { RatingGroupItemProps } from '@ark-ui/vue/rating-group';
-import { useAttrs } from 'vue';
+import { RatingGroupItem as ArkRatingGroupItem } from '@ark-ui/vue/rating-group';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { StepsIndicator as ArkStepsIndicator, useStepsItemContext } from '@ark-ui/vue/steps';
 import type { StepsIndicatorProps } from '@ark-ui/vue/steps';
+import { StepsIndicator as ArkStepsIndicator, useStepsItemContext } from '@ark-ui/vue/steps';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { CheckIcon } from '@/lib/moduix/icons/ui';
 import styles from './Steps.module.css';
 

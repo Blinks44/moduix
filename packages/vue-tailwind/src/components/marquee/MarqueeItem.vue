@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MarqueeItem as ArkMarqueeItem } from '@ark-ui/vue/marquee';
 import type { MarqueeItemProps } from '@ark-ui/vue/marquee';
-import { useAttrs } from 'vue';
+import { MarqueeItem as ArkMarqueeItem } from '@ark-ui/vue/marquee';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

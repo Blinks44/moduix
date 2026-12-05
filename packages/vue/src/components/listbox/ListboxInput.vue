@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ListboxInput as ArkListboxInput } from '@ark-ui/vue/listbox';
 import type { ListboxInputProps } from '@ark-ui/vue/listbox';
+import { ListboxInput as ArkListboxInput } from '@ark-ui/vue/listbox';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Listbox.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TourCloseTrigger as ArkTourCloseTrigger } from '@ark-ui/vue/tour';
 import type { TourCloseTriggerProps } from '@ark-ui/vue/tour';
+import { TourCloseTrigger as ArkTourCloseTrigger } from '@ark-ui/vue/tour';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import CloseButton from '../close-button/CloseButton.vue';
 import styles from './Tour.module.css';

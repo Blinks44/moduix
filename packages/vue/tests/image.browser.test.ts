@@ -1,8 +1,8 @@
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, ref } from 'vue';
 import { Image, ImageSource } from '@/index';
 import SsrImage from './fixtures/SsrImage.vue';
 

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AccordionItem as ArkAccordionItem } from '@ark-ui/vue/accordion';
 import type { AccordionItemProps } from '@ark-ui/vue/accordion';
+import { AccordionItem as ArkAccordionItem } from '@ark-ui/vue/accordion';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Accordion.module.css';
 
 defineOptions({ inheritAttrs: false });

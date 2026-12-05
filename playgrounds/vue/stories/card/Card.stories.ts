@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent } from 'vue';
 import { Badge } from '@/components/badge';
 import { Button } from '@/components/button';
 import {

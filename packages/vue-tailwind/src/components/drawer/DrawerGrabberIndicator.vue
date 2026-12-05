@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { DrawerGrabberIndicator as ArkDrawerGrabberIndicator } from '@ark-ui/vue/drawer';
 import type { DrawerGrabberIndicatorProps } from '@ark-ui/vue/drawer';
-import { useAttrs } from 'vue';
+import { DrawerGrabberIndicator as ArkDrawerGrabberIndicator } from '@ark-ui/vue/drawer';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

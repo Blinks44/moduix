@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { DialogBackdrop as ArkDialogBackdrop } from '@ark-ui/vue/dialog';
 import type { DialogBackdropProps } from '@ark-ui/vue/dialog';
+import { DialogBackdrop as ArkDialogBackdrop } from '@ark-ui/vue/dialog';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import OverlayPortal from '@/lib/moduix/overlayPortal/OverlayPortal.vue';
 import styles from './CommandPalette.module.css';
 

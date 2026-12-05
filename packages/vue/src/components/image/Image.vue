@@ -4,8 +4,8 @@ import { transformProps } from '@unpic/core';
 import { transformBaseImageProps } from '@unpic/core/base';
 import { clsx } from 'clsx';
 import { getProviderForUrl } from 'unpic';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, ImgHTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Image.module.css';
 
 type ImageTransformProps = UnpicImageProps<ImgHTMLAttributes> & {

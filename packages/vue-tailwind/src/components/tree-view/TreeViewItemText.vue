@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewItemText as ArkTreeViewItemText } from '@ark-ui/vue/tree-view';
 import type { TreeViewItemTextProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewItemText as ArkTreeViewItemText } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

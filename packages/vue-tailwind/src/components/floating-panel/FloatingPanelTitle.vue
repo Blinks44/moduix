@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FloatingPanelTitle as ArkFloatingPanelTitle } from '@ark-ui/vue/floating-panel';
 import type { FloatingPanelTitleProps } from '@ark-ui/vue/floating-panel';
-import { useAttrs } from 'vue';
+import { FloatingPanelTitle as ArkFloatingPanelTitle } from '@ark-ui/vue/floating-panel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent } from 'vue';
 import { Image, ImageSource } from '@/components/image';
 import styles from './Image.stories.module.css';
 

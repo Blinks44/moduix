@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { PinInputLabel as ArkPinInputLabel } from '@ark-ui/vue/pin-input';
 import type { PinInputLabelProps } from '@ark-ui/vue/pin-input';
+import { PinInputLabel as ArkPinInputLabel } from '@ark-ui/vue/pin-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './PinInput.module.css';
 
 defineOptions({ inheritAttrs: false });

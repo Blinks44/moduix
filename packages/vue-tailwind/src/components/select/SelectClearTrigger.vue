@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SelectClearTrigger as ArkSelectClearTrigger } from '@ark-ui/vue/select';
 import type { SelectClearTriggerProps } from '@ark-ui/vue/select';
-import { useAttrs } from 'vue';
+import { SelectClearTrigger as ArkSelectClearTrigger } from '@ark-ui/vue/select';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import { cn } from '@/lib/moduix/cn';
 import CloseButton from '../close-button/CloseButton.vue';

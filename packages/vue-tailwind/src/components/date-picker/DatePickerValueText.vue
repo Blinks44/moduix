@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { DatePickerValueText as ArkDatePickerValueText } from '@ark-ui/vue/date-picker';
 import type {
   DatePickerValueTextProps,
   DatePickerValueTextRenderProps,
 } from '@ark-ui/vue/date-picker';
-import { useAttrs } from 'vue';
+import { DatePickerValueText as ArkDatePickerValueText } from '@ark-ui/vue/date-picker';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

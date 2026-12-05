@@ -1,7 +1,7 @@
 import { CalendarDate, CalendarDateTime, today } from '@internationalized/date';
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
-import { defineComponent, ref } from 'vue';
 import type { Component } from 'vue';
+import { defineComponent, ref } from 'vue';
 import {
   DateInput,
   DateInputControl,

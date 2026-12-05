@@ -3,8 +3,8 @@ import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, h, ref, nextTick } from 'vue';
 import type { Component, ComponentPublicInstance } from 'vue';
+import { createSSRApp, defineComponent, h, ref, nextTick } from 'vue';
 import {
   SelectOption,
   Field,

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { CarouselControl as ArkCarouselControl } from '@ark-ui/vue/carousel';
 import type { CarouselControlProps } from '@ark-ui/vue/carousel';
-import { useAttrs } from 'vue';
+import { CarouselControl as ArkCarouselControl } from '@ark-ui/vue/carousel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

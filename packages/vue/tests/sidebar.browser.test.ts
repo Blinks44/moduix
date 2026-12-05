@@ -7,8 +7,8 @@ import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { computed, createSSRApp, defineComponent, mergeProps, ref } from 'vue';
 import type { Component, ComponentPublicInstance } from 'vue';
+import { computed, createSSRApp, defineComponent, mergeProps, ref } from 'vue';
 import {
   Select,
   SelectIndicator,

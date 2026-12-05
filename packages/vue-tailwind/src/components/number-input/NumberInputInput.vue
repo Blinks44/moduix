@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { NumberInputInput as ArkNumberInputInput } from '@ark-ui/vue/number-input';
 import type { NumberInputInputProps } from '@ark-ui/vue/number-input';
-import { useAttrs } from 'vue';
+import { NumberInputInput as ArkNumberInputInput } from '@ark-ui/vue/number-input';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldRequiredIndicator as ArkFieldRequiredIndicator } from '@ark-ui/vue/field';
 import type { FieldRequiredIndicatorProps as ArkFieldRequiredIndicatorProps } from '@ark-ui/vue/field';
-import { useAttrs } from 'vue';
+import { FieldRequiredIndicator as ArkFieldRequiredIndicator } from '@ark-ui/vue/field';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

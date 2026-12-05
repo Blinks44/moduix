@@ -1,5 +1,5 @@
-import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import type { FieldInputProps } from '@ark-ui/solid/field';
+import { Field as FieldPrimitive } from '@ark-ui/solid/field';
 import { clsx } from 'clsx';
 import { splitProps } from 'solid-js';
 import styles from './Input.module.css';

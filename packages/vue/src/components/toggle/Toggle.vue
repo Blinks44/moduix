@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToggleRoot as ArkToggleRoot } from '@ark-ui/vue/toggle';
 import type { ToggleRootEmits, ToggleRootProps } from '@ark-ui/vue/toggle';
+import { ToggleRoot as ArkToggleRoot } from '@ark-ui/vue/toggle';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toggle.module.css';
 
 defineOptions({ inheritAttrs: false });

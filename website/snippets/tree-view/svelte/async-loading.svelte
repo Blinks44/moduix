@@ -1,11 +1,11 @@
 <script lang="ts">
+  import type { TreeViewLoadChildrenDetails } from '@moduix/svelte/tree-view';
   import {
     TreeView,
     TreeViewLabel,
     TreeViewTree,
     createTreeCollection,
   } from '@moduix/svelte/tree-view';
-  import type { TreeViewLoadChildrenDetails } from '@moduix/svelte/tree-view';
   import AsyncLoadingTreeNode from './AsyncLoadingTreeNode.svelte';
 
   type FileNode = {

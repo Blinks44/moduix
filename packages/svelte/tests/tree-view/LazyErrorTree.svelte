@@ -1,9 +1,9 @@
 <script lang="ts">
-  import { TreeView, TreeViewLabel, TreeViewTree } from '@/components/tree-view';
   import type {
     TreeViewLoadChildrenCompleteDetails,
     TreeViewLoadChildrenErrorDetails,
   } from '@/components/tree-view';
+  import { TreeView, TreeViewLabel, TreeViewTree } from '@/components/tree-view';
   import { createFileCollection, type FileNode } from './files';
   import FileTreeNode from './FileTreeNode.svelte';
 

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToastActionTrigger as ArkToastActionTrigger } from '@ark-ui/vue/toast';
 import type { ToastActionTriggerProps } from '@ark-ui/vue/toast';
+import { ToastActionTrigger as ArkToastActionTrigger } from '@ark-ui/vue/toast';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toast.module.css';
 
 defineOptions({ inheritAttrs: false });

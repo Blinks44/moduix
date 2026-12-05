@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { NumberInputControl as ArkNumberInputControl } from '@ark-ui/vue/number-input';
 import type { NumberInputControlProps } from '@ark-ui/vue/number-input';
+import { NumberInputControl as ArkNumberInputControl } from '@ark-ui/vue/number-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './NumberInput.module.css';
 
 defineOptions({ inheritAttrs: false });

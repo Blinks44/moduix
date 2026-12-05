@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { ScrollAreaRoot as ArkScrollAreaRoot } from '@ark-ui/vue/scroll-area';
 import type { ScrollAreaRootProps } from '@ark-ui/vue/scroll-area';
-import { useAttrs } from 'vue';
+import { ScrollAreaRoot as ArkScrollAreaRoot } from '@ark-ui/vue/scroll-area';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

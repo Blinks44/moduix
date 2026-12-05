@@ -9,8 +9,8 @@ import {
 import { Field, FieldLabel } from '@moduix/solid-tailwind/field';
 import { Input } from '@moduix/solid-tailwind/input';
 import { NativeSelect } from '@moduix/solid-tailwind/native-select';
-import { createSignal, For, Show } from 'solid-js';
 import type { JSX } from 'solid-js';
+import { createSignal, For, Show } from 'solid-js';
 import { owners, statuses, type Project, type ProjectDraft } from '../data';
 
 export default function ProjectDialog(props: {

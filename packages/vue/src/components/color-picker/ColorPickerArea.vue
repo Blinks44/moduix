@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ColorPickerArea as ArkColorPickerArea } from '@ark-ui/vue/color-picker';
 import type { ColorPickerAreaProps } from '@ark-ui/vue/color-picker';
+import { ColorPickerArea as ArkColorPickerArea } from '@ark-ui/vue/color-picker';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './ColorPicker.module.css';
 import ColorPickerAreaBackground from './ColorPickerAreaBackground.vue';
 import ColorPickerAreaThumb from './ColorPickerAreaThumb.vue';

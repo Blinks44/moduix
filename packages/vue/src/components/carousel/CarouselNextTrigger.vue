@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { CarouselNextTrigger as ArkCarouselNextTrigger } from '@ark-ui/vue/carousel';
 import type { CarouselNextTriggerProps } from '@ark-ui/vue/carousel';
+import { CarouselNextTrigger as ArkCarouselNextTrigger } from '@ark-ui/vue/carousel';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronRightIcon } from '@/lib/moduix/icons/ui';
 import styles from './Carousel.module.css';
 

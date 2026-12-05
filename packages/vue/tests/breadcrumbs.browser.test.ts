@@ -1,8 +1,8 @@
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { h, nextTick, ref, shallowRef } from 'vue';
 import type { ComponentPublicInstance, VNodeChild } from 'vue';
+import { h, nextTick, ref, shallowRef } from 'vue';
 import {
   Breadcrumbs,
   BreadcrumbsEllipsis,

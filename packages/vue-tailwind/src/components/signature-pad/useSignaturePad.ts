@@ -1,8 +1,8 @@
 import { useFieldContext } from '@ark-ui/vue/field';
-import { useSignaturePad as useSignaturePadPrimitive } from '@ark-ui/vue/signature-pad';
 import type { UseSignaturePadProps } from '@ark-ui/vue/signature-pad';
-import { computed, toValue, unref } from 'vue';
+import { useSignaturePad as useSignaturePadPrimitive } from '@ark-ui/vue/signature-pad';
 import type { ComputedRef, MaybeRef } from 'vue';
+import { computed, toValue, unref } from 'vue';
 import type { SignaturePadApi } from './context';
 
 type SignaturePadHookProps = MaybeRef<UseSignaturePadProps> | undefined;

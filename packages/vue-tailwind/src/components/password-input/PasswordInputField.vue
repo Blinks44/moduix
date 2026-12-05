@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { PasswordInputControlProps } from '@ark-ui/vue/password-input';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import PasswordInputControl from './PasswordInputControl.vue';
 import PasswordInputIndicator from './PasswordInputIndicator.vue';
 import PasswordInputInput from './PasswordInputInput.vue';

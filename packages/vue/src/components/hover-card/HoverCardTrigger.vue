@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { HoverCardTrigger as ArkHoverCardTrigger } from '@ark-ui/vue/hover-card';
 import type { HoverCardTriggerProps } from '@ark-ui/vue/hover-card';
+import { HoverCardTrigger as ArkHoverCardTrigger } from '@ark-ui/vue/hover-card';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './HoverCard.module.css';
 
 defineOptions({ inheritAttrs: false });

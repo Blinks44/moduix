@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
+import { ark } from '@ark-ui/vue/factory';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import type { InputGroupAddonAlign } from './context';
 import styles from './InputGroup.module.css';
 

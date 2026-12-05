@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { ScrollAreaCorner as ArkScrollAreaCorner } from '@ark-ui/vue/scroll-area';
 import type { ScrollAreaCornerProps } from '@ark-ui/vue/scroll-area';
+import { ScrollAreaCorner as ArkScrollAreaCorner } from '@ark-ui/vue/scroll-area';
 import { useAttrs } from 'vue';
 
 defineOptions({ inheritAttrs: false });

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { SplitterRootProvider as ArkSplitterRootProvider, useSplitter } from '@ark-ui/vue/splitter';
 import type {
   SplitterExpandCollapseDetails,
   SplitterPanelData,
@@ -7,9 +6,10 @@ import type {
   SplitterResizeEndDetails,
   SplitterRootProps,
 } from '@ark-ui/vue/splitter';
+import { SplitterRootProvider as ArkSplitterRootProvider, useSplitter } from '@ark-ui/vue/splitter';
 import { clsx } from 'clsx';
-import { computed, ref, toRef, useAttrs, watchEffect } from 'vue';
 import type { HTMLAttributes, StyleValue } from 'vue';
+import { computed, ref, toRef, useAttrs, watchEffect } from 'vue';
 import splitterStyles from '../splitter/Splitter.module.css';
 import { provideSidebarContext, type SidebarSide } from './context';
 import styles from './Sidebar.module.css';

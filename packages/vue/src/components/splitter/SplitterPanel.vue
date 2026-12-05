@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SplitterPanel as ArkSplitterPanel } from '@ark-ui/vue/splitter';
 import type { SplitterPanelProps } from '@ark-ui/vue/splitter';
+import { SplitterPanel as ArkSplitterPanel } from '@ark-ui/vue/splitter';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Splitter.module.css';
 
 defineOptions({ inheritAttrs: false });

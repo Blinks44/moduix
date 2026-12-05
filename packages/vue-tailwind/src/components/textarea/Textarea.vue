@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { FieldTextarea as ArkFieldTextarea } from '@ark-ui/vue/field';
 import type { FieldTextareaProps } from '@ark-ui/vue/field';
+import { FieldTextarea as ArkFieldTextarea } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import { cva } from 'class-variance-authority';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

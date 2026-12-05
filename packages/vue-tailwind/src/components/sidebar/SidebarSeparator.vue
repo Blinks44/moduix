@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
-import Separator from '../separator/Separator.vue';
 import type { Props as SeparatorProps } from '../separator/Separator.vue';
+import Separator from '../separator/Separator.vue';
 
 defineOptions({ inheritAttrs: false });
 

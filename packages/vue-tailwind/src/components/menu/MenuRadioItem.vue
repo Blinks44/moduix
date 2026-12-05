@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuRadioItem as ArkMenuRadioItem } from '@ark-ui/vue/menu';
 import type { MenuRadioItemProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuRadioItem as ArkMenuRadioItem } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { menuItemStyles } from './Menu.variants';
 

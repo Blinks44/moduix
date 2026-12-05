@@ -5,8 +5,8 @@ import {
   SplitterRootProvider,
   useSplitter,
 } from '@moduix/vue/splitter';
-import { computed, onMounted, onUnmounted, ref, watchEffect } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { computed, onMounted, onUnmounted, ref, watchEffect } from 'vue';
 import styles from '@/components/examples/splitter/splitter-dynamic-collapsible.module.css';
 
 const rootRef = ref<ComponentPublicInstance>();

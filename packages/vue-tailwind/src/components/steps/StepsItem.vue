@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { StepsItem as ArkStepsItem } from '@ark-ui/vue/steps';
 import type { StepsItemProps } from '@ark-ui/vue/steps';
-import { useAttrs } from 'vue';
+import { StepsItem as ArkStepsItem } from '@ark-ui/vue/steps';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

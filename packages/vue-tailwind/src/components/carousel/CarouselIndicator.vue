@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { CarouselIndicator as ArkCarouselIndicator } from '@ark-ui/vue/carousel';
 import type { CarouselIndicatorProps } from '@ark-ui/vue/carousel';
-import { useAttrs } from 'vue';
+import { CarouselIndicator as ArkCarouselIndicator } from '@ark-ui/vue/carousel';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

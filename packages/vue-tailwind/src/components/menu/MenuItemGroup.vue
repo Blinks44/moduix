@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { MenuItemGroup as ArkMenuItemGroup } from '@ark-ui/vue/menu';
 import type { MenuItemGroupProps } from '@ark-ui/vue/menu';
-import { useAttrs } from 'vue';
+import { MenuItemGroup as ArkMenuItemGroup } from '@ark-ui/vue/menu';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

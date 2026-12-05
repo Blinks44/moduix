@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { AccordionItemIndicator as ArkAccordionItemIndicator } from '@ark-ui/vue/accordion';
 import type { AccordionItemIndicatorProps } from '@ark-ui/vue/accordion';
+import { AccordionItemIndicator as ArkAccordionItemIndicator } from '@ark-ui/vue/accordion';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 import styles from './Accordion.module.css';
 

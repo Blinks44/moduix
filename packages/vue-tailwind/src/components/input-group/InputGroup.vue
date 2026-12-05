@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { HTMLArkProps } from '@ark-ui/vue/factory';
 import { ark } from '@ark-ui/vue/factory';
-import { computed, provide, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, provide, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { InputGroupSizeContextKey, type InputGroupSize } from './context';
 import { inputGroupRootVariants } from './variants';

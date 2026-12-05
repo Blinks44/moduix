@@ -1,5 +1,5 @@
-import { useToc as useTocPrimitive } from '@ark-ui/svelte/toc';
 import type { UseTocProps, UseTocReturn } from '@ark-ui/svelte/toc';
+import { useToc as useTocPrimitive } from '@ark-ui/svelte/toc';
 
 const useToc = (props?: UseTocProps | (() => UseTocProps)): UseTocReturn =>
   useTocPrimitive(() => {

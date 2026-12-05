@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { FieldsetHelperText as ArkFieldsetHelperText } from '@ark-ui/vue/fieldset';
 import type { FieldsetHelperTextProps } from '@ark-ui/vue/fieldset';
-import { useAttrs } from 'vue';
+import { FieldsetHelperText as ArkFieldsetHelperText } from '@ark-ui/vue/fieldset';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

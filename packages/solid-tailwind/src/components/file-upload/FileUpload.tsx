@@ -5,8 +5,8 @@ import {
   useFileUpload,
   useFileUploadContext,
 } from '@ark-ui/solid/file-upload';
-import { For, children as resolveChildren, splitProps } from 'solid-js';
 import type { ComponentProps } from 'solid-js';
+import { For, children as resolveChildren, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';
 import { FileIcon, TrashIcon, UploadIcon } from '@/lib/moduix/icons/ui';
 

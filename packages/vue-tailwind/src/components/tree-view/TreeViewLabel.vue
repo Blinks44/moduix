@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { TreeViewLabel as ArkTreeViewLabel } from '@ark-ui/vue/tree-view';
 import type { TreeViewLabelProps } from '@ark-ui/vue/tree-view';
-import { useAttrs } from 'vue';
+import { TreeViewLabel as ArkTreeViewLabel } from '@ark-ui/vue/tree-view';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { NavigationMenuArrow as ArkNavigationMenuArrow } from '@ark-ui/vue/navigation-menu';
 import type { NavigationMenuArrowProps } from '@ark-ui/vue/navigation-menu';
+import { NavigationMenuArrow as ArkNavigationMenuArrow } from '@ark-ui/vue/navigation-menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './NavigationMenu.module.css';
 
 defineOptions({ inheritAttrs: false });

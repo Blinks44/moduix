@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MenuRadioItem as ArkMenuRadioItem } from '@ark-ui/vue/menu';
 import type { MenuRadioItemProps } from '@ark-ui/vue/menu';
+import { MenuRadioItem as ArkMenuRadioItem } from '@ark-ui/vue/menu';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Menu.module.css';
 
 defineOptions({ inheritAttrs: false });

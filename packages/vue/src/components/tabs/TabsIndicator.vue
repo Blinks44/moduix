@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabIndicator as ArkTabIndicator } from '@ark-ui/vue/tabs';
 import type { TabIndicatorProps } from '@ark-ui/vue/tabs';
+import { TabIndicator as ArkTabIndicator } from '@ark-ui/vue/tabs';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tabs.module.css';
 
 defineOptions({ inheritAttrs: false });

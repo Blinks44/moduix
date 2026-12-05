@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { AngleSliderRoot as ArkAngleSliderRoot } from '@ark-ui/vue/angle-slider';
 import type { AngleSliderRootProps } from '@ark-ui/vue/angle-slider';
-import { useAttrs } from 'vue';
+import { AngleSliderRoot as ArkAngleSliderRoot } from '@ark-ui/vue/angle-slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

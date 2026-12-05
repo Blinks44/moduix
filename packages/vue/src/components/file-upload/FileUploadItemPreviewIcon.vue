@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes, SVGAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { FileIcon } from '@/lib/moduix/icons/ui';
 import styles from './FileUpload.module.css';
 

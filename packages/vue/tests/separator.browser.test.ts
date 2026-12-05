@@ -2,8 +2,8 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { createSSRApp, ref } from 'vue';
 import { Separator } from '@/index';
 import TestSeparator from './fixtures/TestSeparator.vue';
 

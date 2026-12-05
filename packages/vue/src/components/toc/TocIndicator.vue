@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TocIndicator as ArkTocIndicator } from '@ark-ui/vue/toc';
 import type { TocIndicatorProps } from '@ark-ui/vue/toc';
+import { TocIndicator as ArkTocIndicator } from '@ark-ui/vue/toc';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Toc.module.css';
 
 defineOptions({ inheritAttrs: false });

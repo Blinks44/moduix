@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { TreeView, TreeViewLabel, TreeViewTree, createTreeCollection } from '@moduix/vue/tree-view';
 import type { TreeViewLoadChildrenDetails } from '@moduix/vue/tree-view';
+import { TreeView, TreeViewLabel, TreeViewTree, createTreeCollection } from '@moduix/vue/tree-view';
 import { shallowRef } from 'vue';
 import FileTreeNode from './AsyncLoadingTreeNode.vue';
 

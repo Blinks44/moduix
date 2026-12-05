@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FieldRequiredIndicator as ArkFieldRequiredIndicator } from '@ark-ui/vue/field';
 import type { FieldRequiredIndicatorProps as ArkFieldRequiredIndicatorProps } from '@ark-ui/vue/field';
+import { FieldRequiredIndicator as ArkFieldRequiredIndicator } from '@ark-ui/vue/field';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Field.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { ToastCloseTrigger as ArkToastCloseTrigger } from '@ark-ui/vue/toast';
 import type { ToastCloseTriggerProps } from '@ark-ui/vue/toast';
+import { ToastCloseTrigger as ArkToastCloseTrigger } from '@ark-ui/vue/toast';
 import { clsx } from 'clsx';
-import { computed, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { useA11yLabels } from '@/lib/moduix/a11yLabels';
 import CloseButton from '../close-button/CloseButton.vue';
 import styles from './Toast.module.css';

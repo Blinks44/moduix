@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { CollapsibleContent as ArkCollapsibleContent } from '@ark-ui/vue/collapsible';
 import type { CollapsibleContentProps } from '@ark-ui/vue/collapsible';
-import { useAttrs } from 'vue';
+import { CollapsibleContent as ArkCollapsibleContent } from '@ark-ui/vue/collapsible';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

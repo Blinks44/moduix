@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabList as ArkTabList } from '@ark-ui/vue/tabs';
 import type { TabListProps } from '@ark-ui/vue/tabs';
+import { TabList as ArkTabList } from '@ark-ui/vue/tabs';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tabs.module.css';
 
 defineOptions({ inheritAttrs: false });

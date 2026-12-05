@@ -2,8 +2,8 @@ import { FieldLabel, FieldRoot } from '@ark-ui/vue/field';
 import { page } from '@rstest/browser';
 import { expect, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { nextTick, ref } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
+import { nextTick, ref } from 'vue';
 import { NativeSelect } from '@/index';
 
 const components = {

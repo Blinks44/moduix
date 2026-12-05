@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { SignaturePad, SignaturePadCanvas, SignaturePadLabel } from '@moduix/vue/signature-pad';
 import type { SignaturePadDrawEndDetails } from '@moduix/vue/signature-pad';
+import { SignaturePad, SignaturePadCanvas, SignaturePadLabel } from '@moduix/vue/signature-pad';
 import { Stack } from '@moduix/vue/stack';
 import { ref } from 'vue';
 import styles from '@/components/examples/signature-pad/signature-pad-image-preview.module.css';

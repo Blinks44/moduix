@@ -2,8 +2,8 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, defineComponent, nextTick, ref, shallowRef } from 'vue';
 import type { Component, ComponentPublicInstance, PropType } from 'vue';
+import { createSSRApp, defineComponent, nextTick, ref, shallowRef } from 'vue';
 import type {
   TreeViewRenameCompleteDetails,
   TreeViewRenameStartDetails,

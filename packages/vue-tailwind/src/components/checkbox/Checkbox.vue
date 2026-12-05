@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import {
-  CheckboxHiddenInput as ArkCheckboxHiddenInput,
-  CheckboxRoot as ArkCheckboxRoot,
-} from '@ark-ui/vue/checkbox';
 import type {
   CheckboxHiddenInputProps,
   CheckboxRootEmits,
   CheckboxRootProps,
 } from '@ark-ui/vue/checkbox';
-import { useAttrs } from 'vue';
+import {
+  CheckboxHiddenInput as ArkCheckboxHiddenInput,
+  CheckboxRoot as ArkCheckboxRoot,
+} from '@ark-ui/vue/checkbox';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import CheckboxControl from './CheckboxControl.vue';
 import CheckboxLabel from './CheckboxLabel.vue';

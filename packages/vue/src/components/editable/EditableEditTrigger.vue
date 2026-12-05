@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { EditableEditTrigger as ArkEditableEditTrigger } from '@ark-ui/vue/editable';
 import type { EditableEditTriggerProps } from '@ark-ui/vue/editable';
+import { EditableEditTrigger as ArkEditableEditTrigger } from '@ark-ui/vue/editable';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { PencilIcon } from '@/lib/moduix/icons/ui';
 import styles from './Editable.module.css';
 

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { FileUploadDropzone as ArkFileUploadDropzone } from '@ark-ui/vue/file-upload';
 import type { FileUploadDropzoneProps } from '@ark-ui/vue/file-upload';
+import { FileUploadDropzone as ArkFileUploadDropzone } from '@ark-ui/vue/file-upload';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './FileUpload.module.css';
 
 defineOptions({ inheritAttrs: false });

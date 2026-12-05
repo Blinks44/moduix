@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TagsInputItem as ArkTagsInputItem } from '@ark-ui/vue/tags-input';
 import type { TagsInputItemProps } from '@ark-ui/vue/tags-input';
+import { TagsInputItem as ArkTagsInputItem } from '@ark-ui/vue/tags-input';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './TagsInput.module.css';
 
 defineOptions({ inheritAttrs: false });

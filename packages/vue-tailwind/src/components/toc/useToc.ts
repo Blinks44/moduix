@@ -1,7 +1,7 @@
-import { useToc as useTocPrimitive } from '@ark-ui/vue/toc';
 import type { UseTocProps, UseTocReturn } from '@ark-ui/vue/toc';
-import { computed, toValue } from 'vue';
+import { useToc as useTocPrimitive } from '@ark-ui/vue/toc';
 import type { MaybeRef } from 'vue';
+import { computed, toValue } from 'vue';
 
 const useToc = (
   props: MaybeRef<UseTocProps>,

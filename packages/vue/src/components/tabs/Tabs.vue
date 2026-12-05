@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabsRoot as ArkTabsRoot } from '@ark-ui/vue/tabs';
 import type { TabsRootEmits, TabsRootProps } from '@ark-ui/vue/tabs';
+import { TabsRoot as ArkTabsRoot } from '@ark-ui/vue/tabs';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Tabs.module.css';
 
 defineOptions({ inheritAttrs: false });

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TabsRootProvider as ArkTabsRootProvider } from '@ark-ui/vue/tabs';
 import type { TabsRootProviderProps } from '@ark-ui/vue/tabs';
+import { TabsRootProvider as ArkTabsRootProvider } from '@ark-ui/vue/tabs';
 import { cva } from 'class-variance-authority';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import type { TabsSize, TabsVariant } from './Tabs.vue';
 

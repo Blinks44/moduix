@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SliderRoot as ArkSliderRoot } from '@ark-ui/vue/slider';
 import type { SliderRootEmits, SliderRootProps } from '@ark-ui/vue/slider';
-import { useAttrs } from 'vue';
+import { SliderRoot as ArkSliderRoot } from '@ark-ui/vue/slider';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 
 defineOptions({ inheritAttrs: false });

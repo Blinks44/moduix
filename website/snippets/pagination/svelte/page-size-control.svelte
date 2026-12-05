@@ -6,6 +6,7 @@
     PaginationNextTrigger,
     PaginationPrevTrigger,
   } from '@moduix/svelte/pagination';
+  import type { SelectValueChangeDetails } from '@moduix/svelte/select';
   import {
     Select,
     SelectContent,
@@ -18,7 +19,6 @@
     SelectValueText,
     createListCollection,
   } from '@moduix/svelte/select';
-  import type { SelectValueChangeDetails } from '@moduix/svelte/select';
   import styles from '@/components/examples/pagination/pagination-page-size-control.module.css';
 
   const pageSizes = createListCollection({

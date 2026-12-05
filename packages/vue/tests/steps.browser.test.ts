@@ -2,8 +2,9 @@ import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
 import { renderToString } from '@vue/server-renderer';
-import { createSSRApp, nextTick, defineComponent, ref } from 'vue';
 import type { ComponentPublicInstance, PropType } from 'vue';
+import { createSSRApp, nextTick, defineComponent, ref } from 'vue';
+import type { StepChangeDetails } from '@/index';
 import {
   Steps,
   StepsCompletedContent,
@@ -23,7 +24,6 @@ import {
   useStepsContext,
   useStepsItemContext,
 } from '@/index';
-import type { StepChangeDetails } from '@/index';
 import SsrSteps from './fixtures/SsrSteps.vue';
 
 const stepsComponents = {

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { SelectLabel as ArkSelectLabel } from '@ark-ui/vue/select';
 import type { SelectLabelProps } from '@ark-ui/vue/select';
+import { SelectLabel as ArkSelectLabel } from '@ark-ui/vue/select';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Select.module.css';
 
 defineOptions({ inheritAttrs: false });

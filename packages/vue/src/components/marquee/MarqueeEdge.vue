@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { MarqueeEdge as ArkMarqueeEdge } from '@ark-ui/vue/marquee';
 import type { MarqueeEdgeProps } from '@ark-ui/vue/marquee';
+import { MarqueeEdge as ArkMarqueeEdge } from '@ark-ui/vue/marquee';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './Marquee.module.css';
 
 defineOptions({ inheritAttrs: false });

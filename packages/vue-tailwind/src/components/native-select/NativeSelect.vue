@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import { ark } from '@ark-ui/vue/factory';
-import { useFieldContext } from '@ark-ui/vue/field';
 import type { FieldSelectProps } from '@ark-ui/vue/field';
+import { useFieldContext } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
-import { computed, mergeProps, unref, useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { computed, mergeProps, unref, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 

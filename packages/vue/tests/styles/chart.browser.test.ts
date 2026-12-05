@@ -1,8 +1,8 @@
 import { page } from '@rstest/browser';
 import { expect, rs, test } from '@rstest/core';
 import { render, screen } from '@testing-library/vue';
-import { h, ref } from 'vue';
 import type { ComponentPublicInstance, VNodeChild } from 'vue';
+import { h, ref } from 'vue';
 import {
   chartColors,
   Chart,

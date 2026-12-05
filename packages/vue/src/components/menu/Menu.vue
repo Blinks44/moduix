@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { MenuRoot as ArkMenuRoot } from '@ark-ui/vue/menu';
 import type { MenuRootEmits, MenuRootProps } from '@ark-ui/vue/menu';
+import { MenuRoot as ArkMenuRoot } from '@ark-ui/vue/menu';
 import { useAttrs } from 'vue';
 import type { PortalRef } from '@/lib/moduix/overlayPortal/context';
 import OverlayPortalProvider from '@/lib/moduix/overlayPortal/OverlayPortalProvider.vue';

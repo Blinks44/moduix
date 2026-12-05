@@ -1,5 +1,5 @@
-import { createSignal, splitProps } from 'solid-js';
 import type { ComponentProps, JSX } from 'solid-js';
+import { createSignal, splitProps } from 'solid-js';
 import type { Meta, StoryObj } from 'storybook-solidjs-vite';
 import { Button } from '@/components/button/Button';
 import {

@@ -14,8 +14,8 @@ import { barY, defineChart } from '@tanstack/charts';
 import { scaleBand } from '@tanstack/charts/scales/band';
 import { scaleLinear } from '@tanstack/charts/scales/linear';
 import { tooltip } from '@tanstack/charts/tooltip';
-import { h } from 'vue';
 import type { VNodeChild } from 'vue';
+import { h } from 'vue';
 import styles from '@/components/examples/chart/chart-dashboard-layout.module.css';
 
 const revenue = [

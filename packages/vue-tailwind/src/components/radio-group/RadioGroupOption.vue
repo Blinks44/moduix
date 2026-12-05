@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { RadioGroupItemHiddenInput } from '@ark-ui/vue/radio-group';
 import type { RadioGroupItemProps } from '@ark-ui/vue/radio-group';
-import { useAttrs } from 'vue';
+import { RadioGroupItemHiddenInput } from '@ark-ui/vue/radio-group';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import RadioGroupItem from './RadioGroupItem.vue';
 import RadioGroupItemControl from './RadioGroupItemControl.vue';
 import RadioGroupItemText from './RadioGroupItemText.vue';

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { TreeViewTree as ArkTreeViewTree } from '@ark-ui/vue/tree-view';
 import type { TreeViewTreeProps } from '@ark-ui/vue/tree-view';
+import { TreeViewTree as ArkTreeViewTree } from '@ark-ui/vue/tree-view';
 import { clsx } from 'clsx';
-import { useAttrs } from 'vue';
 import type { HTMLAttributes } from 'vue';
+import { useAttrs } from 'vue';
 import styles from './TreeView.module.css';
 
 defineOptions({ inheritAttrs: false });

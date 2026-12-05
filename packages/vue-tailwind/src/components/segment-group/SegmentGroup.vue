@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { SegmentGroupRootProvider as ArkSegmentGroupRootProvider } from '@ark-ui/vue/segment-group';
 import type { SegmentGroupRootEmits, SegmentGroupRootProps } from '@ark-ui/vue/segment-group';
-import { computed, useAttrs } from 'vue';
+import { SegmentGroupRootProvider as ArkSegmentGroupRootProvider } from '@ark-ui/vue/segment-group';
 import type { HTMLAttributes } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import useSegmentGroup from './useSegmentGroup';
 
