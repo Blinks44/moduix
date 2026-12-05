@@ -1,5 +1,14 @@
 # @moduix/react
 
+## 3.4.2
+
+### Patch Changes
+
+### - `Accordion` / `Collapsible`
+
+- 19a1c5d: measure initially open panel content on mount so the first close animates smoothly from its real size instead of collapsing to `0px` for one frame.
+  - `Toast`: bridge the vacated front-toast slot while stacked in `overlap` mode so closing the front toast keeps the remaining stack expanded without briefly collapsing and bouncing back.
+
 ## 3.4.1
 
 ### Patch Changes
