@@ -23,12 +23,14 @@
     flex: none;
     width: 2.75rem;
     height: var(--moduix-size-xs);
+    padding: var(--moduix-spacing-0-5);
     border: var(--moduix-border-width-sm) solid var(--moduix-switch-border-color, transparent);
     border-radius: var(--moduix-radius-full);
     background-color: var(
       --moduix-switch-bg,
       color-mix(in oklab, var(--moduix-input) 40%, var(--moduix-background))
     );
+    container-type: inline-size;
     user-select: none;
     transition:
       background-color var(--moduix-transition-default),
@@ -79,8 +81,9 @@
   /* Sized and placed against the track, so plain width and height overrides on the control keep it aligned. */
   .thumb {
     position: absolute;
-    top: 50%;
+    inset-block: 0;
     inset-inline-start: var(--moduix-spacing-0-5);
+    margin-block: auto;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -90,21 +93,19 @@
     background-color: var(--moduix-switch-thumb-bg, white);
     color: var(--moduix-muted-foreground);
     box-shadow: var(--moduix-shadow-sm);
-    translate: 0 -50%;
+    transform: translateX(0cqi) translateX(0%);
     transition:
-      inset-inline-start var(--moduix-transition-default),
-      translate var(--moduix-transition-default),
+      transform var(--moduix-transition-default),
       background-color var(--moduix-transition-default),
       color var(--moduix-transition-default);
 
     &[data-state='checked'] {
-      inset-inline-start: calc(100% - var(--moduix-spacing-0-5));
       background-color: var(--moduix-switch-thumb-bg, var(--moduix-primary-foreground));
       color: var(--moduix-primary);
-      translate: -100% -50%;
+      transform: translateX(100cqi) translateX(-100%);
 
       &[dir='rtl'] {
-        translate: 100% -50%;
+        transform: translateX(-100cqi) translateX(100%);
       }
     }
 
