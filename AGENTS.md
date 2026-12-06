@@ -9,9 +9,19 @@
 - `playgrounds/<framework>` and `playgrounds/<framework>-tailwind`: private playgrounds for parity checks when that adapter ships.
 - `starters/<framework>-vite`: standalone consumer apps using published npm packages; intentionally
   outside the workspace, each with its own lockfile. Validate with `pnpm run check:starters`.
+- `kits/<kit>`: overlay-only full-stack starter kits (Laravel, AdonisJS) outside the workspace,
+  built via `kits/registry.json` into `website/docs/public/r/kits`. Validate with `pnpm run check:kits`.
 - `website` - the Rspress documentation site, runnable component examples, and generated registry artifacts.
-- `packages/foundation/registry.json` and each public package's `registry.json` - source manifests for the hosted registries; each manifest owns files within its package.
+  Only English (`website/docs/en/`) is built and maintained; `website/docs/fr/` and `website/docs/ru/` remain frozen and excluded in `website/rspress.config.ts`.
+- `packages/foundation/registry.json`, `kits/registry.json`, `website/registry.json`, and each public package's `registry.json` - source manifests for the hosted registries.
+- `docs/` - repository memory for humans and agents: [`docs/CONTEXT.md`](docs/CONTEXT.md) (current state and next step), [`docs/decisions.md`](docs/decisions.md) (durable decisions), and [`docs/completed.md`](docs/completed.md) (completed milestones).
 - Root `.oxlintrc.json` and `.oxfmtrc.json` - shared linting and formatting configuration (oxlint and oxfmt are root devDependencies).
+
+## Memory and project docs
+
+- **Start of work:** read [`docs/CONTEXT.md`](docs/CONTEXT.md) and check relevant entries in [`docs/decisions.md`](docs/decisions.md) before changing established behavior. Compare memory with `git status` and actual code rather than assuming it is fresh.
+- **Decisions:** append `YYYY-MM-DD - decision - why (rejected: X - reason)` to [`docs/decisions.md`](docs/decisions.md) when an architectural or product decision is made or superseded.
+- **Before finishing or handing off:** update [`docs/CONTEXT.md`](docs/CONTEXT.md) (`State`, `Next step`, `Open questions`) and record completed milestones with actual verification in [`docs/completed.md`](docs/completed.md). Keep `docs/CONTEXT.md` under ~100 lines and never store secrets or machine-specific paths in `docs/`.
 
 ## README package-manager commands
 

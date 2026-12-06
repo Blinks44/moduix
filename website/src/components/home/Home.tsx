@@ -10,6 +10,9 @@ import { Input } from '@moduix/react/input';
 import {
   SegmentGroup,
   SegmentGroupIndicator,
+  SegmentGroupItem,
+  SegmentGroupItemHiddenInput,
+  SegmentGroupItemText,
   SegmentGroupItems,
 } from '@moduix/react/segment-group';
 import {
@@ -479,19 +482,37 @@ function Hero({
       <div className={styles.heroDemo}>
         <div className={styles.demoPanel}>
           <div className={styles.demoToolbar}>
-            <div className={styles.frameworkSwitch} role="group" aria-label={t('exampleFramework')}>
+            <SegmentGroup
+              size="md"
+              value={framework}
+              onValueChange={(details) => {
+                if (
+                  details.value === 'react' ||
+                  details.value === 'solid' ||
+                  details.value === 'vue' ||
+                  details.value === 'svelte'
+                ) {
+                  onFrameworkChange(details.value);
+                }
+              }}
+              className={styles.frameworkSwitch}
+              aria-label={t('exampleFramework')}
+            >
+              <SegmentGroupIndicator />
               {frameworks.map((item) => (
-                <button
+                <SegmentGroupItem
                   key={item.value}
-                  type="button"
-                  aria-pressed={framework === item.value}
-                  onClick={() => onFrameworkChange(item.value)}
+                  value={item.value}
+                  className={styles.frameworkSwitchItem}
                 >
-                  <FrameworkDot framework={item.value} />
-                  {item.label}
-                </button>
+                  <SegmentGroupItemText className={styles.frameworkSwitchLabel}>
+                    <FrameworkDot framework={item.value} />
+                    {item.label}
+                  </SegmentGroupItemText>
+                  <SegmentGroupItemHiddenInput />
+                </SegmentGroupItem>
               ))}
-            </div>
+            </SegmentGroup>
             <button
               type="button"
               className={styles.demoCodeToggle}

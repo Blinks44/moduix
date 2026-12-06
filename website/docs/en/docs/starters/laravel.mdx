@@ -1,0 +1,37 @@
+---
+title: Laravel starter kits
+description: Apply moduix Tailwind CSS v4 tokens and 23 starter components on top of official Laravel Rust and Go Inertia starters using the shadcn CLI.
+---
+
+import { LaravelStarterFlow } from '@/components/docs/starters';
+import { Card, Cards } from '@/components/mdx/Components';
+import styles from '@/components/docs/starters.module.css';
+
+# Laravel starter kits
+
+<p className={styles.intro}>
+  Overlay kits built for official Laravel Inertia starters. Each kit registers moduix in
+  components.json, loads Tailwind CSS v4 tokens, and installs 23 starter components from the moduix
+  registry.
+</p>
+
+## Setup
+
+<LaravelStarterFlow />
+
+## Next steps
+
+<Cards>
+  <Card
+    compact
+    title="AdonisJS v7 kits"
+    description="Apply moduix CSS Modules kits on top of official AdonisJS v7 React or Vue starters."
+    href="/docs/starters/adonis"
+  />
+  <Card
+    compact
+    title="Browse components"
+    description="Explore components with live examples and API references."
+    href="/docs/components"
+  />
+</Cards>

@@ -178,7 +178,7 @@ export function QuickStartFlow() {
         <div className={`${styles.group} ${styles.groupFull}`}>
           <p className={styles.groupLabel}>Framework</p>
           <SegmentGroup
-            size="sm"
+            size="lg"
             value={fw}
             onValueChange={(details) => {
               if (details.value) selectFramework(details.value);
@@ -202,7 +202,7 @@ export function QuickStartFlow() {
         <div className={styles.group}>
           <p className={styles.groupLabel}>Styling</p>
           <SegmentGroup
-            size="sm"
+            size="lg"
             value={st}
             onValueChange={(details) => {
               if (details.value) selectStyling(details.value);
@@ -223,7 +223,7 @@ export function QuickStartFlow() {
         <div className={styles.group}>
           <p className={styles.groupLabel}>Install</p>
           <SegmentGroup
-            size="sm"
+            size="lg"
             value={importStyle.value}
             onValueChange={(details) => {
               if (details.value) selectImportStyle(details.value);
