@@ -33,6 +33,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - kit: laravel-php-react
+            backend: php
+          - kit: laravel-php-vue
+            backend: php
+          - kit: laravel-php-svelte
+            backend: php
           - kit: laravel-rust-react
             backend: rust
           - kit: laravel-go-react
@@ -51,6 +57,20 @@ jobs:
         with:
           cache: true
           require-lockfile: true
+
+      - name: Setup PHP and Composer
+        if: matrix.backend == 'php'
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, pdo_sqlite, sqlite3, xml, zip
+          tools: composer:v2
+
+      - name: Install Laravel Installer (PHP)
+        if: matrix.backend == 'php'
+        run: |
+          composer global require laravel/installer
+          echo "$(composer global config bin-dir --absolute)" >> "$GITHUB_PATH"
 
       - name: Setup Rust toolchain
         if: matrix.backend == 'rust'

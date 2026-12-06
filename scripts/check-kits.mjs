@@ -17,9 +17,82 @@ import { fileURLToPath } from 'node:url';
 const rootDir = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const kitsDir = join(rootDir, 'kits');
 const builtRegistryDir = join(rootDir, 'website/docs/public/r');
-const shadcnBin = join(rootDir, 'node_modules/.bin/shadcn');
+const shadcnEntry = join(rootDir, 'node_modules/shadcn/dist/index.js');
 
 const KIT_CONFIGS = {
+  'laravel-php-react': {
+    upstream: 'https://github.com/laravel/react-starter-kit.git',
+    branch: 'main',
+    scaffold: ['laravel', 'new', 'my-app', '--react', '--no-interaction'],
+    installMode: 'init-overlay',
+    clearPaths: ['resources/js/components/ui'],
+    phpSetup: true,
+    expectedRegistry: '@moduix-react-tailwind',
+    expectedFiles: [
+      'components.json',
+      'resources/css/app.css',
+      'resources/js/lib/moduix/styles/style.css',
+      'resources/js/lib/moduix/cn.ts',
+      'resources/js/components/ui/button/Button.tsx',
+      'resources/js/components/ui/dialog/Dialog.tsx',
+      'resources/js/components/ui/pin-input/PinInput.tsx',
+      'resources/js/components/ui/placeholder-pattern.tsx',
+    ],
+    frontendChecks: [
+      ['npm', 'run', 'build:ssr'],
+      ['npm', 'run', 'types:check'],
+      ['npm', 'run', 'check'],
+    ],
+    backendCheck: { bin: 'php', args: ['artisan', 'test'] },
+  },
+  'laravel-php-vue': {
+    upstream: 'https://github.com/laravel/vue-starter-kit.git',
+    branch: 'main',
+    scaffold: ['laravel', 'new', 'my-app', '--vue', '--no-interaction'],
+    installMode: 'init-overlay',
+    clearPaths: ['resources/js/components/ui'],
+    phpSetup: true,
+    expectedRegistry: '@moduix-vue-tailwind',
+    expectedFiles: [
+      'components.json',
+      'resources/css/app.css',
+      'resources/js/lib/moduix/styles/style.css',
+      'resources/js/lib/moduix/cn.ts',
+      'resources/js/components/ui/button/Button.vue',
+      'resources/js/components/ui/dialog/Dialog.vue',
+      'resources/js/components/ui/pin-input/PinInput.vue',
+    ],
+    frontendChecks: [
+      ['npm', 'run', 'build:ssr'],
+      ['npm', 'run', 'types:check'],
+      ['npm', 'run', 'check'],
+    ],
+    backendCheck: { bin: 'php', args: ['artisan', 'test'] },
+  },
+  'laravel-php-svelte': {
+    upstream: 'https://github.com/laravel/svelte-starter-kit.git',
+    branch: 'main',
+    scaffold: ['laravel', 'new', 'my-app', '--svelte', '--no-interaction'],
+    installMode: 'init-overlay',
+    clearPaths: ['resources/js/components/ui'],
+    phpSetup: true,
+    expectedRegistry: '@moduix-svelte-tailwind',
+    expectedFiles: [
+      'components.json',
+      'resources/css/app.css',
+      'resources/js/lib/moduix/styles/style.css',
+      'resources/js/lib/moduix/cn.ts',
+      'resources/js/components/ui/button/Button.svelte',
+      'resources/js/components/ui/dialog/Dialog.svelte',
+      'resources/js/components/ui/pin-input/PinInput.svelte',
+    ],
+    frontendChecks: [
+      ['npm', 'run', 'build:ssr'],
+      ['npm', 'run', 'types:check'],
+      ['npm', 'run', 'check'],
+    ],
+    backendCheck: { bin: 'php', args: ['artisan', 'test'] },
+  },
   'laravel-rust-react': {
     upstream: 'https://github.com/laravel/rust.git',
     branch: '0.x',
@@ -288,6 +361,12 @@ async function main() {
         await run('npm', ['install'], { cwd: appDir });
       }
 
+      if (config.clearPaths) {
+        for (const relPath of config.clearPaths) {
+          rmSync(join(appDir, relPath), { recursive: true, force: true });
+        }
+      }
+
       if (config.installMode === 'overlay-add') {
         cpSync(join(kitsDir, kitName), appDir, { recursive: true, force: true });
         const componentsJsonPath = join(appDir, 'components.json');
@@ -296,22 +375,74 @@ async function main() {
           `${baseUrl}/r/`,
         );
         writeFileSync(componentsJsonPath, componentsJson);
-        await run(shadcnBin, ['add', `${baseUrl}/r/kits/${kitName}.json`, '--overwrite', '--yes'], {
-          cwd: appDir,
-        });
+        await run(
+          process.execPath,
+          [shadcnEntry, 'add', `${baseUrl}/r/kits/${kitName}.json`, '--overwrite', '--yes'],
+          {
+            cwd: appDir,
+          },
+        );
       } else {
-        await run(shadcnBin, ['init', `${baseUrl}/r/kits/${kitName}.json`, '--force', '--yes'], {
-          cwd: appDir,
-        });
+        await run(
+          process.execPath,
+          [
+            shadcnEntry,
+            'init',
+            `${baseUrl}/r/kits/${kitName}.json`,
+            '--force',
+            '--yes',
+            '--no-reinstall',
+          ],
+          {
+            cwd: appDir,
+          },
+        );
+        if (config.installMode === 'init-overlay') {
+          cpSync(join(kitsDir, kitName), appDir, { recursive: true, force: true });
+        }
       }
 
       verifyInstalledKit(kitName, item, appDir, config);
 
-      for (const [cmd, ...cmdArgs] of config.frontendChecks) {
-        await run(cmd, cmdArgs, { cwd: appDir });
+      let skipPhpDependentChecks = false;
+      if (config.phpSetup) {
+        const hasPhp = hasCommand('php') && hasCommand('composer');
+        if (!hasPhp) {
+          if (requireBackend) {
+            throw new Error('Required backend binaries not found: php and composer');
+          }
+          console.log(
+            `${kitName}: skipping PHP-dependent checks (php/composer not installed locally)`,
+          );
+          skipPhpDependentChecks = true;
+        } else if (!existsSync(join(appDir, 'vendor'))) {
+          await run('composer', ['install', '--no-interaction'], { cwd: appDir });
+          const envPath = join(appDir, '.env');
+          const envExamplePath = join(appDir, '.env.example');
+          if (!existsSync(envPath) && existsSync(envExamplePath)) {
+            cpSync(envExamplePath, envPath);
+          }
+          const sqlitePath = join(appDir, 'database/database.sqlite');
+          if (!existsSync(sqlitePath)) {
+            writeFileSync(sqlitePath, '');
+          }
+          await run('php', ['artisan', 'key:generate', '--ansi'], { cwd: appDir });
+          await run('php', ['artisan', 'migrate', '--force', '--ansi'], { cwd: appDir });
+        }
+        if (!skipPhpDependentChecks) {
+          await run('php', ['artisan', 'wayfinder:generate', '--with-form', '--no-interaction'], {
+            cwd: appDir,
+          });
+        }
       }
 
-      if (config.backendCheck) {
+      if (!skipPhpDependentChecks) {
+        for (const [cmd, ...cmdArgs] of config.frontendChecks) {
+          await run(cmd, cmdArgs, { cwd: appDir });
+        }
+      }
+
+      if (config.backendCheck && !skipPhpDependentChecks) {
         const available = hasCommand(config.backendCheck.bin);
         if (available) {
           await run(config.backendCheck.bin, config.backendCheck.args, { cwd: appDir });
