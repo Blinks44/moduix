@@ -462,10 +462,7 @@ test('preserves the mixed-state slot and default mixed/check icons', async () =>
   );
 });
 
-// Zag focuses the rename input before Vue removes `hidden`.
-// Bare Ark reproduces this. Re-enable after upstream fixes post-render rename focus.
-
-test.skip('preserves rename input asChild refs, attrs, and native rename completion', async () => {
+test('preserves rename input asChild refs, attrs, and native rename completion', async () => {
   const order: string[] = [];
   const renameStart = rs.fn((_details: TreeViewRenameStartDetails<FileNode>) =>
     order.push('start'),

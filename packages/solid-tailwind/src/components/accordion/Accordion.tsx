@@ -4,11 +4,10 @@ import {
   useAccordionContext,
   useAccordionItemContext,
 } from '@ark-ui/solid/accordion';
-import { useCollapsibleContext } from '@ark-ui/solid/collapsible';
 import type { HTMLArkProps } from '@ark-ui/solid/factory';
 import { ark } from '@ark-ui/solid/factory';
 import type { ComponentProps } from 'solid-js';
-import { children, onMount, splitProps } from 'solid-js';
+import { children, splitProps } from 'solid-js';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 
@@ -89,15 +88,6 @@ function AccordionItemIndicator(props: ComponentProps<typeof AccordionPrimitive.
 
 function AccordionItemContent(props: ComponentProps<typeof AccordionPrimitive.ItemContent>) {
   const [local, others] = splitProps(props, ['class']);
-  const collapsible = useCollapsibleContext();
-
-  // Upstream workaround (@zag-js/collapsible): initially open panels keep --height/--width at 0
-  // until the first toggle, causing a 1-frame collapse on first close. Remove once fixed upstream.
-  onMount(() => {
-    if (collapsible().open) {
-      collapsible().measureSize();
-    }
-  });
 
   return (
     <AccordionPrimitive.ItemContent

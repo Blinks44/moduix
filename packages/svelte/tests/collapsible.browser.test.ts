@@ -125,16 +125,3 @@ test('keeps provider and descendant context composition connected', async () => 
     true,
   );
 });
-
-test('measures initially open content on mount before the first close', async () => {
-  render(TestCollapsible, { props: { defaultOpen: true } });
-
-  const content = screen
-    .getByText('Keep this safe.')
-    .closest('[data-slot="collapsible-content"]') as HTMLElement;
-
-  await expect
-    .poll(() => Number.parseFloat(content.style.getPropertyValue('--height')))
-    .toBeGreaterThan(0);
-  expect(content.getAttribute('data-state')).toBeNull();
-});

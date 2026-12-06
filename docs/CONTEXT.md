@@ -20,15 +20,14 @@
   - Fixed a hosted registry target filename mismatch (`TooltipBody` -> `TooltipPanel`) in `packages/{vue,vue-tailwind,svelte,svelte-tailwind}/registry.json` and rebuilt `website/docs/public/r/`.
   - Fixed `PackageManagerTabs` tab-sync index mismatch on AdonisJS and Laravel PHP starter docs (`website/src/components/docs/starters.tsx`).
   - Fixed `Switch` thumb overshoot on mobile WebKit/Safari by animating a single GPU-composited `transform` (`translateX(0cqi) translateX(0%)` <-> `translateX(100cqi) translateX(-100%)`) on a `container-type: inline-size` track across all 8 adapters, with patch changeset `.changeset/switch-thumb-single-transform.md`.
+  - Removed resolved/unneeded Ark UI and Zag workarounds: Vue `NativeSelect` restored to `ArkFieldSelect`, React `TocRootProvider` simplified, Vue `TreeView` `#4181` F2 rename test unskipped, and `Accordion`/`Collapsible` mount `measureSize()` workaround removed across all 8 adapters (`@zag-js/collapsible@1.49.0` already measures synchronously inside `rAF` before first paint).
 
 ## Next step
 
 1. Review, commit, and open a PR for `docs/starters-flow` into `main` once approved.
-2. File upstream issues in `chakra-ui/zag` with minimal React StackBlitz repros for the two temporary workarounds:
-   - `@zag-js/collapsible` unmeasured initial open height jump (`packages/*/src/components/collapsible/*` and `accordion/*`).
-   - `@zag-js/toast` hover-collapse jump between `removeDelay` and translate transition end (`packages/*/src/components/toast/*`).
+2. File verified upstream Wave 1 issues in `chakra-ui/zag` and `chakra-ui/ark` using the minimal repros in `Blinks44/zag-ark-repros` (7 repros: `toast` hover-collapse, `signature-pad` readOnly, `signature-pad` Vue controlled paths, `angle-slider`/`rating-group` rAF focus-visible, `DatePicker` Field context, Vue `SegmentGroup` props, Svelte `Editable`/`DatePickerValueText` types).
 
 ## Open questions
 
-- Remove the temporary `Collapsible`/`Accordion` and `Toast` workarounds (marked with `TODO` comments in packages) once upstream fixes ship in `@zag-js/*` and `@ark-ui/*`.
+- Remove remaining upstream workarounds (such as `Toast` overlap hover-collapse bridge) once upstream fixes ship in `@zag-js/*` and `@ark-ui/*`.
 - Decide later whether to delete or reactivate the frozen `website/docs/fr/` and `website/docs/ru/` directories.
