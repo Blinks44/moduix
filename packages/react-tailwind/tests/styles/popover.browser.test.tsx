@@ -80,4 +80,3 @@ test('applies Tailwind defaults to visual parts and lets consumer utilities over
     .element(page.getByRole('button', { name: 'Open preferences' }))
     .toHaveCSS('padding-left', '8px');
 });
-// Zag 1.43.3 checks the title before lazy content mounts; enable after the upstream fix.

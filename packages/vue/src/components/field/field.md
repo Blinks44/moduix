@@ -16,8 +16,7 @@ Ark prop, context, and hook types.
 control inside it. Those controls preserve native Ark props, `v-model`, events, and `asChild`.
 
 Initialize Vue models in the parent. A native form reset does not emit input/change events: reset
-the bound refs in the form's reset handler. Ark Vue 5.39.3 binds `value` even when `modelValue` is
-absent, clearing an input's `defaultValue` and a select's initial option, so use `v-model`.
+the bound refs in the form's reset handler.
 
 ## Preservation notes
 

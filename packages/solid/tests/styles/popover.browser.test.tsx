@@ -83,5 +83,3 @@ test('forwards refs through native parts and keeps asChild composition native', 
   expect(composedTriggerRef).toBeUndefined();
   expect(closeIconRef).toBeUndefined();
 });
-
-// Zag 1.43.3 checks the title before lazy content mounts; enable after the upstream fix.
