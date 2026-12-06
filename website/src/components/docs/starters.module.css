@@ -615,31 +615,6 @@
   mask: url('../../../docs/public/starters/github.svg') center / contain no-repeat;
 }
 
-:global(body .rp-doc):has(.intro) {
-  margin-top: -0.5rem;
-
-  :global(.moduix-doc-description) {
-    max-width: 40rem;
-  }
-
-  :global(.moduix-doc-actions) {
-    float: right;
-    margin: 1.25rem 0 0 1.25rem;
-  }
-
-  h2 {
-    clear: both;
-  }
-}
-
-.intro {
-  max-width: 36rem;
-  margin-block: 1.25rem 1.75rem;
-  color: var(--rp-c-text-2);
-  font-size: 0.875rem;
-  line-height: 1.375rem;
-}
-
 .quickStartIntro {
   margin-bottom: 1.5rem;
 }
@@ -679,11 +654,6 @@
   .kitBannerActions {
     grid-column: 2;
     justify-self: start;
-  }
-
-  :global(body .rp-doc):has(.intro) :global(.moduix-doc-actions) {
-    float: none;
-    margin: 1.25rem 0;
   }
 }
 

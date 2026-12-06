@@ -62,6 +62,14 @@ function PreviewStatus({ status }: { status: 'loading' | 'ready' | 'error' }) {
   return null;
 }
 
+// Load Tailwind utilities only when a reader switches previews to Tailwind CSS so CSS Modules
+// pages do not parse or match thousands of unused utility rules.
+let tailwindStylesPromise: Promise<unknown> | null = null;
+function loadTailwindStyles() {
+  tailwindStylesPromise ??= import('../../../theme/tailwind-preview.css');
+  return tailwindStylesPromise;
+}
+
 function LiveReactPreview({ load }: { load: () => Promise<{ default: ComponentType }> }) {
   const [Component, setComponent] = useState<ComponentType | null>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
@@ -71,8 +79,8 @@ function LiveReactPreview({ load }: { load: () => Promise<{ default: ComponentTy
     setStatus('loading');
     setComponent(null);
 
-    load()
-      .then((module) => {
+    Promise.all([loadTailwindStyles(), load()])
+      .then(([, module]) => {
         if (cancelled) return;
         setComponent(() => module.default);
         setStatus('ready');
@@ -107,9 +115,11 @@ function LiveReactPreview({ load }: { load: () => Promise<{ default: ComponentTy
 function LivePreview({
   framework,
   load,
+  tailwind = false,
 }: {
   framework: LiveFramework;
   load: LiveExamples[LiveFramework];
+  tailwind?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
@@ -125,8 +135,8 @@ function LivePreview({
     let unmount: Unmount | undefined;
     setStatus('loading');
 
-    load()
-      .then(async (module) => {
+    Promise.all([tailwind ? loadTailwindStyles() : Promise.resolve(), load()])
+      .then(async ([, module]) => {
         if (cancelled) return;
         unmount = await mounters[framework](module.default as never, target);
         if (cancelled) {
@@ -146,7 +156,7 @@ function LivePreview({
       unmount?.();
       target.removeEventListener('submit', preventSubmit);
     };
-  }, [framework, load]);
+  }, [framework, load, tailwind]);
 
   return (
     <>
@@ -178,6 +188,7 @@ function FrameworkPreview({
         key={`${framework.value}-tailwind`}
         framework={framework.value}
         load={liveTailwind[framework.value]}
+        tailwind
       />
     );
   }

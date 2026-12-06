@@ -21,6 +21,7 @@
   - Fixed `PackageManagerTabs` tab-sync index mismatch on AdonisJS and Laravel PHP starter docs (`website/src/components/docs/starters.tsx`).
   - Fixed `Switch` thumb overshoot on mobile WebKit/Safari by animating a single GPU-composited `transform` (`translateX(0cqi) translateX(0%)` <-> `translateX(100cqi) translateX(-100%)`) on a `container-type: inline-size` track across all 8 adapters, with patch changeset `.changeset/switch-thumb-single-transform.md`.
   - Removed resolved/unneeded Ark UI and Zag workarounds: Vue `NativeSelect` restored to `ArkFieldSelect`, React `TocRootProvider` simplified, Vue `TreeView` `#4181` F2 rename test unskipped, and `Accordion`/`Collapsible` mount `measureSize()` workaround removed across all 8 adapters (`@zag-js/collapsible@1.49.0` already measures synchronously inside `rAF` before first paint).
+  - Fixed production interaction lag on `moduix.dev`: lazy-loaded `tailwind-preview.css` on demand, filtered lazy preview CSS (Tailwind + Solid/Vue/Svelte adapters) out of Rspress's global `styles.*.css` cache group (1.42 MB -> 653 KB, 1 `@layer moduix.components` instead of 4), replaced `:global(body):has(.root)` on 404 with `body[data-not-found]`, removed dead `.rp-doc:has(.intro)` rules in `starters.module.css`, and replaced `:has(> .clearTrigger:not([hidden]))` in `Select` across all 8 adapters with `:has(> .clearTrigger)` + `:not([data-placeholder-shown])` (`.changeset/select-avoid-has-hidden.md`).
 
 ## Next step
 

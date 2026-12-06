@@ -66,7 +66,7 @@
     }
 
     /* Reserve room for the clear action too; the text keeps a 10px gap before it. */
-    .control:has(> .clearTrigger:not([hidden])) > & {
+    .control:has(> .clearTrigger) > &:not([data-placeholder-shown]) {
       padding-inline-end: calc(
         var(--_select-action-offset) + var(--_select-action-size) * 2 + var(--moduix-spacing-0-5) +
           var(--moduix-spacing-2-5)
