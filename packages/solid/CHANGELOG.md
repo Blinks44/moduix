@@ -1,5 +1,21 @@
 # @moduix/solid
 
+## 3.4.3
+
+### Patch Changes
+
+### Accordion / Collapsible
+
+- 8b2b59f: Remove the redundant mount-time `measureSize()` workaround now that `@zag-js/collapsible` measures panel height before the first close frame paints.
+
+### Select
+
+- 8b2b59f: Replace the `:has(> .clearTrigger:not([hidden]))` selector with `:has(> .clearTrigger)` paired with `:not([data-placeholder-shown])` on the trigger so toggling `[hidden]` on other elements does not trigger document-wide style invalidation.
+
+### Switch
+
+- 8b2b59f: Animate thumb movement with a single `cqi` transform instead of competing `inset-inline-start` and `translate` transitions to prevent overshoot on mobile WebKit.
+
 ## 3.4.2
 
 ### Patch Changes
