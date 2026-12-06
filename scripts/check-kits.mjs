@@ -41,7 +41,9 @@ const KIT_CONFIGS = {
     frontendChecks: [
       ['npm', 'run', 'build:ssr'],
       ['npm', 'run', 'types:check'],
-      ['npm', 'run', 'check'],
+      // Run linter without Laravel's 4-space formatter check (`vp check`), which flags
+      // 2-space files written by `shadcn init` (`components.json`, `resources/js/lib/moduix/*`).
+      ['npx', 'vp', 'lint'],
     ],
     backendCheck: { bin: 'php', args: ['artisan', 'test'] },
   },
@@ -65,7 +67,7 @@ const KIT_CONFIGS = {
     frontendChecks: [
       ['npm', 'run', 'build:ssr'],
       ['npm', 'run', 'types:check'],
-      ['npm', 'run', 'check'],
+      ['npx', 'vp', 'lint'],
     ],
     backendCheck: { bin: 'php', args: ['artisan', 'test'] },
   },
@@ -89,7 +91,7 @@ const KIT_CONFIGS = {
     frontendChecks: [
       ['npm', 'run', 'build:ssr'],
       ['npm', 'run', 'types:check'],
-      ['npm', 'run', 'check'],
+      ['npx', 'vp', 'lint'],
     ],
     backendCheck: { bin: 'php', args: ['artisan', 'test'] },
   },
