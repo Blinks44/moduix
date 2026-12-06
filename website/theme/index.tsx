@@ -48,7 +48,6 @@ import {
   type SVGProps,
 } from 'react';
 import './index.css';
-import './tailwind-preview.css';
 import {
   BlockLinks,
   ComponentBreadcrumb,

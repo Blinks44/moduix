@@ -44,16 +44,11 @@ const Toc = forwardRef<
 const TocRootProvider = forwardRef<
   ComponentRef<typeof TocPrimitive.RootProvider>,
   ComponentProps<typeof TocPrimitive.RootProvider>
->(function TocRootProvider({ className, style, value, ...props }, ref) {
-  const rootProps = value.getRootProps();
-
+>(function TocRootProvider({ className, ...props }, ref) {
   return (
     <TocPrimitive.RootProvider
       ref={ref}
-      value={value}
-      {...rootProps}
       className={cn(tocRootVariants(), className)}
-      style={{ ...rootProps.style, ...style }}
       {...props}
       data-slot="toc-root-provider"
     />

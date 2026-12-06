@@ -34,8 +34,6 @@ test('forwards mark attrs and native listeners to every matched segment', async 
   expect(clicks).toBe(2);
 });
 
-// Blocked by the same upstream fragment attr-forwarding defect.
-
 test('lets consumer utilities replace conflicting defaults', async () => {
   render({
     components: { Highlight },

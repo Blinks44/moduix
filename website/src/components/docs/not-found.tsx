@@ -1,6 +1,7 @@
 import { useI18n, useSite } from '@rspress/core/runtime';
 import { Link, SearchButton } from '@rspress/core/theme';
 import { Blocks, Component, House, Rocket } from 'lucide-react';
+import { useEffect } from 'react';
 import { useLocalizedPath } from '@/utils/localized-path';
 import styles from './not-found.module.css';
 
@@ -13,6 +14,13 @@ function openHeaderSearch() {
 export function NotFound() {
   const t = useI18n<typeof import('i18n')>();
   const { site } = useSite();
+
+  useEffect(() => {
+    document.body.dataset.notFound = '';
+    return () => {
+      delete document.body.dataset.notFound;
+    };
+  }, []);
 
   // Like the native 404: a default-locale prefix such as /en/docs/button redirects to /docs/button.
   if (site.lang && typeof window !== 'undefined') {

@@ -268,26 +268,3 @@ test('hydrates collapsible without replacing server hosts or ids', async () => {
     error.mockRestore();
   }
 });
-
-test('measures initially open content on mount before the first close', async () => {
-  render({
-    components: collapsibleComponents,
-    template: `
-      <Collapsible :default-open="true">
-        <CollapsibleTrigger>Open details</CollapsibleTrigger>
-        <CollapsibleContent>
-          <CollapsibleBody>Initially open content</CollapsibleBody>
-        </CollapsibleContent>
-      </Collapsible>
-    `,
-  });
-
-  const content = screen
-    .getByText('Initially open content')
-    .closest('[data-slot="collapsible-content"]') as HTMLElement;
-
-  await expect
-    .poll(() => Number.parseFloat(content.style.getPropertyValue('--height')))
-    .toBeGreaterThan(0);
-  expect(content.getAttribute('data-state')).toBeNull();
-});

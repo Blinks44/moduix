@@ -1,0 +1,92 @@
+<script module lang="ts">
+    export const layout = {
+        title: 'Reset password',
+        description: 'Please enter your new password below',
+    };
+</script>
+
+<script lang="ts">
+    import { Form } from '@inertiajs/svelte';
+    import AppHead from '@/components/AppHead.svelte';
+    import InputError from '@/components/InputError.svelte';
+    import PasswordInput from '@/components/PasswordInput.svelte';
+    import { Button } from '@/components/ui/button';
+    import { FieldLabel } from '@/components/ui/field';
+    import { Input } from '@/components/ui/input';
+    import { Spinner } from '@/components/ui/spinner';
+    import { update } from '@/routes/password';
+
+    let {
+        token,
+        email,
+        passwordRules,
+    }: {
+        token: string;
+        email: string;
+        passwordRules: string;
+    } = $props();
+</script>
+
+<AppHead title="Reset password" />
+
+<Form
+    {...update.form()}
+    transform={(data) => ({ ...data, token, email })}
+    resetOnSuccess={['password', 'password_confirmation']}
+>
+    {#snippet children({ errors, processing })}
+        <div class="grid gap-6">
+            <div class="grid gap-2">
+                <FieldLabel for="email">Email</FieldLabel>
+                <Input
+                    id="email"
+                    type="email"
+                    name="email"
+                    autocomplete="email"
+                    value={email}
+                    class="mt-1 block w-full"
+                    readonly
+                />
+                <InputError message={errors.email} class="mt-2" />
+            </div>
+
+            <div class="grid gap-2">
+                <FieldLabel for="password">Password</FieldLabel>
+                <PasswordInput
+                    id="password"
+                    name="password"
+                    autocomplete="new-password"
+                    class="mt-1 block w-full"
+                    placeholder="Password"
+                    passwordrules={passwordRules}
+                />
+                <InputError message={errors.password} />
+            </div>
+
+            <div class="grid gap-2">
+                <FieldLabel for="password_confirmation"
+                    >Confirm password</FieldLabel
+                >
+                <PasswordInput
+                    id="password_confirmation"
+                    name="password_confirmation"
+                    autocomplete="new-password"
+                    class="mt-1 block w-full"
+                    placeholder="Confirm password"
+                    passwordrules={passwordRules}
+                />
+                <InputError message={errors.password_confirmation} />
+            </div>
+
+            <Button
+                type="submit"
+                class="mt-4 w-full"
+                disabled={processing}
+                data-test="reset-password-button"
+            >
+                {#if processing}<Spinner />{/if}
+                Reset password
+            </Button>
+        </div>
+    {/snippet}
+</Form>

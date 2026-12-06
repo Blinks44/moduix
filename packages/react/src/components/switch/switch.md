@@ -66,10 +66,13 @@ export function SwitchDemo() {
 ## Styling
 
 - The root sets the text color; `SwitchLabel` inherits it.
-- Sizes set `width` and `height` on `SwitchControl`. The thumb is absolutely positioned against the
-  track: its height is the track content height minus the `spacing-0-5` inset, `aspect-ratio: 1`
-  makes it square, and the checked state moves it with `inset-inline-start` plus `translate`. A plain
-  `width` or `height` override on the control keeps the thumb aligned without extra variables.
+- Sizes set `width` and `height` on `SwitchControl`, which acts as an `inline-size` container with
+  `spacing-0-5` padding. The thumb is absolutely positioned at `inset-inline-start: spacing-0-5` and
+  vertically centered with `inset-block: 0; margin-block: auto`: its height is the track content
+  height minus the `spacing-0-5` inset, `aspect-ratio: 1` makes it square, and the checked state
+  slides it with a single `transform: translateX(100cqi) translateX(-100%)` (reversed for
+  `[dir='rtl']`). A plain `width` or `height` override on the control keeps the thumb aligned without
+  extra variables and avoids WebKit layout-vs-compositor overshoot.
 - Hover applies only to an unchecked switch that is neither disabled nor read-only.
 - Invalid sets the track border and focus ring to the destructive color, like Checkbox and RadioGroup;
   the checked track keeps its primary background.

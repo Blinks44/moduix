@@ -44,6 +44,8 @@
 
 .segmentItem {
   justify-content: center;
+  font-size: var(--moduix-text-sm);
+  line-height: var(--moduix-line-height-text-sm);
   white-space: nowrap;
 }
 

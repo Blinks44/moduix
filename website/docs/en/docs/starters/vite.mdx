@@ -1,0 +1,36 @@
+---
+title: Vite starters
+description: Ready-to-run Vite starter apps for React, Solid, Vue, and Svelte using published moduix packages with CSS Modules or Tailwind CSS v4.
+---
+
+import { ViteStarterFlow } from '@/components/docs/starters';
+import { Card, Cards } from '@/components/mdx/Components';
+import styles from '@/components/docs/starters.module.css';
+
+# Vite starters
+
+<p className={styles.intro}>
+  Standalone Vite apps with published moduix npm packages, an app shell, filterable table, dialog,
+  toast undo, and automatic light/dark theme support.
+</p>
+
+## Setup
+
+<ViteStarterFlow />
+
+## Next steps
+
+<Cards>
+  <Card
+    compact
+    title="Vite framework setup"
+    description="Integrate moduix manually into an existing Vite project with packages or the shadcn CLI."
+    href="/docs/installation/vite"
+  />
+  <Card
+    compact
+    title="Browse components"
+    description="Explore components with live examples and API references."
+    href="/docs/components"
+  />
+</Cards>

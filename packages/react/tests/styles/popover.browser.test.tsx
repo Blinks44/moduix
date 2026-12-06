@@ -29,4 +29,3 @@ test('closes with CloseIcon and restores focus to its trigger', async () => {
   await expect.element(page.getByRole('dialog')).toHaveCount(0);
   await expect.element(trigger).toBeFocused();
 });
-// Zag 1.43.3 checks the title before lazy content mounts; enable after the upstream fix.

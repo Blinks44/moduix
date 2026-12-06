@@ -1,143 +1,36 @@
 ---
 title: Starters
-description: Ready-to-run Vite starters and full-stack kits for Laravel (Rust and Go) and AdonisJS v7 (React and Vue) with moduix components.
+description: Ready-to-run Vite starter apps and full-stack kits for Laravel (PHP, Rust, and Go) and AdonisJS v7 (React and Vue) with moduix components.
 ---
 
-import { PackageManagerTabs, Steps } from '@rspress/core/theme';
-import {
-  AdonisKitAddMore,
-  AdonisKitInstall,
-  AdonisKitOverlay,
-  AdonisKitScaffold,
-  FullStackKitCards,
-  FullStackKitInstall,
-  FullStackKitScaffold,
-  StarterCards,
-  StarterContents,
-  StarterCopy,
-  StarterInstall,
-} from '@/components/docs/starters';
+import { StarterPlatforms } from '@/components/docs/starters';
 import { Card, Cards } from '@/components/mdx/Components';
-
 import styles from '@/components/docs/starters.module.css';
 
 # Starters
 
-<p className={styles.intro}>Each Vite starter installs published npm packages, ships in CSS Modules and Tailwind CSS v4 variants, follows the system color scheme automatically, and keeps sample data in src/data.ts. Full-stack kits apply moduix on top of official Laravel (Rust and Go) and AdonisJS v7 scaffolds via the shadcn CLI.</p>
+<p className={styles.intro}>
+  Start from a standalone Vite app or apply moduix on top of an official Laravel or AdonisJS v7
+  scaffold. Pick a platform below to see its setup commands and included files.
+</p>
 
-## Pick a starter
+## Platforms
 
-<StarterCards />
-
-## Create locally
-
-Prefer your own editor? giget copies one starter folder without cloning the monorepo or its history.
-
-<Steps>
-
-### Copy a starter
-
-Pick a framework and styling track above. The command creates `my-app` with the same files you see in StackBlitz.
-
-<StarterCopy />
-
-### Install and run
-
-Starters use published packages, so any package manager works.
-
-<StarterInstall />
-
-### Make it yours
-
-Replace the sample rows in `src/data.ts` with your API, then remove the pages you do not need.
-
-</Steps>
-
-## What’s inside
-
-One small app per framework and styling track. Every file is plain source you can edit or delete.
-
-<StarterContents />
-
-## Full-stack kits
-
-Apply moduix on top of an official Laravel (Rust or Go) or AdonisJS v7 (React or Vue) Inertia app. Each kit installs the same 23 starter components (Alert, Avatar, Badge, Breadcrumbs, Button, Card, Checkbox, Collapsible, Dialog, Drawer, Field, Input, Menu, NavigationMenu, Select, Separator, Sidebar, Skeleton, Spinner, Toast, Toggle, ToggleGroup, and Tooltip) plus shared foundation styles and helpers directly from the moduix registries.
-
-<FullStackKitCards />
-
-## Laravel (Rust and Go)
-
-Official Laravel Rust and Go starters ship with Inertia, React, and Tailwind CSS v4. The kit configures `components.json`, updates `resources/css/app.css` with moduix Tailwind CSS v4 tokens, and installs the starter components from `@moduix-react-tailwind`.
-
-<Steps>
-
-### Scaffold the Laravel app
-
-Install the [Laravel CLI](https://laravel.com/docs) and create a new Rust or Go project.
-
-<FullStackKitScaffold />
-
-### Apply the moduix kit
-
-Run `shadcn init` with the kit URL to write `components.json`, update `resources/css/app.css`, and install the starter components.
-
-<FullStackKitInstall />
-
-### Add more components or blocks
-
-Once initialized, `components.json` is wired to `@moduix-react-tailwind` and `@moduix-blocks`, so you can add any component or block by name.
-
-<PackageManagerTabs command="shadcn@latest add @moduix-react-tailwind/tabs" dlx />
-
-</Steps>
-
-Each Laravel kit sets up:
-
-- `components.json` configured for `@moduix-react-tailwind` and `@moduix-blocks`
-- `resources/css/app.css` loading moduix Tailwind CSS v4 tokens before `@import 'tailwindcss'` and isolating `#app` for overlays
-- 23 starter components in `resources/js/components/ui/` and shared helpers in `resources/js/lib/moduix/`
-
-## AdonisJS v7 (React and Vue)
-
-Official AdonisJS v7 Inertia starters ship with plain CSS and no Tailwind, so these kits use moduix CSS Modules (`@moduix-react` and `@moduix-vue`). Because `shadcn init` requires Tailwind CSS, setup applies a small config overlay first and then installs the kit with `shadcn add`.
-
-<Steps>
-
-### Scaffold the AdonisJS app
-
-Create a new AdonisJS v7 Inertia project using the official React or Vue starter kit.
-
-<AdonisKitScaffold />
-
-### Apply the config overlay
-
-Copy `components.json`, `@/*` path aliases (`tsconfig.json`, `inertia/tsconfig.json`, `vite.config.ts`), `inertia/css/moduix.css`, and the Inertia entry import on top of the scaffolded app.
-
-<AdonisKitOverlay />
-
-### Install the starter components
-
-Run `shadcn add` with the kit URL to install the moduix CSS Modules foundation and 23 starter components into `inertia/components/ui/` and `inertia/lib/moduix/`.
-
-<AdonisKitInstall />
-
-### Add more components
-
-`components.json` is wired to `@moduix-react` or `@moduix-vue`, so you can add any remaining component by name.
-
-<AdonisKitAddMore />
-
-</Steps>
-
-Each AdonisJS kit sets up:
-
-- `components.json` configured for CSS Modules (`@moduix-react` or `@moduix-vue`) with `@/*` mapped to `./inertia/*`
-- `inertia/css/moduix.css` loading moduix foundation tokens, wrapping AdonisJS's `app.css` into `@layer base` so component styles take precedence, syncing `color-scheme` with AdonisJS's `data-theme`, and isolating `#app` for overlays
-- 23 starter components in `inertia/components/ui/` and shared styles and helpers in `inertia/lib/moduix/`
+<StarterPlatforms />
 
 ## Next steps
 
 <Cards>
-  <Card compact title="Framework setup" description="Add moduix to an existing React, Solid, Vue or Svelte app, with CSS Modules or Tailwind." href="/docs/installation/vite" />
-  <Card compact title="Browse components" description="Explore components with live examples and API references." href="/docs/components" />
+  <Card
+    compact
+    title="Framework setup"
+    description="Add moduix to an existing React, Solid, Vue or Svelte app, with CSS Modules or Tailwind."
+    href="/docs/installation/vite"
+  />
+  <Card
+    compact
+    title="Browse components"
+    description="Explore components with live examples and API references."
+    href="/docs/components"
+  />
 </Cards>

@@ -254,32 +254,22 @@
 }
 
 .frameworkSwitch {
-  display: flex;
-  gap: 2px;
-  border-radius: 8px;
-  padding: 2px;
-  background: var(--rp-c-bg-mute);
+  --moduix-segment-group-bg: var(--rp-c-bg-mute);
+  --moduix-segment-group-border-color: transparent;
+  --moduix-segment-group-indicator-bg: var(--rp-c-bg);
+  --moduix-segment-group-item-color: var(--rp-c-text-3);
+  --moduix-segment-group-item-color-checked: var(--rp-c-text-0);
+}
 
-  button {
-    display: inline-flex;
-    height: 26px;
-    align-items: center;
-    gap: 6px;
-    border: 0;
-    border-radius: 6px;
-    padding: 0 10px;
-    background: transparent;
-    color: var(--rp-c-text-3);
-    font-size: 12px;
-    font-weight: 500;
-    cursor: pointer;
-  }
+.frameworkSwitchItem {
+  padding-inline: 10px;
+  font-size: 12px;
+}
 
-  button[aria-pressed='true'] {
-    background: var(--rp-c-bg);
-    box-shadow: 0 1px 2px rgb(9 9 11 / 8%);
-    color: var(--rp-c-text-0);
-  }
+.frameworkSwitchLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .demoStage {

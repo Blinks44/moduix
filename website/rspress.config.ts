@@ -147,11 +147,33 @@ export default defineConfig({
           chain.module.rule(id).resourceQuery({ not: /[?&]raw(?:&|=|$)/ });
         }
       },
-      rspack: (config, { addRules, appendPlugins, isDev, rspack }) => {
+      rspack: (config, { addRules, appendPlugins, isDev, rspack, target }) => {
         // Pages compile lazily, but their snippets compile with them. Shared chunks would regroup as
         // more pages compile, changing the lazy-compilation proxy of the open page, which nothing
         // accepts, so the dev server reloaded that page instead of following the clicked link.
         if (isDev) config.optimization = { ...config.optimization, splitChunks: false };
+        // Rspress merges every CSS file across all chunks (`chunks: 'all'`) into one `styles.css`.
+        // Exclude lazy preview CSS (Tailwind utilities and Solid/Vue/Svelte adapters) so default
+        // React CSS Modules pages only load and match the styles they actually render.
+        if (!isDev && target === 'web') {
+          const splitChunks = config.optimization?.splitChunks;
+          const stylesGroup =
+            typeof splitChunks === 'object' && splitChunks !== null
+              ? splitChunks.cacheGroups?.styles
+              : undefined;
+          if (stylesGroup && typeof stylesGroup === 'object' && !(stylesGroup instanceof RegExp)) {
+            stylesGroup.test = (module) => {
+              const file = module.nameForCondition?.() ?? '';
+              return (
+                /\.(?:css|less|sass|scss)$/.test(file) &&
+                !/[\\/]tailwind-preview\.css$/.test(file) &&
+                !/[\\/](?:packages[\\/](?:solid|vue|svelte|(?:react|solid|vue|svelte)-tailwind)|snippets|blocks-tailwind)[\\/]/.test(
+                  file,
+                )
+              );
+            };
+          }
+        }
         // Block snippets use the paths of installed registry code: components by their registry
         // paths and styles next to the block, which the site keeps in `src/components/blocks`.
         appendPlugins(

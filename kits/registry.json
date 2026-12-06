@@ -4,6 +4,204 @@
   "homepage": "https://moduix.dev/docs/starters",
   "items": [
     {
+      "name": "laravel-php-react",
+      "type": "registry:base",
+      "title": "Laravel PHP + React",
+      "description": "Configures a Laravel Inertia React app with moduix Tailwind v4 tokens, components.json registries, starter UI components, and adapted starter pages.",
+      "extends": "none",
+      "config": {
+        "style": "new-york",
+        "rsc": false,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "resources/css/app.css",
+          "baseColor": "neutral",
+          "cssVariables": true,
+          "prefix": ""
+        },
+        "aliases": {
+          "components": "@/components",
+          "ui": "@/components/ui",
+          "lib": "@/lib",
+          "hooks": "@/hooks",
+          "utils": "@/lib/moduix/cn"
+        },
+        "iconLibrary": "lucide",
+        "registries": {
+          "@moduix-react-tailwind": "https://moduix.dev/r/react-tailwind/{name}.json",
+          "@moduix-blocks": "https://moduix.dev/r/blocks/{name}.json"
+        }
+      },
+      "dependencies": ["lucide-react@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-react-tailwind/foundation",
+        "@moduix-react-tailwind/alert",
+        "@moduix-react-tailwind/avatar",
+        "@moduix-react-tailwind/badge",
+        "@moduix-react-tailwind/breadcrumbs",
+        "@moduix-react-tailwind/button",
+        "@moduix-react-tailwind/card",
+        "@moduix-react-tailwind/checkbox",
+        "@moduix-react-tailwind/collapsible",
+        "@moduix-react-tailwind/dialog",
+        "@moduix-react-tailwind/drawer",
+        "@moduix-react-tailwind/field",
+        "@moduix-react-tailwind/input",
+        "@moduix-react-tailwind/menu",
+        "@moduix-react-tailwind/navigation-menu",
+        "@moduix-react-tailwind/pin-input",
+        "@moduix-react-tailwind/select",
+        "@moduix-react-tailwind/separator",
+        "@moduix-react-tailwind/sidebar",
+        "@moduix-react-tailwind/skeleton",
+        "@moduix-react-tailwind/spinner",
+        "@moduix-react-tailwind/toast",
+        "@moduix-react-tailwind/toggle",
+        "@moduix-react-tailwind/toggle-group",
+        "@moduix-react-tailwind/tooltip"
+      ],
+      "files": [
+        {
+          "path": "laravel-php-react/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        }
+      ]
+    },
+    {
+      "name": "laravel-php-vue",
+      "type": "registry:base",
+      "title": "Laravel PHP + Vue",
+      "description": "Configures a Laravel Inertia Vue app with moduix Tailwind v4 tokens, components.json registries, starter UI components, and adapted starter pages.",
+      "extends": "none",
+      "config": {
+        "style": "new-york",
+        "rsc": false,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "resources/css/app.css",
+          "baseColor": "neutral",
+          "cssVariables": true,
+          "prefix": ""
+        },
+        "aliases": {
+          "components": "@/components",
+          "ui": "@/components/ui",
+          "lib": "@/lib",
+          "hooks": "@/composables",
+          "utils": "@/lib/moduix/cn"
+        },
+        "iconLibrary": "lucide",
+        "registries": {
+          "@moduix-vue-tailwind": "https://moduix.dev/r/vue-tailwind/{name}.json",
+          "@moduix-blocks": "https://moduix.dev/r/blocks/{name}.json"
+        }
+      },
+      "dependencies": ["@lucide/vue@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-vue-tailwind/foundation",
+        "@moduix-vue-tailwind/alert",
+        "@moduix-vue-tailwind/avatar",
+        "@moduix-vue-tailwind/badge",
+        "@moduix-vue-tailwind/breadcrumbs",
+        "@moduix-vue-tailwind/button",
+        "@moduix-vue-tailwind/card",
+        "@moduix-vue-tailwind/checkbox",
+        "@moduix-vue-tailwind/collapsible",
+        "@moduix-vue-tailwind/dialog",
+        "@moduix-vue-tailwind/drawer",
+        "@moduix-vue-tailwind/field",
+        "@moduix-vue-tailwind/input",
+        "@moduix-vue-tailwind/menu",
+        "@moduix-vue-tailwind/navigation-menu",
+        "@moduix-vue-tailwind/pin-input",
+        "@moduix-vue-tailwind/select",
+        "@moduix-vue-tailwind/separator",
+        "@moduix-vue-tailwind/sidebar",
+        "@moduix-vue-tailwind/skeleton",
+        "@moduix-vue-tailwind/spinner",
+        "@moduix-vue-tailwind/toast",
+        "@moduix-vue-tailwind/toggle",
+        "@moduix-vue-tailwind/toggle-group",
+        "@moduix-vue-tailwind/tooltip"
+      ],
+      "files": [
+        {
+          "path": "laravel-php-vue/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        }
+      ]
+    },
+    {
+      "name": "laravel-php-svelte",
+      "type": "registry:base",
+      "title": "Laravel PHP + Svelte",
+      "description": "Configures a Laravel Inertia Svelte app with moduix Tailwind v4 tokens, components.json registries, starter UI components, and adapted starter pages.",
+      "extends": "none",
+      "config": {
+        "style": "new-york",
+        "rsc": false,
+        "tsx": true,
+        "tailwind": {
+          "config": "",
+          "css": "resources/css/app.css",
+          "baseColor": "neutral",
+          "cssVariables": true,
+          "prefix": ""
+        },
+        "aliases": {
+          "components": "@/components",
+          "ui": "@/components/ui",
+          "lib": "@/lib",
+          "hooks": "@/hooks",
+          "utils": "@/lib/moduix/cn"
+        },
+        "iconLibrary": "lucide",
+        "registries": {
+          "@moduix-svelte-tailwind": "https://moduix.dev/r/svelte-tailwind/{name}.json",
+          "@moduix-blocks": "https://moduix.dev/r/blocks/{name}.json"
+        }
+      },
+      "dependencies": ["@lucide/svelte@^1.84.0"],
+      "registryDependencies": [
+        "@moduix-svelte-tailwind/foundation",
+        "@moduix-svelte-tailwind/alert",
+        "@moduix-svelte-tailwind/avatar",
+        "@moduix-svelte-tailwind/badge",
+        "@moduix-svelte-tailwind/breadcrumbs",
+        "@moduix-svelte-tailwind/button",
+        "@moduix-svelte-tailwind/card",
+        "@moduix-svelte-tailwind/checkbox",
+        "@moduix-svelte-tailwind/collapsible",
+        "@moduix-svelte-tailwind/dialog",
+        "@moduix-svelte-tailwind/drawer",
+        "@moduix-svelte-tailwind/field",
+        "@moduix-svelte-tailwind/input",
+        "@moduix-svelte-tailwind/menu",
+        "@moduix-svelte-tailwind/navigation-menu",
+        "@moduix-svelte-tailwind/pin-input",
+        "@moduix-svelte-tailwind/select",
+        "@moduix-svelte-tailwind/separator",
+        "@moduix-svelte-tailwind/sidebar",
+        "@moduix-svelte-tailwind/skeleton",
+        "@moduix-svelte-tailwind/spinner",
+        "@moduix-svelte-tailwind/toast",
+        "@moduix-svelte-tailwind/toggle",
+        "@moduix-svelte-tailwind/toggle-group",
+        "@moduix-svelte-tailwind/tooltip"
+      ],
+      "files": [
+        {
+          "path": "laravel-php-svelte/resources/css/app.css",
+          "type": "registry:file",
+          "target": "~/resources/css/app.css"
+        }
+      ]
+    },
+    {
       "name": "laravel-rust-react",
       "type": "registry:base",
       "title": "Laravel Rust + React",

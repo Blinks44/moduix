@@ -1,10 +1,9 @@
 <script setup lang="ts">
-import { ark } from '@ark-ui/vue/factory';
 import type { FieldSelectProps } from '@ark-ui/vue/field';
-import { useFieldContext } from '@ark-ui/vue/field';
+import { FieldSelect as ArkFieldSelect } from '@ark-ui/vue/field';
 import { useForwardExpose } from '@ark-ui/vue/utils';
 import type { HTMLAttributes } from 'vue';
-import { computed, mergeProps, unref, useAttrs } from 'vue';
+import { computed, useAttrs } from 'vue';
 import { cn } from '@/lib/moduix/cn';
 import { ChevronDownIcon } from '@/lib/moduix/icons/ui';
 
@@ -13,7 +12,6 @@ defineOptions({ inheritAttrs: false });
 export interface Props extends /* @vue-ignore */ FieldSelectProps {
   class?: HTMLAttributes['class'];
   controlProps?: HTMLAttributes;
-  modelValue?: FieldSelectProps['modelValue'];
   multiple?: FieldSelectProps['multiple'];
   size?: FieldSelectProps['size'];
 }
@@ -23,22 +21,11 @@ export interface Emits {
 }
 
 const props = defineProps<Props>();
-const emit = defineEmits<Emits>();
+defineEmits</* @vue-ignore */ Emits>();
 defineSlots<{ default?: () => unknown }>();
 
 const attrs = useAttrs();
 const { forwardRef } = useForwardExpose();
-const field = useFieldContext();
-// Ark's FieldSelect always binds `value`, and Vue clears native `selected` options when it is
-// undefined, so the value is bound only for a controlled select.
-const selectProps = computed(() =>
-  mergeProps(
-    unref(field)?.getSelectProps() ?? {},
-    props.modelValue === undefined ? {} : { value: props.modelValue },
-  ),
-);
-const handleChange = (event: Event) =>
-  emit('update:modelValue', (event.target as HTMLSelectElement).value);
 const isList = computed(() => props.multiple || Number(props.size) > 1);
 const controlAttrs = computed(() => {
   const { class: _class, ...rest } = props.controlProps ?? {};
@@ -58,19 +45,18 @@ const indicatorClass =
     data-part="control"
     data-slot="native-select-control"
   >
-    <ark.select
+    <ArkFieldSelect
       :ref="forwardRef"
-      v-bind="mergeProps(selectProps, attrs)"
+      v-bind="attrs"
       :multiple="props.multiple"
       :size="props.size"
       :class="cn(selectClass, isList && 'h-auto appearance-auto px-3 py-2', props.class)"
       data-scope="field"
       data-part="select"
       data-slot="native-select-root"
-      @change="handleChange"
     >
       <slot />
-    </ark.select>
+    </ArkFieldSelect>
     <span
       aria-hidden="true"
       data-scope="native-select"

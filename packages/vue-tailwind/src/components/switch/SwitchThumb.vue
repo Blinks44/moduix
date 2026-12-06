@@ -22,7 +22,7 @@ const attrs = useAttrs();
     v-bind="attrs"
     :class="
       cn(
-        'absolute start-0.5 top-1/2 inline-flex aspect-square h-[calc(100%-var(--moduix-spacing-0-5)*2)] -translate-y-1/2 items-center justify-center rounded-full bg-white text-muted-foreground shadow-sm transition-[inset-inline-start,translate,background-color,color] duration-normal ease-in-out data-[state=checked]:start-[calc(100%-var(--moduix-spacing-0-5))] data-[state=checked]:-translate-x-full data-[state=checked]:bg-primary-foreground data-[state=checked]:text-primary [&>svg]:size-[65%] data-[state=checked]:[&[dir=rtl]]:translate-x-full',
+        'absolute inset-y-0 start-0.5 my-auto inline-flex aspect-square h-[calc(100%-var(--moduix-spacing-0-5)*2)] [transform:translateX(0cqi)_translateX(0%)] items-center justify-center rounded-full bg-white text-muted-foreground shadow-sm transition-[transform,background-color,color] duration-normal ease-in-out data-[state=checked]:[transform:translateX(100cqi)_translateX(-100%)] data-[state=checked]:bg-primary-foreground data-[state=checked]:text-primary [&>svg]:size-[65%] data-[state=checked]:[&[dir=rtl]]:[transform:translateX(-100cqi)_translateX(100%)]',
         className,
       )
     "

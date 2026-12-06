@@ -13,8 +13,28 @@
     "name": "quick-start"
   },
   {
-    "type": "file",
-    "name": "starters"
+    "type": "custom-link",
+    "label": "Starters",
+    "collapsible": true,
+    "collapsed": true,
+    "items": [
+      {
+        "label": "Overview",
+        "link": "/docs/starters"
+      },
+      {
+        "label": "Vite",
+        "link": "/docs/starters/vite"
+      },
+      {
+        "label": "Laravel",
+        "link": "/docs/starters/laravel"
+      },
+      {
+        "label": "AdonisJS",
+        "link": "/docs/starters/adonis"
+      }
+    ]
   },
   {
     "type": "dir",

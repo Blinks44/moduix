@@ -1990,7 +1990,7 @@
         },
         {
           "path": "src/components/tooltip/TooltipPanel.svelte",
-          "target": "@components/ui/tooltip/TooltipBody.svelte",
+          "target": "@components/ui/tooltip/TooltipPanel.svelte",
           "type": "registry:component"
         },
         {

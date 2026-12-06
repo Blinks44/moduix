@@ -1,0 +1,36 @@
+---
+title: AdonisJS starter kits
+description: Layer moduix CSS Modules foundation tokens and 23 starter components onto official AdonisJS v7 React and Vue Inertia starters.
+---
+
+import { AdonisStarterFlow } from '@/components/docs/starters';
+import { Card, Cards } from '@/components/mdx/Components';
+import styles from '@/components/docs/starters.module.css';
+
+# AdonisJS starter kits
+
+<p className={styles.intro}>
+  CSS Modules kits for official AdonisJS v7 Inertia starters. Setup layers components.json, path
+  aliases, and inertia/css/moduix.css, then installs 23 starter components from the moduix registry.
+</p>
+
+## Setup
+
+<AdonisStarterFlow />
+
+## Next steps
+
+<Cards>
+  <Card
+    compact
+    title="Laravel starter kits"
+    description="Apply moduix Tailwind CSS v4 kits on top of official Laravel Rust and Go starters."
+    href="/docs/starters/laravel"
+  />
+  <Card
+    compact
+    title="Browse components"
+    description="Explore components with live examples and API references."
+    href="/docs/components"
+  />
+</Cards>

@@ -24,8 +24,6 @@ import {
 } from '@/index';
 import TestPopover from './fixtures/TestPopover.vue';
 
-// Zag 1.43.3 checks the title before lazy content mounts; enable after the upstream fix.
-
 const popoverComponents = {
   Popover,
   PopoverAnchor,
