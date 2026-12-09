@@ -44,7 +44,7 @@ catalog:
   '@storybook/addon-svelte-csf': '^5.1.6'
   '@storybook/react-vite': '^10.6.9'
   '@storybook/svelte-vite': '^10.6.9'
-  '@storybook/vue3-vite': '^10.6.9'
+  '@storybook/vue3-vite': '^11.0.2'
   '@sveltejs/package': '^3.0.3'
   '@sveltejs/vite-plugin-svelte': '^7.3.2'
   '@tailwindcss/vite': '^4.3.5'
