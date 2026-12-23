@@ -44,7 +44,7 @@ jobs:
       # package must list this repository and workflow as a trusted publisher in its npm
       # settings; NPM_CONFIG_PROVENANCE additionally attaches a provenance attestation.
       - name: Create release PR or publish packages
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           version-script: pnpm run changeset:version
