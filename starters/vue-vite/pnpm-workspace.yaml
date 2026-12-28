@@ -2,4 +2,4 @@ packages:
   - '.'
 
 minimumReleaseAgeExclude:
-  - '@moduix/vue@3.4.0'
+  - '@moduix/vue@3.4.0 || 3.4.4'
