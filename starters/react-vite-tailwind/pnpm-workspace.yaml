@@ -2,4 +2,4 @@ packages:
   - '.'
 
 minimumReleaseAgeExclude:
-  - '@moduix/react-tailwind@3.4.0'
+  - '@moduix/react-tailwind@3.4.0 || 3.4.4'

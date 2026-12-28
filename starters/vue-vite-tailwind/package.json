@@ -10,18 +10,18 @@
     "tsc:check": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@ark-ui/vue": "^5.40.0",
-    "@fontsource-variable/noto-sans": "^5.3.0",
-    "@moduix/vue-tailwind": "^3.4.1",
-    "vue": "^3.5.46"
+    "@ark-ui/vue": "^5.40.3",
+    "@fontsource-variable/noto-sans": "^5.3.1",
+    "@moduix/vue-tailwind": "^3.4.4",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.2",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "vite": "^8.4.0",
-    "vue-tsc": "3.3.11"
+    "vite": "^8.4.6",
+    "vue-tsc": "^3.4.5"
   },
   "engines": {
     "node": ">=22.12.0"
