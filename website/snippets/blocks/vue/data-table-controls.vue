@@ -186,8 +186,7 @@ function sortDirection(value: false | 'asc' | 'desc') {
               /></Checkbox>
               <Badge v-else-if="cell.column.id === 'status'" variant="outline">{{
                 cell.getValue()
-              }}</Badge
-              ><FlexRender v-else :cell="cell" />
+              }}</Badge><FlexRender v-else :cell="cell" />
             </TableCell>
           </TableRow>
         </TableBody>

@@ -123,8 +123,10 @@
       >
         <span
           class="grid size-9 place-items-center rounded-lg bg-foreground text-background shadow-sm [&>svg]:size-4.5 [&>svg]:stroke-[2.25]"
-          aria-hidden="true"><OrbitIcon /></span
+          aria-hidden="true"
         >
+          <OrbitIcon />
+        </span>
         <span class="text-base font-semibold tracking-[-0.025em]">Orbit</span>
       </a>
       <span
@@ -133,7 +135,8 @@
         <span
           class="size-2 shrink-0 rounded-full bg-primary shadow-[0_0_0_2px_color-mix(in_oklab,var(--color-primary)_18%,transparent)]"
           aria-hidden="true"
-        ></span>Acme Studio
+        ></span
+        >Acme Studio
       </span>
     </div>
     <nav
@@ -144,8 +147,10 @@
         <a
           class="inline-flex min-h-9 items-center rounded-full px-3 text-sm font-medium text-muted-foreground no-underline transition-[background-color,box-shadow,color] duration-150 ease-in-out hover:text-foreground focus-visible:outline-focus focus-visible:outline-offset-focus focus-visible:outline-ring aria-[current=page]:bg-card aria-[current=page]:text-foreground aria-[current=page]:shadow-sm motion-reduce:transition-none"
           href={item.href}
-          aria-current={index === 0 ? 'page' : undefined}>{item.label}</a
+          aria-current={index === 0 ? 'page' : undefined}
         >
+          {item.label}
+        </a>
       {/each}
     </nav>
     <div class="flex min-w-0 items-center justify-end gap-1">
@@ -169,8 +174,10 @@
                         <a
                           {...props()}
                           href={item.href}
-                          aria-current={index === 0 ? 'page' : undefined}>{item.label}</a
+                          aria-current={index === 0 ? 'page' : undefined}
                         >
+                          {item.label}
+                        </a>
                       {/snippet}
                     </MenuItem>
                   {/each}

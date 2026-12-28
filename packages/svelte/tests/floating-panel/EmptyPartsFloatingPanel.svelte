@@ -17,9 +17,9 @@
   <FloatingPanelPositioner>
     <FloatingPanelContent class="rounded-none bg-muted">
       <FloatingPanelHeader data-testid="header">
-        <FloatingPanelTitle
-          ><FloatingPanelDragIndicator data-testid="drag-indicator" /></FloatingPanelTitle
-        >
+        <FloatingPanelTitle>
+          <FloatingPanelDragIndicator data-testid="drag-indicator" />
+        </FloatingPanelTitle>
         <FloatingPanelControl data-testid="control">
           <FloatingPanelStageTrigger stage="minimized" />
         </FloatingPanelControl>

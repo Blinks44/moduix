@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import { Field, FieldErrorText, FieldHelperText } from '@/components/field';
   import {
@@ -94,8 +94,9 @@
         <span class="text-sm leading-5 font-medium text-foreground">Drop image files here</span>
         <span class="text-xs leading-4 text-muted-foreground">PNG or JPEG, up to 120 KB</span>
         <FileUploadTrigger>
-          {#snippet asChild(props)}<Button {...props()} class="mt-2">Select images</Button
-            >{/snippet}
+          {#snippet asChild(props)}
+            <Button {...props()} class="mt-2">Select images</Button>
+          {/snippet}
         </FileUploadTrigger>
       </div>
     </FileUploadDropzone>
@@ -144,8 +145,9 @@
         <span class="text-sm leading-5 font-medium text-foreground">Drop images here</span>
         <span class="text-xs leading-4 text-muted-foreground">or browse from your device</span>
         <FileUploadTrigger>
-          {#snippet asChild(props)}<Button {...props()} class="mt-2">Choose images</Button
-            >{/snippet}
+          {#snippet asChild(props)}
+            <Button {...props()} class="mt-2">Choose images</Button>
+          {/snippet}
         </FileUploadTrigger>
       </div>
     </FileUploadDropzone>

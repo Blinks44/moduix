@@ -11,8 +11,9 @@
 </script>
 
 <SplitButton aria-label="Create actions">
-  <SplitButtonAction><PlusIcon aria-hidden="true" focusable="false" />Create Item</SplitButtonAction
-  >
+  <SplitButtonAction>
+    <PlusIcon aria-hidden="true" focusable="false" />Create Item
+  </SplitButtonAction>
   <SplitButtonTrigger aria-label="More create actions" />
   <SplitButtonPositioner>
     <SplitButtonContent>

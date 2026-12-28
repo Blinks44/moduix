@@ -6,7 +6,9 @@
 
 <PaginationContext>
   {#snippet render(pagination)}
-    {#each pagination().pages as page, index (page.type === 'page' ? page.value : `ellipsis-${index}`)}
+    {#each
+      pagination().pages as page, index (page.type === 'page' ? page.value : `ellipsis-${index}`)
+    }
       {#if page.type === 'page'}
         <PaginationItem type={page.type} value={page.value}>{page.value}</PaginationItem>
       {:else}

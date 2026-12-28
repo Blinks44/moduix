@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Alert,
     AlertActions,
@@ -38,8 +38,9 @@
 <Story name="Custom Heading" asChild>
   <Alert status="info">
     <AlertContent>
-      <AlertTitle>{#snippet asChild(props)}<h2 {...props()}>Billing issue</h2>{/snippet}</AlertTitle
-      >
+      <AlertTitle>
+        {#snippet asChild(props)}<h2 {...props()}>Billing issue</h2>{/snippet}
+      </AlertTitle>
       <AlertDescription>
         Use asChild when the surrounding page needs a different heading level.
       </AlertDescription>
@@ -63,7 +64,8 @@
 
 <Story name="Statuses" asChild>
   <div class={styles.stack}>
-    {#each statuses as status (status)}<Alert {status}>
+    {#each statuses as status (status)}
+      <Alert {status}>
         <AlertIndicator>
           {#if status === 'success'}<UiIcon icon="check" />{:else}<InfoIcon />{/if}
         </AlertIndicator>
@@ -71,7 +73,8 @@
           <AlertTitle>{status}</AlertTitle>
           <AlertDescription>Use this alert for {status} feedback.</AlertDescription>
         </AlertContent>
-      </Alert>{/each}
+      </Alert>
+    {/each}
   </div>
 </Story>
 

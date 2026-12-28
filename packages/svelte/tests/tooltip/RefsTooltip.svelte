@@ -32,8 +32,9 @@
   </TooltipDisabledTrigger>
   <TooltipPositioner bind:ref={refs.positioner}>
     <TooltipContent bind:ref={refs.content}>
-      <TooltipArrow bind:ref={refs.arrow}><TooltipArrowTip bind:ref={refs.arrowTip} /></TooltipArrow
-      >
+      <TooltipArrow bind:ref={refs.arrow}>
+        <TooltipArrowTip bind:ref={refs.arrowTip} />
+      </TooltipArrow>
       Explicit content
     </TooltipContent>
   </TooltipPositioner>

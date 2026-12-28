@@ -65,9 +65,9 @@
 <Chart>
   <ChartHeader>
     <ChartTitle>Revenue and target</ChartTitle>
-    <ChartDescription
-      >Hover or focus a legend item to highlight it. Click to hide its series.</ChartDescription
-    >
+    <ChartDescription>
+      Hover or focus a legend item to highlight it. Click to hide its series.
+    </ChartDescription>
   </ChartHeader>
   <ChartPlot
     {definition}

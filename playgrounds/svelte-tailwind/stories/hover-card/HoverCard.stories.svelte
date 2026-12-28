@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     HoverCard,
     HoverCardContext,
@@ -40,9 +40,9 @@
     <p class={paragraphClass}>
       Liked by
       <HoverCardTrigger>
-        {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-            >@sarah_chen</a
-          >{/snippet}
+        {#snippet asChild(props)}
+          <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+        {/snippet}
       </HoverCardTrigger>
       and 3 others
     </p>
@@ -55,9 +55,9 @@
     <p class={paragraphClass}>
       Liked by
       <HoverCardTrigger>
-        {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-            >@sarah_chen</a
-          >{/snippet}
+        {#snippet asChild(props)}
+          <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+        {/snippet}
       </HoverCardTrigger>
       and 3 others
     </p>
@@ -72,9 +72,9 @@
       <p class={paragraphClass}>
         Liked by
         <HoverCardTrigger>
-          {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-              >@sarah_chen</a
-            >{/snippet}
+          {#snippet asChild(props)}
+            <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+          {/snippet}
         </HoverCardTrigger>
         and 3 others
       </p>
@@ -90,9 +90,9 @@
       <p class={paragraphClass}>
         Liked by
         <HoverCardTrigger>
-          {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-              >@sarah_chen</a
-            >{/snippet}
+          {#snippet asChild(props)}
+            <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+          {/snippet}
         </HoverCardTrigger>
         and 3 others
       </p>
@@ -106,9 +106,9 @@
     <p class={paragraphClass}>
       Liked by
       <HoverCardTrigger>
-        {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-            >@sarah_chen</a
-          >{/snippet}
+        {#snippet asChild(props)}
+          <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+        {/snippet}
       </HoverCardTrigger>
       and 3 others
     </p>
@@ -121,9 +121,9 @@
     <p class={paragraphClass}>
       Liked by
       <HoverCardTrigger>
-        {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-            >@sarah_chen</a
-          >{/snippet}
+        {#snippet asChild(props)}
+          <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+        {/snippet}
       </HoverCardTrigger>
       and 3 others
     </p>
@@ -141,9 +141,11 @@
             {#snippet asChild(props)}
               <a {...props()} class={profileLinkClass} href="#profile">
                 @sarah_chen
-                {#if context().open}<UiIcon icon="chevron-up" />{:else}<UiIcon
-                    icon="chevron-down"
-                  />{/if}
+                {#if context().open}
+                  <UiIcon icon="chevron-up" />
+                {:else}
+                  <UiIcon icon="chevron-down" />
+                {/if}
               </a>
             {/snippet}
           </HoverCardTrigger>
@@ -160,9 +162,9 @@
     <p class={paragraphClass}>
       Liked by
       <HoverCardTrigger>
-        {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href="#profile"
-            >@sarah_chen</a
-          >{/snippet}
+        {#snippet asChild(props)}
+          <a {...props()} class={profileLinkClass} href="#profile">@sarah_chen</a>
+        {/snippet}
       </HoverCardTrigger>
       and 3 others
     </p>
@@ -176,10 +178,14 @@
       Reviewed by
       {#each profiles as profile, index (profile.id)}
         <HoverCardTrigger value={profile.id}>
-          {#snippet asChild(props)}<a {...props()} class={profileLinkClass} href={'#' + profile.id}
-              >{profile.username}</a
-            >{/snippet}
-        </HoverCardTrigger>{#if index < profiles.length - 2}{', '}{:else if index === profiles.length - 2}{', and '}{/if}
+          {#snippet asChild(props)}
+            <a {...props()} class={profileLinkClass} href={'#' + profile.id}>{profile.username}</a>
+          {/snippet}
+        </HoverCardTrigger>{#if index < profiles.length - 2}
+          {', '}
+        {:else if index === profiles.length - 2}
+          {', and '}
+        {/if}
       {/each}
     </p>
     {#if activeProfile}

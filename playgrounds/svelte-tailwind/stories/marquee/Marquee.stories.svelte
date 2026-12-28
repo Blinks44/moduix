@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Marquee,
@@ -57,7 +57,9 @@
   <LocaleProvider locale="ar">
     <Marquee aria-label="Partner logos" class={rootClass}>
       <MarqueeEdge side="start" />
-      <MarqueeViewport><MarqueeContent><MarqueeItems /></MarqueeContent></MarqueeViewport>
+      <MarqueeViewport>
+        <MarqueeContent><MarqueeItems /></MarqueeContent>
+      </MarqueeViewport>
       <MarqueeEdge side="end" />
     </Marquee>
   </LocaleProvider>
@@ -91,7 +93,9 @@
 <Story name="With Edges" exportName="WithEdges" asChild>
   <Marquee aria-label="Partner logos" class={rootClass}>
     <MarqueeEdge side="start" />
-    <MarqueeViewport><MarqueeContent><MarqueeItems /></MarqueeContent></MarqueeViewport>
+    <MarqueeViewport>
+      <MarqueeContent><MarqueeItems /></MarqueeContent>
+    </MarqueeViewport>
     <MarqueeEdge side="end" />
   </Marquee>
 </Story>
@@ -103,7 +107,9 @@
       <Button size="sm" variant="outline" onclick={() => marquee().resume()}>Resume</Button>
     </div>
     <MarqueeRootProvider value={marquee} class={rootClass}>
-      <MarqueeViewport><MarqueeContent><MarqueeItems /></MarqueeContent></MarqueeViewport>
+      <MarqueeViewport>
+        <MarqueeContent><MarqueeItems /></MarqueeContent>
+      </MarqueeViewport>
     </MarqueeRootProvider>
   </div>
 </Story>
@@ -111,7 +117,9 @@
 <Story name="Custom Styling" exportName="CustomStyling" asChild>
   <Marquee aria-label="Partner logos" autoFill pauseOnInteraction class={customRootClass}>
     <MarqueeEdge side="start" />
-    <MarqueeViewport><MarqueeContent><MarqueeItems custom /></MarqueeContent></MarqueeViewport>
+    <MarqueeViewport>
+      <MarqueeContent><MarqueeItems custom /></MarqueeContent>
+    </MarqueeViewport>
     <MarqueeEdge side="end" />
   </Marquee>
 </Story>

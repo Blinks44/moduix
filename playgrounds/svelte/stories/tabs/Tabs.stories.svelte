@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Tabs,
     TabsContent,
@@ -43,15 +43,15 @@
 </Story>
 
 <Story name="Vertical" asChild>
-  <Tabs defaultValue="overview" orientation="vertical" class={styles.demoRoot}
-    ><TabsStoryContent /></Tabs
-  >
+  <Tabs defaultValue="overview" orientation="vertical" class={styles.demoRoot}>
+    <TabsStoryContent />
+  </Tabs>
 </Story>
 
 <Story name="Manual Activation" asChild>
-  <Tabs defaultValue="overview" activationMode="manual" class={styles.demoRoot}
-    ><TabsStoryContent /></Tabs
-  >
+  <Tabs defaultValue="overview" activationMode="manual" class={styles.demoRoot}>
+    <TabsStoryContent />
+  </Tabs>
 </Story>
 
 <Story name="Indicator" asChild>
@@ -120,9 +120,9 @@
 <Story name="Root Provider" asChild>
   <div class={styles.providerStack}>
     <output>selected: {providerTabs().value}</output>
-    <TabsRootProvider value={providerTabs} class={styles.demoRoot}
-      ><TabsStoryContent /></TabsRootProvider
-    >
+    <TabsRootProvider value={providerTabs} class={styles.demoRoot}>
+      <TabsStoryContent />
+    </TabsRootProvider>
   </div>
 </Story>
 

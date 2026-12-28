@@ -4,5 +4,6 @@
   const slider = useSliderContext();
 </script>
 
-<SliderLabel>Value: {slider().value.join(', ')} · Dragging: {String(slider().dragging)}</SliderLabel
->
+<SliderLabel>
+  Value: {slider().value.join(', ')} · Dragging: {String(slider().dragging)}
+</SliderLabel>

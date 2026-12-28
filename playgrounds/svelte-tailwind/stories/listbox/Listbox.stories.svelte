@@ -4,7 +4,7 @@
     createListCollection,
     useListCollection,
   } from '@ark-ui/svelte/collection';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Listbox,
     ListboxClearTrigger,
@@ -277,9 +277,9 @@
       {#each albums.items as item (item.title)}
         <ListboxItem {item} class="w-40 min-w-40">
           <ListboxItemText>
-            {item.title}<span class="mt-1 block truncate text-xs leading-4 text-muted-foreground"
-              >{item.artist}</span
-            >
+            {item.title}<span class="mt-1 block truncate text-xs leading-4 text-muted-foreground">
+              {item.artist}
+            </span>
           </ListboxItemText>
           <ListboxItemIndicator />
         </ListboxItem>
@@ -329,7 +329,8 @@
           class="inline-flex min-h-8 cursor-pointer items-center justify-center rounded-md border border-border bg-background px-3 text-foreground transition-colors duration-normal ease-in-out hover:bg-accent focus-visible:outline-1 focus-visible:outline-offset-1 focus-visible:outline-ring"
           type="button"
           onclick={() =>
-            context().setValue(context().value.length === allValues.length ? [] : allValues)}
+            context().setValue(context().value.length === allValues.length ? [] : allValues)
+          }
         >
           {context().value.length === allValues.length ? 'Clear all' : 'Select all'}
         </button>

@@ -60,7 +60,7 @@ jobs:
 
       - name: Setup PHP and Composer
         if: matrix.backend == 'php'
-        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
         with:
           php-version: '8.4'
           extensions: mbstring, pdo_sqlite, sqlite3, xml, zip
@@ -78,7 +78,7 @@ jobs:
 
       - name: Setup Go toolchain
         if: matrix.backend == 'go'
-        uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: stable
 

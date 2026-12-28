@@ -24,9 +24,9 @@
         <TreeViewBranchControl>
           <TreeViewBranchIndicator />
           <TreeViewBranchText>
-            {#if state.expanded}<UiIcon icon="folder-open" />{:else}<UiIcon
-                icon="folder"
-              />{/if}{currentNode.name}
+            {#if state.expanded}<UiIcon icon="folder-open" />{:else}<UiIcon icon="folder" />{/if}{
+              currentNode.name
+            }
           </TreeViewBranchText>
         </TreeViewBranchControl>
         <TreeViewBranchContent>

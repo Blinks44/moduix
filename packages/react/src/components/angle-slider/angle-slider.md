@@ -25,14 +25,6 @@ Upstream docs:
 - All DOM parts are thin wrappers over the corresponding Ark parts and forward refs.
 - `AngleSliderDial` is narrow sugar for `Control`, the centered `ValueText`, and `Thumb`, with
   optional children rendered inside the control before the value text.
-- `AngleSliderControl` focuses the thumb synchronously on a left pointer down with
-  `focus({ preventScroll: true, focusVisible: false })` and calls `event.preventDefault()` first.
-  Zag defers its own thumb focus to a later frame, which Chrome treats as script focus and flags
-  with `:focus-visible`; the synchronous suppressed focus makes that deferred focus redundant, so
-  the pointer interaction and the release state stay free of the keyboard focus ring while the
-  thumb remains focused for keyboard continuation. The handler calls the consumer `onPointerDown`
-  first and skips the focus when the event is prevented or the control is disabled or read-only.
-  Browsers without the `focusVisible` focus option ignore it and fall back to the browser default.
 - `AngleSliderMarks` is narrow sugar for `MarkerGroup` plus repeated `Marker` children from a
   `values` array.
 - `useAngleSlider()` is re-exported from moduix for the normal `AngleSliderRootProvider` path.
@@ -172,10 +164,9 @@ per-marker props, custom ordering, or no centered value text.
   that room when the dial sits against a clipping container.
 - The track keeps its color on hover and press. While the dial is pressed,
   the thumb mirrors the linear `Slider` dragging look through the native `:active` control state
-  (Zag exposes no `data-dragging` attribute on the angle slider thumb); the ring disappears on
-  release because the press focus was suppressed with `focusVisible: false`. Keyboard focus still
-  shows the ring through `:focus-visible`. Thumb transitions use token durations, which drop to
-  near zero under `prefers-reduced-motion`.
+  (Zag exposes no `data-dragging` attribute on the angle slider thumb); Ark/Zag suppresses
+  `:focus-visible` on pointer interaction while keyboard focus still shows the ring. Thumb
+  transitions use token durations, which drop to near zero under `prefers-reduced-motion`.
 - `AngleSliderMarks` preserves the same marker styling hooks as explicit `MarkerGroup` /
   `Marker` composition.
 

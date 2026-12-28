@@ -45,9 +45,9 @@
         <DrawerHeader class={styles.header}>
           <DrawerTitle>Non-modal drawer</DrawerTitle>
           <DrawerCloseIcon data-no-drag />
-          <DrawerDescription
-            >The page remains interactive while this drawer is open.</DrawerDescription
-          >
+          <DrawerDescription>
+            The page remains interactive while this drawer is open.
+          </DrawerDescription>
         </DrawerHeader>
       </DrawerGrabber>
       <DrawerBody class={styles.body}>

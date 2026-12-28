@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import { Field, FieldErrorText, FieldLabel } from '@/components/field';
   import {
@@ -90,27 +90,21 @@
 
 <Story name="Sizes" asChild>
   <div class={stackClass}>
-    <InputGroup size="xs"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Extra-small group"
-      /></InputGroup
-    >
-    <InputGroup size="sm"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Small group" /></InputGroup
-    >
-    <InputGroup size="md"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Medium group"
-      /></InputGroup
-    >
-    <InputGroup size="lg"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Large group" /></InputGroup
-    >
-    <InputGroup size="xl"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Extra-large group"
-      /></InputGroup
-    >
+    <InputGroup size="xs">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Extra-small group" />
+    </InputGroup>
+    <InputGroup size="sm">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Small group" />
+    </InputGroup>
+    <InputGroup size="md">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Medium group" />
+    </InputGroup>
+    <InputGroup size="lg">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Large group" />
+    </InputGroup>
+    <InputGroup size="xl">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Extra-large group" />
+    </InputGroup>
   </div>
 </Story>
 
@@ -153,8 +147,9 @@
     <InputGroupInput placeholder="custom-group" />
     <InputGroupButton
       class="m-1 rounded-sm border border-primary/28 bg-primary/10 px-2 text-primary hover:bg-primary/18"
-      >Check</InputGroupButton
     >
+      Check
+    </InputGroupButton>
   </InputGroup>
 </Story>
 

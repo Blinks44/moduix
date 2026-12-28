@@ -35,9 +35,9 @@
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>
-      <FloatingPanelBody
-        >FloatingPanelContext exposes the panel API to descendants.</FloatingPanelBody
-      >
+      <FloatingPanelBody>
+        FloatingPanelContext exposes the panel API to descendants.
+      </FloatingPanelBody>
       <FloatingPanelResizeTriggerGroup />
     </FloatingPanelContent>
   </FloatingPanelPositioner>

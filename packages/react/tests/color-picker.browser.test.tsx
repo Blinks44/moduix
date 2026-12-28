@@ -102,7 +102,7 @@ test('preserves Ark open-change details and default trigger composition', async 
     ),
   ).not.toBeNull();
 
-  await page.getByRole('button', { name: 'Color', exact: true }).click();
+  await page.getByRole('button', { name: 'Color Open color picker', exact: true }).click();
   await expect.poll(() => openStates).toEqual([true]);
 
   await expect.element(page.getByText('Content')).toBeFocused();

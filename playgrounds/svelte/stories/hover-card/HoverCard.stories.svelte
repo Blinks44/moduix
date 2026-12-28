@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     HoverCard,
     HoverCardContext,
@@ -124,9 +124,11 @@
             {#snippet asChild(props)}
               <a {...props()} href="#profile">
                 @sarah_chen
-                {#if context().open}<UiIcon icon="chevron-up" />{:else}<UiIcon
-                    icon="chevron-down"
-                  />{/if}
+                {#if context().open}
+                  <UiIcon icon="chevron-up" />
+                {:else}
+                  <UiIcon icon="chevron-down" />
+                {/if}
               </a>
             {/snippet}
           </HoverCardTrigger>
@@ -157,9 +159,14 @@
       Reviewed by
       {#each profiles as profile, index (profile.id)}
         <HoverCardTrigger value={profile.id}>
-          {#snippet asChild(props)}<a {...props()} href={'#' + profile.id}>{profile.username}</a
-            >{/snippet}
-        </HoverCardTrigger>{#if index < profiles.length - 2}{', '}{:else if index === profiles.length - 2}{', and '}{/if}
+          {#snippet asChild(props)}
+            <a {...props()} href={'#' + profile.id}>{profile.username}</a>
+          {/snippet}
+        </HoverCardTrigger>{#if index < profiles.length - 2}
+          {', '}
+        {:else if index === profiles.length - 2}
+          {', and '}
+        {/if}
       {/each}
     </p>
     {#if activeProfile}

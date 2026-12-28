@@ -5,7 +5,6 @@ import {
 } from '@ark-ui/solid/angle-slider';
 import type { ComponentProps } from 'solid-js';
 import { For, splitProps } from 'solid-js';
-import { callEventHandler } from '@/lib/moduix/callEventHandler';
 import { cn } from '@/lib/moduix/cn';
 
 const rootClass =
@@ -52,7 +51,7 @@ function AngleSliderRootProvider(props: ComponentProps<typeof AngleSliderPrimiti
 }
 
 function AngleSliderControl(props: ComponentProps<typeof AngleSliderPrimitive.Control>) {
-  const [local, others] = splitProps(props, ['class', 'onPointerDown']);
+  const [local, others] = splitProps(props, ['class']);
 
   return (
     <AngleSliderPrimitive.Control
@@ -61,17 +60,6 @@ function AngleSliderControl(props: ComponentProps<typeof AngleSliderPrimitive.Co
         local.class,
       )}
       {...others}
-      onPointerDown={(event) => {
-        callEventHandler(local.onPointerDown, event);
-
-        if (event.defaultPrevented || event.button !== 0) return;
-        if (event.currentTarget.matches('[data-disabled], [data-readonly]')) return;
-
-        event.preventDefault();
-        event.currentTarget
-          .querySelector<HTMLElement>('[data-scope="angle-slider"][data-part="thumb"]')
-          ?.focus({ preventScroll: true, focusVisible: false });
-      }}
       data-slot="angle-slider-control"
     />
   );

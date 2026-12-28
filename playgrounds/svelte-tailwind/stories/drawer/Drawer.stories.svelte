@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Drawer,
@@ -149,9 +149,9 @@
           <DrawerHeader>
             <DrawerTitle>Non-modal drawer</DrawerTitle>
             <DrawerCloseIcon data-no-drag />
-            <DrawerDescription
-              >Drag this header; the page and the scrollable content stay interactive.</DrawerDescription
-            >
+            <DrawerDescription>
+              Drag this header; the page and the scrollable content stay interactive.
+            </DrawerDescription>
           </DrawerHeader>
         </DrawerGrabber>
         <DrawerBody class={nonModalScrollRegionClass}>
@@ -229,12 +229,12 @@
     <DrawerSurface title="Edit user" description={activeUser?.email}>
       {#if activeUser}
         <DrawerBody>
-          <label class={fieldClass}
-            >Name<input
+          <label class={fieldClass}>
+            Name<input
               class="min-h-10 rounded-md border border-border bg-background px-3"
               value={activeUser.name}
-            /></label
-          >
+            />
+          </label>
         </DrawerBody>
       {/if}
     </DrawerSurface>

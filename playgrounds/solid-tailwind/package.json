@@ -22,7 +22,7 @@
     "storybook-solidjs-vite": "catalog:",
     "tailwind-merge": "catalog:",
     "tailwindcss": "catalog:",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "unpic": "catalog:",
     "vite": "catalog:",
     "vite-plugin-solid": "catalog:"

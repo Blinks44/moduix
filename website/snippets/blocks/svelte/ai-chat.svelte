@@ -71,17 +71,17 @@
     <div class={styles.messages} role="log" aria-live="polite" aria-label="Chat messages">
       {#each messages as message (message.id)}
         <div
-          class={message.role === 'user'
-            ? `${styles.message} ${styles.userMessage}`
-            : styles.message}
+          class={
+            message.role === 'user' ? `${styles.message} ${styles.userMessage}` : styles.message
+          }
         >
           <Avatar size="sm">
             <AvatarFallback>{message.role === 'user' ? 'YO' : 'AI'}</AvatarFallback>
           </Avatar>
           <div
-            class={message.role === 'user'
-              ? `${styles.bubble} ${styles.userBubble}`
-              : styles.bubble}
+            class={
+              message.role === 'user' ? `${styles.bubble} ${styles.userBubble}` : styles.bubble
+            }
           >
             {message.text}
           </div>

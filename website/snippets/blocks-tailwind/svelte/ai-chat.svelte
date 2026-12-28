@@ -75,17 +75,21 @@
     >
       {#each messages as message (message.id)}
         <div
-          class={message.role === 'user'
-            ? 'flex flex-row-reverse items-start gap-3'
-            : 'flex items-start gap-3'}
+          class={
+            message.role === 'user'
+              ? 'flex flex-row-reverse items-start gap-3'
+              : 'flex items-start gap-3'
+          }
         >
           <Avatar size="sm">
             <AvatarFallback>{message.role === 'user' ? 'YO' : 'AI'}</AvatarFallback>
           </Avatar>
           <div
-            class={message.role === 'user'
-              ? 'max-w-[82%] rounded-xl border border-primary bg-primary px-3.5 py-2.5 text-sm leading-relaxed text-primary-foreground'
-              : 'max-w-[82%] rounded-xl border border-border bg-muted px-3.5 py-2.5 text-sm leading-relaxed text-foreground'}
+            class={
+              message.role === 'user'
+                ? 'max-w-[82%] rounded-xl border border-primary bg-primary px-3.5 py-2.5 text-sm leading-relaxed text-primary-foreground'
+                : 'max-w-[82%] rounded-xl border border-border bg-muted px-3.5 py-2.5 text-sm leading-relaxed text-foreground'
+            }
           >
             {message.text}
           </div>

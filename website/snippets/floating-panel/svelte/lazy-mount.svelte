@@ -41,9 +41,9 @@
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>
-      <FloatingPanelBody
-        >The panel content mounts on first open and unmounts after exit.</FloatingPanelBody
-      >
+      <FloatingPanelBody>
+        The panel content mounts on first open and unmounts after exit.
+      </FloatingPanelBody>
       <FloatingPanelResizeTriggerGroup />
     </FloatingPanelContent>
   </FloatingPanelPositioner>

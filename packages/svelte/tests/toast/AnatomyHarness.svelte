@@ -36,8 +36,9 @@
         <ToastActionTrigger bind:ref={actionRef}>Undo</ToastActionTrigger>
         <ToastCloseTrigger bind:ref={closeRef} />
         <ToastCloseTrigger bind:ref={composedCloseRef} aria-label="Custom close">
-          {#snippet asChild(props)}<button {...props()} type="button">Custom close</button
-            >{/snippet}
+          {#snippet asChild(props)}
+            <button {...props()} type="button">Custom close</button>
+          {/snippet}
         </ToastCloseTrigger>
       </article>
     </Toast>

@@ -35,9 +35,6 @@ A styled Ark UI angle slider for selecting one value on a circular 0-360-degree 
 - `AngleSliderDial` renders `AngleSliderControl`, its default slot, the centered
   `AngleSliderValueText`, and `AngleSliderThumb`. `AngleSliderMarks` renders a marker group from
   `values`. Neither accepts `as-child`.
-- `AngleSliderControl` focuses the thumb synchronously on a left pointer down with
-  `focus({ preventScroll: true, focusVisible: false })`. It emits `pointerdown` first and skips the
-  focus when the listener calls `preventDefault()` or the control is disabled or read-only.
 - `AngleSliderValueText` renders the value with a degree sign (`135°`) unless its default slot is
   filled; Ark's own default is `135deg`.
 - `AngleSliderRootProvider` receives the store returned by `useAngleSlider()`.

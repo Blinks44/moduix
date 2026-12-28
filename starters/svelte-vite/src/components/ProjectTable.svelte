@@ -55,60 +55,73 @@
     class="status-filter"
     aria-label="Project status"
     onValueChange={() => (page = 1)}
-    ><SegmentGroupIndicator /><SegmentGroupItems items={filters} /></SegmentGroup
   >
+    <SegmentGroupIndicator /><SegmentGroupItems items={filters} />
+  </SegmentGroup>
 </div>
-<TableScrollArea class="project-table"
-  ><Table>
-    <TableHeader
-      ><TableRow
-        ><TableColumnHeader scope="col">Name</TableColumnHeader><TableColumnHeader scope="col"
-          >Status</TableColumnHeader
-        ><TableColumnHeader scope="col">Owner</TableColumnHeader><TableColumnHeader scope="col"
-          >Updated</TableColumnHeader
-        ><TableColumnHeader scope="col"><span class="sr-only">Actions</span></TableColumnHeader
-        ></TableRow
-      ></TableHeader
-    >
-    <TableBody
-      >{#each rows as project (project.id)}<TableRow>
-          <TableCell
-            ><button class="project-name" onclick={() => onEdit(project)}>{project.name}</button
-            ><span class="project-description">{project.description}</span></TableCell
-          >
+<TableScrollArea class="project-table">
+  <Table>
+    <TableHeader>
+      <TableRow>
+        <TableColumnHeader scope="col">Name</TableColumnHeader><TableColumnHeader scope="col">
+          Status
+        </TableColumnHeader><TableColumnHeader scope="col">
+          Owner
+        </TableColumnHeader><TableColumnHeader scope="col">
+          Updated
+        </TableColumnHeader><TableColumnHeader scope="col">
+          <span class="sr-only">Actions</span>
+        </TableColumnHeader>
+      </TableRow>
+    </TableHeader>
+    <TableBody>
+      {#each rows as project (project.id)}
+        <TableRow>
+          <TableCell>
+            <button class="project-name" onclick={() => onEdit(project)}>
+              {project.name}
+            </button><span class="project-description">{project.description}</span>
+          </TableCell>
           <TableCell>
             <Badge
-              variant={project.status === 'Active'
-                ? 'success'
-                : project.status === 'Paused'
-                  ? 'warning'
-                  : 'secondary'}
+              variant={
+                project.status === 'Active'
+                  ? 'success'
+                  : project.status === 'Paused'
+                    ? 'warning'
+                    : 'secondary'
+              }
             >
               {project.status}
             </Badge>
           </TableCell>
-          <TableCell
-            ><span class="owner"
-              ><span class="avatar">{initials(project.owner)}</span>{project.owner}</span
-            ></TableCell
-          >
+          <TableCell>
+            <span class="owner">
+              <span class="avatar">{initials(project.owner)}</span>{project.owner}
+            </span>
+          </TableCell>
           <TableCell class="updated">{project.updated}</TableCell>
-          <TableCell
-            ><Button
+          <TableCell>
+            <Button
               variant="ghost"
               size="icon-sm"
               aria-label={`Edit ${project.name}`}
-              onclick={() => onEdit(project)}>•••</Button
-            ></TableCell
-          >
-        </TableRow>{:else}<TableRow
-          ><TableCell colspan={5} class="empty"
-            >No projects found. Try another search or create a project.</TableCell
-          ></TableRow
-        >{/each}</TableBody
-    >
-  </Table></TableScrollArea
->
+              onclick={() => onEdit(project)}
+            >
+              •••
+            </Button>
+          </TableCell>
+        </TableRow>
+      {:else}
+        <TableRow>
+          <TableCell colspan={5} class="empty">
+            No projects found. Try another search or create a project.
+          </TableCell>
+        </TableRow>
+      {/each}
+    </TableBody>
+  </Table>
+</TableScrollArea>
 <div class="table-footer">
   <p>
     Showing {filtered.length ? (currentPage - 1) * 5 + 1 : 0}–{Math.min(
@@ -122,12 +135,16 @@
       variant="outline"
       size="sm"
       disabled={currentPage === 1}
-      onclick={() => (page = currentPage - 1)}>Previous</Button
-    ><Button
+      onclick={() => (page = currentPage - 1)}
+    >
+      Previous
+    </Button><Button
       variant="outline"
       size="sm"
       disabled={currentPage === pages}
-      onclick={() => (page = currentPage + 1)}>Next</Button
+      onclick={() => (page = currentPage + 1)}
     >
+      Next
+    </Button>
   </div>
 </div>

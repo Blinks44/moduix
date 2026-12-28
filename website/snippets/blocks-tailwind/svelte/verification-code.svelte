@@ -62,10 +62,13 @@
     class="justify-center text-center [&_p]:m-0 [&_p]:text-sm [&_p]:text-muted-foreground"
   >
     <p>
-      Wrong email? <a
+      Wrong email?
+      <a
         class="text-sm font-medium text-primary underline-offset-[0.2em] hover:text-foreground hover:underline focus-visible:rounded-xs focus-visible:outline-focus focus-visible:outline-offset-focus focus-visible:outline-ring"
-        href="/sign-in">Use a different one</a
+        href="/sign-in"
       >
+        Use a different one
+      </a>
     </p>
   </CardFooter>
 </Card>

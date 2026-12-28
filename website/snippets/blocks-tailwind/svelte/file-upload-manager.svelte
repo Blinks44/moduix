@@ -32,9 +32,9 @@
     <Card class="w-full min-w-0">
       <CardHeader>
         <div>
-          <FileUploadLabel class="text-lg font-semibold text-foreground"
-            >Project attachments</FileUploadLabel
-          >
+          <FileUploadLabel class="text-lg font-semibold text-foreground">
+            Project attachments
+          </FileUploadLabel>
           <CardDescription>
             Share briefs, documents, and reference images with your team.
           </CardDescription>
@@ -86,8 +86,9 @@
               {#if api().acceptedFiles.length}
                 <FileUploadItemGroup
                   class="min-w-0 gap-2 [&_[data-slot=file-upload-item]]:max-w-full [&_[data-slot=file-upload-item]]:min-w-0"
-                  ><FileUploadItems /></FileUploadItemGroup
                 >
+                  <FileUploadItems />
+                </FileUploadItemGroup>
               {:else}
                 <p class="m-0 text-sm text-muted-foreground">No files added yet.</p>
               {/if}

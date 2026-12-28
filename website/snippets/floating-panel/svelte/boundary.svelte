@@ -43,9 +43,9 @@
             </FloatingPanelControl>
           </FloatingPanelHeader>
         </FloatingPanelDragTrigger>
-        <FloatingPanelBody
-          >This panel stays inside the dashed boundary while you drag it.</FloatingPanelBody
-        >
+        <FloatingPanelBody>
+          This panel stays inside the dashed boundary while you drag it.
+        </FloatingPanelBody>
         <FloatingPanelResizeTriggerGroup />
       </FloatingPanelContent>
     </FloatingPanelPositioner>

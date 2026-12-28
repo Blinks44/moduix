@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Text } from '@/components/text';
 
   const stackClass = 'flex w-[min(34rem,calc(100vw_-_2rem))] flex-col gap-3';
@@ -29,11 +29,11 @@
 </Story>
 
 <Story name="Custom Element" asChild>
-  <Text tone="primary" weight="medium"
-    >{#snippet asChild(props)}<a {...props()} href="#docs"
-        >Text rendered through a custom link element.</a
-      >{/snippet}</Text
-  >
+  <Text tone="primary" weight="medium">
+    {#snippet asChild(props)}
+      <a {...props()} href="#docs">Text rendered through a custom link element.</a>
+    {/snippet}
+  </Text>
 </Story>
 
 <Story name="Sizes" asChild>

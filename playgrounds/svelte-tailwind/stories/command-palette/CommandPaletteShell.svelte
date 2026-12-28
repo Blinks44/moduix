@@ -36,8 +36,9 @@
 
 <CommandPalette aria-label={label} {shortcut} {onOpenChange}>
   <CommandPaletteTrigger>
-    {#snippet asChild(triggerProps)}<Button {...triggerProps()}>{@render trigger()}</Button
-      >{/snippet}
+    {#snippet asChild(triggerProps)}
+      <Button {...triggerProps()}>{@render trigger()}</Button>
+    {/snippet}
   </CommandPaletteTrigger>
   <CommandPalettePanel>
     <CommandPaletteCombobox

@@ -6,7 +6,6 @@ import {
 } from '@ark-ui/solid/rating-group';
 import type { ComponentProps, JSX } from 'solid-js';
 import { children, For, splitProps } from 'solid-js';
-import { callEventHandler } from '@/lib/moduix/callEventHandler';
 import { cn } from '@/lib/moduix/cn';
 import { RatingStarIcon } from '@/lib/moduix/icons/ui';
 
@@ -76,23 +75,15 @@ function RatingGroupControl(props: ComponentProps<typeof RatingGroupPrimitive.Co
 }
 
 function RatingGroupItem(props: ComponentProps<typeof RatingGroupPrimitive.Item>) {
-  const [local, others] = splitProps(props, ['class', 'onPointerDown']);
+  const [local, others] = splitProps(props, ['class']);
 
   return (
     <RatingGroupPrimitive.Item
       class={cn(
-        'inline-flex cursor-pointer rounded-sm outline-focus-inset outline-offset-focus-inset outline-transparent focus-visible:outline-focus-inset focus-visible:outline-offset-1 focus-visible:outline-ring data-disabled:cursor-default data-readonly:cursor-default',
+        'inline-flex cursor-pointer rounded-sm outline-focus-inset outline-offset-focus-inset outline-transparent focus-visible:outline-focus-inset focus-visible:outline-offset-1 focus-visible:outline-ring data-disabled:cursor-default data-invalid:focus-visible:outline-destructive data-readonly:cursor-default',
         local.class,
       )}
       {...others}
-      onPointerDown={(event) => {
-        callEventHandler(local.onPointerDown, event);
-
-        if (event.button !== 0) return;
-        if (event.currentTarget.matches('[data-disabled], [data-readonly]')) return;
-
-        event.currentTarget.focus({ preventScroll: true, focusVisible: false });
-      }}
       data-slot="rating-group-item"
     />
   );
@@ -106,7 +97,7 @@ function RatingGroupItemIndicator(props: RatingGroupItemIndicatorProps) {
   return (
     <span
       class={cn(
-        'relative inline-flex size-5 items-center justify-center text-primary group-data-[size=lg]/rating-group:size-6 group-data-[size=sm]/rating-group:size-4 group-data-[size=xl]/rating-group:size-7 group-data-[size=xs]/rating-group:size-3.5 [&>svg]:size-full [&>svg]:flex-none [&>svg]:transition-[color,fill,clip-path] [&>svg]:duration-normal [&>svg]:ease-in-out',
+        'relative inline-flex size-5 items-center justify-center text-primary group-data-invalid/rating-group:text-destructive group-data-[size=lg]/rating-group:size-6 group-data-[size=sm]/rating-group:size-4 group-data-[size=xl]/rating-group:size-7 group-data-[size=xs]/rating-group:size-3.5 [&>svg]:size-full [&>svg]:flex-none [&>svg]:transition-[color,fill,clip-path] [&>svg]:duration-normal [&>svg]:ease-in-out',
         local.class,
       )}
       {...others}
@@ -118,7 +109,7 @@ function RatingGroupItemIndicator(props: RatingGroupItemIndicatorProps) {
         <>
           <RatingStarIcon
             data-slot="rating-group-item-indicator-bg"
-            class="absolute inset-0 fill-transparent stroke-current text-muted-foreground"
+            class="absolute inset-0 fill-transparent stroke-current text-muted-foreground group-data-invalid/rating-group:text-destructive"
           />
           <RatingStarIcon
             data-slot="rating-group-item-indicator-fg"

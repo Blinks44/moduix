@@ -34,18 +34,22 @@
       class="consumer-addon"
       data-part="consumer-part"
       data-scope="consumer-scope"
-      data-slot="consumer-slot">@</InputGroupAddon
+      data-slot="consumer-slot"
     >
+      @
+    </InputGroupAddon>
     <InputGroupInput bind:ref={inputRef} />
     <InputGroupText
       bind:ref={textRef}
       class="consumer-text"
       data-part="consumer-part"
       data-scope="consumer-scope"
-      data-slot="consumer-slot">.com</InputGroupText
+      data-slot="consumer-slot"
     >
-    <InputGroupButton bind:ref={buttonRef} class="consumer-button" data-slot="consumer-slot"
-      >Copy</InputGroupButton
-    >
+      .com
+    </InputGroupText>
+    <InputGroupButton bind:ref={buttonRef} class="consumer-button" data-slot="consumer-slot">
+      Copy
+    </InputGroupButton>
   </InputGroup>
 </Field>

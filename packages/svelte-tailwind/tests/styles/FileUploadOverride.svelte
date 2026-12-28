@@ -22,9 +22,9 @@
   </FileUploadDropzone>
   <FileUploadItemGroup>
     <FileUploadItem {file}>
-      <FileUploadItemPreview data-testid="preview"
-        ><FileUploadItemPreviewIcon /></FileUploadItemPreview
-      >
+      <FileUploadItemPreview data-testid="preview">
+        <FileUploadItemPreviewIcon />
+      </FileUploadItemPreview>
       <FileUploadItemName /><FileUploadItemDeleteTrigger aria-label="Remove file" />
     </FileUploadItem>
   </FileUploadItemGroup>

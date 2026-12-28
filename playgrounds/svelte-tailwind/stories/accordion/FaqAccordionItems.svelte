@@ -21,9 +21,9 @@
     <AccordionItemTrigger>
       {item.title}
       {#if customIcon}
-        <AccordionItemIndicator class={iconClass}
-          ><UiIcon icon="chevron-down" /></AccordionItemIndicator
-        >
+        <AccordionItemIndicator class={iconClass}>
+          <UiIcon icon="chevron-down" />
+        </AccordionItemIndicator>
       {:else}
         <AccordionItemIndicator />
       {/if}

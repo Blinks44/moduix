@@ -1,7 +1,7 @@
 <script module lang="ts">
   import Bell from '@lucide/svelte/icons/bell';
   import Star from '@lucide/svelte/icons/star';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Toggle, ToggleIndicator } from '@/components/toggle';
   import { UiIcon } from '@/lib/moduix/icons/ui';
   import styles from './Toggle.stories.module.css';

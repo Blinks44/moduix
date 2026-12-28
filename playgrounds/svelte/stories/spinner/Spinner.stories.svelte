@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Spinner } from '@/components/spinner';
   import styles from './Spinner.stories.module.css';
 
@@ -54,13 +54,15 @@
 </Story>
 
 <Story name="As Child" asChild>
-  <Spinner size="lg" aria-label="Loading report"
-    >{#snippet asChild(props)}<span {...props({ class: styles.brandSpinner })}>
+  <Spinner size="lg" aria-label="Loading report">
+    {#snippet asChild(props)}
+      <span {...props({ class: styles.brandSpinner })}>
         <span data-scope="spinner" data-part="indicator" data-slot="spinner-indicator">
           <span data-scope="spinner" data-part="ring" data-slot="spinner-ring"></span>
         </span>
-      </span>{/snippet}</Spinner
-  >
+      </span>
+    {/snippet}
+  </Spinner>
 </Story>
 
 <Story name="Styling" asChild>

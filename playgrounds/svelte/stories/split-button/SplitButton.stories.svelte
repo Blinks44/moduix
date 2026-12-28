@@ -1,6 +1,6 @@
 <script module lang="ts">
   import ArrowUpRightIcon from '@lucide/svelte/icons/arrow-up-right';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { MenuItem, MenuItemGroup, MenuItemGroupLabel, MenuSeparator } from '@/components/menu';
   import {
     SplitButton,
@@ -87,9 +87,9 @@
     <SplitButtonTrigger aria-label="More create actions" />
     <SplitButtonPositioner>
       <SplitButtonContent>
-        <MenuItem value="create-blank">Create Blank</MenuItem><MenuItem value="create-template"
-          >Create From Template</MenuItem
-        >
+        <MenuItem value="create-blank">Create Blank</MenuItem><MenuItem value="create-template">
+          Create From Template
+        </MenuItem>
         <MenuSeparator /><MenuItem value="import-existing">Import Existing</MenuItem>
       </SplitButtonContent>
     </SplitButtonPositioner>
@@ -148,16 +148,16 @@
     <SplitButtonTrigger aria-label="More copy actions" />
     <SplitButtonPositioner>
       <SplitButtonContent>
-        <MenuItemGroup
-          ><MenuItemGroupLabel>Clipboard</MenuItemGroupLabel>
+        <MenuItemGroup>
+          <MenuItemGroupLabel>Clipboard</MenuItemGroupLabel>
           <MenuItem value="copy">Copy</MenuItem><MenuItem value="duplicate">Duplicate</MenuItem>
         </MenuItemGroup>
         <MenuSeparator />
-        <MenuItemGroup
-          ><MenuItemGroupLabel>Export</MenuItemGroupLabel>
-          <MenuItem value="export-pdf">Export PDF</MenuItem><MenuItem value="export-csv"
-            >Export CSV</MenuItem
-          >
+        <MenuItemGroup>
+          <MenuItemGroupLabel>Export</MenuItemGroupLabel>
+          <MenuItem value="export-pdf">Export PDF</MenuItem><MenuItem value="export-csv">
+            Export CSV
+          </MenuItem>
         </MenuItemGroup>
       </SplitButtonContent>
     </SplitButtonPositioner>
@@ -168,9 +168,9 @@
   <SplitButton aria-label="Documentation actions" variant="outline">
     <SplitButtonAction>
       {#snippet asChild(props)}
-        <a {...props()} href="#split-button"
-          >Open Docs<ArrowUpRightIcon aria-hidden="true" focusable="false" /></a
-        >
+        <a {...props()} href="#split-button">
+          Open Docs<ArrowUpRightIcon aria-hidden="true" focusable="false" />
+        </a>
       {/snippet}
     </SplitButtonAction>
     <SplitButtonTrigger aria-label="More docs actions" />

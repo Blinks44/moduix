@@ -42,6 +42,15 @@
       border-color: var(--moduix-ring);
       box-shadow: 0 0 0 var(--moduix-focus-ring-width) var(--moduix-ring);
     }
+
+    &[data-invalid] {
+      border-color: var(--moduix-destructive);
+
+      &:focus-visible {
+        border-color: var(--moduix-destructive);
+        box-shadow: 0 0 0 var(--moduix-focus-ring-width) var(--moduix-destructive);
+      }
+    }
   }
 
   .segment {

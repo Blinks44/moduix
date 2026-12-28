@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { contentStressCollection, disabledCollection } from './files';
   import TreeViewDemo from './TreeViewDemo.svelte';
 

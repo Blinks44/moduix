@@ -24,5 +24,7 @@
     </TableRow>
   </TableHeader>
   <TableBody><TableEmpty colSpan={2} /></TableBody>
-  <TableFooter><TableRow><TableCell colspan={2}>Total</TableCell></TableRow></TableFooter>
+  <TableFooter>
+    <TableRow><TableCell colspan={2}>Total</TableCell></TableRow>
+  </TableFooter>
 </Table>

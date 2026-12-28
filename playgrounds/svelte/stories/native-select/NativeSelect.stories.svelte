@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Field, FieldErrorText, FieldHelperText, FieldLabel } from '@/components/field';
   import { NativeSelect } from '@/components/native-select';
 

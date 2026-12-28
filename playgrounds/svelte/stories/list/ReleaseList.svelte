@@ -4,4 +4,6 @@
   let { children, ...props }: HTMLAttributes<HTMLUListElement> = $props();
 </script>
 
-<ul {...props}>{@render children?.()}</ul>
+<ul {...props}>
+  {@render children?.()}
+</ul>

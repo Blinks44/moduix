@@ -27,31 +27,6 @@ function ProviderAngleSlider() {
   );
 }
 
-test.each([false, true])('supports bound pointer handlers (prevented=%s)', async (prevented) => {
-  const payload = { action: 'rotate' };
-  const calls: unknown[] = [];
-  const { container } = render(() => (
-    <AngleSlider aria-label="Rotation">
-      <AngleSliderDial
-        onPointerDown={[
-          (data, event) => {
-            calls.push(data, event.currentTarget);
-            if (prevented) event.preventDefault();
-          },
-          payload,
-        ]}
-      />
-    </AngleSlider>
-  ));
-  const control = container.querySelector('[data-slot="angle-slider-control"]')!;
-  await expect.element(page.locator('[data-slot="angle-slider-control"]')).toBeVisible();
-  control.dispatchEvent(
-    new PointerEvent('pointerdown', { bubbles: true, cancelable: true, button: 0 }),
-  );
-  expect(calls).toEqual([payload, control]);
-  expect(container.querySelector('[role="slider"]') === document.activeElement).toBe(!prevented);
-});
-
 test('submits through explicit hidden inputs for root and RootProvider composition', () => {
   const { container } = render(() => (
     <>
@@ -167,8 +142,8 @@ test('preserves Ark callback details, keyboard behavior, and non-interactive sta
   await expect.element(disabledSlider).not.toHaveAttribute('tabindex');
 });
 
-test('focuses synchronously unless pointerdown is prevented, disabled, or read-only', async () => {
-  const states = ['default', 'prevented', 'disabled', 'read-only'];
+test('focuses the thumb without focus-visible on pointer click and skips disabled or read-only', async () => {
+  const states = ['default', 'disabled', 'read-only'];
   const { container } = render(() => (
     <>
       {states.map((state) => (
@@ -178,26 +153,23 @@ test('focuses synchronously unless pointerdown is prevented, disabled, or read-o
           disabled={state === 'disabled'}
           readOnly={state === 'read-only'}
         >
-          <AngleSliderDial
-            onPointerDown={(event) => {
-              if (state === 'prevented') event.preventDefault();
-            }}
-          />
+          <AngleSliderDial />
         </AngleSlider>
       ))}
     </>
   ));
+  const controls = page.locator('[data-slot="angle-slider-control"]');
+  await expect.element(controls).toHaveCount(states.length);
+
+  await controls.nth(0).click();
   await expect
-    .element(page.locator('[data-slot="angle-slider-control"]'))
-    .toHaveCount(states.length);
-  for (const [index, control] of [
-    ...container.querySelectorAll('[data-slot="angle-slider-control"]'),
-  ].entries()) {
-    control.dispatchEvent(
-      new PointerEvent('pointerdown', { bubbles: true, cancelable: true, button: 0 }),
-    );
-    expect(document.activeElement === control.querySelector('[role="slider"]')).toBe(
-      states[index] === 'default',
-    );
-  }
+    .poll(() => document.activeElement)
+    .toBe(container.querySelectorAll('[role="slider"]')[0]);
+  expect(document.activeElement?.matches(':focus-visible')).toBe(false);
+
+  await controls.nth(1).click({ force: true });
+  expect(document.activeElement).not.toBe(container.querySelectorAll('[role="slider"]')[1]);
+
+  await controls.nth(2).click();
+  expect(document.activeElement).not.toBe(container.querySelectorAll('[role="slider"]')[2]);
 });

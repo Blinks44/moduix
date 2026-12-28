@@ -40,7 +40,8 @@
                   onclick={() =>
                     context().setValue(
                       context().value.filter((_, itemIndex) => itemIndex !== index),
-                    )}
+                    )
+                  }
                 >
                   ×
                 </button>

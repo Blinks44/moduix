@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Toc } from '@/components/toc';
   import RootProviderExample from './RootProviderExample.svelte';
   import TocExample from './TocExample.svelte';

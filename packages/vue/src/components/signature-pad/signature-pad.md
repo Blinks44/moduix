@@ -24,9 +24,11 @@ Do not mutate Ark API objects or replace the computed return with a setup-time s
 The typed injection-key Symbol is normal Vue context, not hidden API metadata to remove.
 The clear trigger is hidden in read-only mode, while programmatic clear remains available.
 Native Vue refs, single semantic asChild hosts, controlled paths and SSR/hydration remain intact.
-The existing skipped direct-Ark controlled drawEnd regression is an upstream gap, not locally patched.
+Controlled `drawEnd` emits committed paths directly via Ark Vue 5.40.2+.
 
 ## Styling and accessibility
 
-Parts accept class and expose data-slot / Ark attributes. Tailwind has utility overrides;
-CSS Modules uses the SignaturePad token contract. Ark owns drawing and pointer capture.
+Parts accept class and expose data-slot / Ark attributes (including `data-invalid` and
+`data-readonly`). Invalid controls style their border and focus ring with the destructive token.
+Tailwind has utility overrides; CSS Modules uses the SignaturePad token contract. Ark owns drawing
+and pointer capture.

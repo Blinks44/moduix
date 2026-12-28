@@ -28,7 +28,8 @@
           {#snippet asChild(descriptionProps)}
             <div {...descriptionProps()}>
               <p>
-                Start from a template or <strong>build a workspace from scratch</strong> for your team.
+                Start from a template or <strong>build a workspace from scratch</strong> for your
+                team.
               </p>
             </div>
           {/snippet}

@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Tabs,
     TabsContent,
@@ -42,15 +42,15 @@
 </Story>
 
 <Story name="Vertical" asChild>
-  <Tabs defaultValue="overview" orientation="vertical" class="w-88 min-[32rem]:w-128"
-    ><TabsStoryContent /></Tabs
-  >
+  <Tabs defaultValue="overview" orientation="vertical" class="w-88 min-[32rem]:w-128">
+    <TabsStoryContent />
+  </Tabs>
 </Story>
 
 <Story name="Manual Activation" asChild>
-  <Tabs defaultValue="overview" activationMode="manual" class="w-88 min-[32rem]:w-128"
-    ><TabsStoryContent /></Tabs
-  >
+  <Tabs defaultValue="overview" activationMode="manual" class="w-88 min-[32rem]:w-128">
+    <TabsStoryContent />
+  </Tabs>
 </Story>
 
 <Story name="Indicator" asChild>
@@ -58,9 +58,9 @@
 </Story>
 
 <Story name="Line" asChild>
-  <Tabs defaultValue="overview" variant="line" class="w-88 min-[32rem]:w-128"
-    ><TabsStoryContent /></Tabs
-  >
+  <Tabs defaultValue="overview" variant="line" class="w-88 min-[32rem]:w-128">
+    <TabsStoryContent />
+  </Tabs>
 </Story>
 
 <Story name="Links" asChild>
@@ -120,11 +120,12 @@
 
 <Story name="Root Provider" asChild>
   <div class="grid gap-3">
-    <output class="text-sm leading-5 text-muted-foreground">selected: {providerTabs().value}</output
-    >
-    <TabsRootProvider value={providerTabs} class="w-88 min-[32rem]:w-128"
-      ><TabsStoryContent /></TabsRootProvider
-    >
+    <output class="text-sm leading-5 text-muted-foreground">
+      selected: {providerTabs().value}
+    </output>
+    <TabsRootProvider value={providerTabs} class="w-88 min-[32rem]:w-128">
+      <TabsStoryContent />
+    </TabsRootProvider>
   </div>
 </Story>
 

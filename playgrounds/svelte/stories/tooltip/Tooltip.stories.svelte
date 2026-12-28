@@ -3,7 +3,7 @@
   import Info from '@lucide/svelte/icons/info';
   import Plus from '@lucide/svelte/icons/plus';
   import Share from '@lucide/svelte/icons/share';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Tooltip,

@@ -8,7 +8,6 @@ const fromHere = (path: string) => fileURLToPath(new URL(path, import.meta.url))
 
 const config = {
   stories: ['../stories/**/*.stories.svelte'],
-  addons: ['@storybook/addon-svelte-csf'],
   framework: '@storybook/svelte-vite',
   // Svelte must compile stories before the framework's docgen plugin parses them.
   viteFinal: (viteConfig) =>

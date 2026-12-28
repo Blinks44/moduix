@@ -49,9 +49,9 @@
         <CloseButton {...props()}><XIcon strokeWidth={3} /></CloseButton>
       {/snippet}
     </DatePickerClearTrigger>
-    <DatePickerTrigger aria-label="Open calendar"
-      ><CalendarIcon strokeWidth={2.5} /></DatePickerTrigger
-    >
+    <DatePickerTrigger aria-label="Open calendar">
+      <CalendarIcon strokeWidth={2.5} />
+    </DatePickerTrigger>
   </DatePickerControl>
   <DatePickerPositioner>
     <DatePickerContent>
@@ -84,7 +84,10 @@
             {@render viewControl()}
             <DatePickerTable columns={4}>
               <DatePickerTableBody>
-                {#each context().getMonthsGrid( { columns: 4, format: 'short' } ) as months (months[0]?.value)}
+                {#each
+                  context().getMonthsGrid({ columns: 4, format: 'short' }) as months (months[0]
+                    ?.value)
+                }
                   <DatePickerTableRow>
                     {#each months as month (month.value)}
                       <DatePickerTableCell value={month.value}>

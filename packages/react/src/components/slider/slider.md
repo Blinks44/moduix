@@ -64,8 +64,9 @@ Slider / SliderRootProvider       data-slot="slider-root[-provider]"
   `--moduix-slider-track-bg`, `--moduix-slider-range-bg` (also active marker dots), and
   `--moduix-slider-thumb-size`. Everything else comes from foundation tokens; override it with a
   class on the part.
-- Focus uses thumb `:focus-visible` for keyboard and Ark `data-dragging` while pressed. Invalid
-  sliders use the destructive color for track, range, thumb, and active markers.
+- Focus uses thumb `:focus-visible` for keyboard and Ark `data-dragging` while pressed. Active
+  markers follow Ark's `data-in-range` attribute (respecting `origin`). Invalid sliders use the
+  destructive color for track, range, thumb, and active markers.
 
 ## Composition
 

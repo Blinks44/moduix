@@ -3,26 +3,12 @@
   import { clsx } from 'clsx';
   import styles from './RatingGroup.module.css';
 
-  let {
-    class: className,
-    onpointerdown,
-    ref = $bindable(null),
-    ...props
-  }: RatingGroupItemProps = $props();
-
-  const handlePointerDown: NonNullable<RatingGroupItemProps['onpointerdown']> = (event) => {
-    onpointerdown?.(event);
-    if (event.button !== 0) return;
-    const currentTarget = event.currentTarget;
-    if (currentTarget.matches('[data-disabled], [data-readonly]')) return;
-    currentTarget.focus({ preventScroll: true, focusVisible: false });
-  };
+  let { class: className, ref = $bindable(null), ...props }: RatingGroupItemProps = $props();
 </script>
 
 <RatingGroupItem
   {...props}
   bind:ref
   class={clsx(styles.item, className)}
-  onpointerdown={handlePointerDown}
   data-slot="rating-group-item"
 />

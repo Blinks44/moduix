@@ -1,6 +1,6 @@
 <script module lang="ts">
   import Plus from '@lucide/svelte/icons/plus';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import { Spinner } from '@/components/spinner';
   import styles from './Button.stories.module.css';

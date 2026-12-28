@@ -22,7 +22,9 @@
 {#snippet customTitle()}Custom title{/snippet}
 {#snippet customDescription()}Custom description{/snippet}
 {#snippet customProgress()}Custom progress{/snippet}
-{#snippet customArrow()}{#if !emptyArrow}<span>Custom arrow</span>{/if}{/snippet}
+{#snippet customArrow()}
+  {#if !emptyArrow}<span>Custom arrow</span>{/if}
+{/snippet}
 
 <button type="button" onclick={() => tour().start()}>Start slot tour</button>
 <Tour {tour} portalled={false}>

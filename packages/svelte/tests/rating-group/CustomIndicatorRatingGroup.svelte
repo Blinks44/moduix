@@ -12,9 +12,9 @@
   <RatingGroupLabel>Rating</RatingGroupLabel>
   <RatingGroupControl>
     <RatingGroupItems>
-      <RatingGroupItemIndicator data-testid="custom-indicator"
-        ><span>Star</span></RatingGroupItemIndicator
-      >
+      <RatingGroupItemIndicator data-testid="custom-indicator">
+        <span>Star</span>
+      </RatingGroupItemIndicator>
     </RatingGroupItems>
   </RatingGroupControl>
 </RatingGroup>

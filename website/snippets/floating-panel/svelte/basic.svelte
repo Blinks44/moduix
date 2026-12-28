@@ -35,12 +35,12 @@
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>
-      <FloatingPanelBody
-        >Drag the header to move this panel and resize it from any edge.</FloatingPanelBody
-      >
-      <FloatingPanelFooter
-        >Esc closes the panel without hiding the resize handles.</FloatingPanelFooter
-      >
+      <FloatingPanelBody>
+        Drag the header to move this panel and resize it from any edge.
+      </FloatingPanelBody>
+      <FloatingPanelFooter>
+        Esc closes the panel without hiding the resize handles.
+      </FloatingPanelFooter>
       <FloatingPanelResizeTriggerGroup />
     </FloatingPanelContent>
   </FloatingPanelPositioner>

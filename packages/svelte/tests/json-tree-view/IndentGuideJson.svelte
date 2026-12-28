@@ -10,9 +10,9 @@
 </script>
 
 {#if ark}
-  <JsonTreeViewRoot {data} defaultExpandedDepth={3}
-    ><ArkJsonTreeViewTree indentGuide /></JsonTreeViewRoot
-  >
+  <JsonTreeViewRoot {data} defaultExpandedDepth={3}>
+    <ArkJsonTreeViewTree indentGuide />
+  </JsonTreeViewRoot>
 {:else}
   <JsonTreeView {data} defaultExpandedDepth={3}><JsonTreeViewTree indentGuide /></JsonTreeView>
 {/if}

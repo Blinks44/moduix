@@ -11,13 +11,14 @@
 <Accordion defaultValue={['first']}>
   <AccordionItem value="first">
     <AccordionItemTrigger>First item</AccordionItemTrigger>
-    <AccordionItemContent><AccordionItemBody>First content</AccordionItemBody></AccordionItemContent
-    >
+    <AccordionItemContent>
+      <AccordionItemBody>First content</AccordionItemBody>
+    </AccordionItemContent>
   </AccordionItem>
   <AccordionItem value="second">
     <AccordionItemTrigger>Second item</AccordionItemTrigger>
-    <AccordionItemContent
-      ><AccordionItemBody>Second content</AccordionItemBody></AccordionItemContent
-    >
+    <AccordionItemContent>
+      <AccordionItemBody>Second content</AccordionItemBody>
+    </AccordionItemContent>
   </AccordionItem>
 </Accordion>

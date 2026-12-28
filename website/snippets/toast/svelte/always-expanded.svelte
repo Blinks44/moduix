@@ -13,7 +13,8 @@
       toaster.info({
         title: 'Expanded toast',
         description: 'Each notification remains fully visible in the stack.',
-      })}
+      })
+    }
   >
     Create expanded toast
   </Button>

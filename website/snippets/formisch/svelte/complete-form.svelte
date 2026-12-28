@@ -83,6 +83,12 @@
     await new Promise((resolve) => setTimeout(resolve, 600));
     console.log(values);
   };
+  const omitInputHandlers = <T extends { name?: unknown; oninput?: unknown; onchange?: unknown }>(
+    props: T,
+  ) => {
+    const { name: _name, oninput: _oninput, onchange: _onchange, ...rest } = props;
+    return rest;
+  };
 </script>
 
 <Form class={styles.form} of={form} onsubmit={handleSubmit}>
@@ -103,17 +109,16 @@
       </FormischField>
       <FormischField of={form} path={['team']}>
         {#snippet children(field)}
-          {@const { name, oninput, onchange, ...triggerProps } = field.props}
           <Field invalid={field.errors !== null} required>
             <FieldLabel>Team<FieldRequiredIndicator /></FieldLabel>
             <Select
               collection={teams}
-              {name}
+              name={field.props.name}
               value={field.input ? [field.input] : []}
               onValueChange={(details) => field.onInput(details.value[0] ?? '')}
             >
               <SelectControl>
-                <SelectTrigger {...triggerProps}>
+                <SelectTrigger {...omitInputHandlers(field.props)}>
                   <SelectValueText placeholder="Choose a team" />
                 </SelectTrigger>
                 <SelectIndicator />
@@ -133,18 +138,17 @@
       </FormischField>
       <FormischField of={form} path={['reviewer']}>
         {#snippet children(field)}
-          {@const { name, oninput, onchange, ...inputProps } = field.props}
           <Field invalid={field.errors !== null} required>
             <FieldLabel>Reviewer<FieldRequiredIndicator /></FieldLabel>
             <Combobox
               collection={collection()}
-              {name}
+              name={field.props.name}
               value={field.input ? [field.input] : []}
               onValueChange={(details) => field.onInput(details.value[0] ?? '')}
               onInputValueChange={(details) => filter(details.inputValue)}
             >
               <ComboboxControl>
-                <ComboboxInput {...inputProps} placeholder="Search people" />
+                <ComboboxInput {...omitInputHandlers(field.props)} placeholder="Search people" />
                 <ComboboxClearTrigger aria-label="Clear reviewer" />
                 <ComboboxTrigger aria-label="Open reviewers" />
               </ComboboxControl>

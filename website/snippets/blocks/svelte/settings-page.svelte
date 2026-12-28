@@ -137,9 +137,7 @@
         <CardBody class={styles.dangerRow}>
           <div>
             <span class={styles.toggleTitle}>Delete workspace</span>
-            <p class={styles.toggleHint}>
-              Remove {workspace} and revoke all active API tokens.
-            </p>
+            <p class={styles.toggleHint}>Remove {workspace} and revoke all active API tokens.</p>
           </div>
           <Dialog>
             <DialogTrigger>

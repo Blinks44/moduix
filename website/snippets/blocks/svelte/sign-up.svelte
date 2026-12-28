@@ -54,9 +54,9 @@
         <CheckboxControl />
         <CheckboxLabel>
           I agree to the
-          <a class={styles.link} href="/terms"> Terms of service </a>
+          <a class={styles.link} href="/terms">Terms of service</a>
           and
-          <a class={styles.link} href="/privacy"> Privacy policy </a>
+          <a class={styles.link} href="/privacy">Privacy policy</a>
           .
         </CheckboxLabel>
       </Checkbox>
@@ -68,7 +68,7 @@
   <CardFooter class={styles.footer}>
     <p>
       Already have an account?
-      <a class={styles.link} href="/sign-in"> Sign in </a>
+      <a class={styles.link} href="/sign-in">Sign in</a>
     </p>
   </CardFooter>
 </Card>

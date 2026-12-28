@@ -182,9 +182,9 @@
                   <SidebarNavigationSubItem>
                     <SidebarNavigationSubButton active>
                       {#snippet asChild(props)}
-                        <a {...props()} href="#projects"
-                          ><SidebarLabel>All projects</SidebarLabel></a
-                        >
+                        <a {...props()} href="#projects">
+                          <SidebarLabel>All projects</SidebarLabel>
+                        </a>
                       {/snippet}
                     </SidebarNavigationSubButton>
                     <SidebarNavigationBadge>{projects.length}</SidebarNavigationBadge>

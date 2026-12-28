@@ -50,7 +50,8 @@
 <Combobox
   collection={collection()}
   scrollToIndexFn={({ index }) =>
-    $virtualizer.scrollToIndex(index, { align: 'center', behavior: 'auto' })}
+    $virtualizer.scrollToIndex(index, { align: 'center', behavior: 'auto' })
+  }
   onInputValueChange={(details) => filter(details.inputValue)}
 >
   <ComboboxLabel>Large dataset</ComboboxLabel>

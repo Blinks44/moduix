@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Badge, BadgeDot, BadgeLabel } from '@/components/badge';
   import { UiIcon } from '@/lib/moduix/icons/ui';
 
@@ -38,43 +38,48 @@
 
 <Story name="With Dot" asChild>
   <div class={rowClass}>
-    {#each statuses as status (status.label)}<Badge variant={status.variant}>
+    {#each statuses as status (status.label)}
+      <Badge variant={status.variant}>
         <BadgeDot />
         <BadgeLabel>{status.label}</BadgeLabel>
-      </Badge>{/each}
+      </Badge>
+    {/each}
   </div>
 </Story>
 
 <Story name="With Icon" asChild>
   <div class={rowClass}>
-    {#each iconBadges as item (item.label)}<Badge variant={item.variant}>
+    {#each iconBadges as item (item.label)}
+      <Badge variant={item.variant}>
         <BadgeLabel>{item.label}</BadgeLabel>
         <UiIcon icon="chevron-right" />
-      </Badge>{/each}
-    <Badge variant="link"
-      >{#snippet asChild(props)}<a {...props()} href="#badge-link-story">
+      </Badge>
+    {/each}
+    <Badge variant="link">
+      {#snippet asChild(props)}
+        <a {...props()} href="#badge-link-story">
           <BadgeLabel>Styling guide</BadgeLabel>
           <UiIcon icon="chevron-right" />
-        </a>{/snippet}</Badge
-    >
+        </a>
+      {/snippet}
+    </Badge>
   </div>
 </Story>
 
 <Story name="Link" asChild>
-  <Badge variant="link"
-    >{#snippet asChild(props)}<a {...props()} href="#badge-link-story"
-        >Open badge composition guidance</a
-      >{/snippet}</Badge
-  >
+  <Badge variant="link">
+    {#snippet asChild(props)}
+      <a {...props()} href="#badge-link-story">Open badge composition guidance</a>
+    {/snippet}
+  </Badge>
 </Story>
 
 <Story name="Disabled Button" asChild>
-  <Badge variant="secondary"
-    >{#snippet asChild(props)}<button
-        {...props({ class: 'cursor-not-allowed opacity-50' })}
-        disabled>Archived</button
-      >{/snippet}</Badge
-  >
+  <Badge variant="secondary">
+    {#snippet asChild(props)}
+      <button {...props({ class: 'cursor-not-allowed opacity-50' })} disabled>Archived</button>
+    {/snippet}
+  </Badge>
 </Story>
 
 <Story name="Truncated Label" asChild>

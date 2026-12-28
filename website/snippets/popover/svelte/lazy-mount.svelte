@@ -21,8 +21,9 @@
     <PopoverContent>
       <PopoverHeader>
         <PopoverTitle>Lazy mounted</PopoverTitle>
-        <PopoverDescription>This content mounts on open and unmounts after exit.</PopoverDescription
-        >
+        <PopoverDescription>
+          This content mounts on open and unmounts after exit.
+        </PopoverDescription>
       </PopoverHeader>
       <PopoverFooter><PopoverCloseTrigger>Close</PopoverCloseTrigger></PopoverFooter>
     </PopoverContent>

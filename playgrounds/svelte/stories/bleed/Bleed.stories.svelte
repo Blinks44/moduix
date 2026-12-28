@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Bleed } from '@/components/bleed';
   import styles from './Bleed.stories.module.css';
 
@@ -48,13 +48,15 @@
 
 <Story name="Semantic Element" asChild>
   <div class={styles.container}>
-    <Bleed class={styles.figure}
-      >{#snippet asChild(props)}<figure {...props()}>
+    <Bleed class={styles.figure}>
+      {#snippet asChild(props)}
+        <figure {...props()}>
           <div class={styles.media}></div>
           <p class={[styles.text, styles.mutedText, styles.smallText]}>
             Full-width media with a constrained parent.
           </p>
-        </figure>{/snippet}</Bleed
-    >
+        </figure>
+      {/snippet}
+    </Bleed>
   </div>
 </Story>

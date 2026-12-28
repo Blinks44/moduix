@@ -192,11 +192,11 @@
       content: '';
     }
 
-    &:is([data-state='under-value'], [data-state='at-value'])::before {
+    &[data-in-range]::before {
       background-color: var(--moduix-slider-range-bg, var(--moduix-primary));
     }
 
-    .root[data-invalid] &:is([data-state='under-value'], [data-state='at-value'])::before {
+    .root[data-invalid] &[data-in-range]::before {
       background-color: var(--moduix-destructive);
     }
 

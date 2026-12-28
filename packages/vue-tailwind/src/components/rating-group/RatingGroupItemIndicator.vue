@@ -23,7 +23,7 @@ const item = useRatingGroupItemContext();
     v-bind="attrs"
     :class="
       cn(
-        'relative inline-flex size-5 items-center justify-center text-primary group-data-[size=lg]/rating-group:size-6 group-data-[size=sm]/rating-group:size-4 group-data-[size=xl]/rating-group:size-7 group-data-[size=xs]/rating-group:size-3.5 [&>svg]:size-full [&>svg]:flex-none [&>svg]:transition-[color,fill,clip-path] [&>svg]:duration-normal [&>svg]:ease-in-out',
+        'relative inline-flex size-5 items-center justify-center text-primary group-data-invalid/rating-group:text-destructive group-data-[size=lg]/rating-group:size-6 group-data-[size=sm]/rating-group:size-4 group-data-[size=xl]/rating-group:size-7 group-data-[size=xs]/rating-group:size-3.5 [&>svg]:size-full [&>svg]:flex-none [&>svg]:transition-[color,fill,clip-path] [&>svg]:duration-normal [&>svg]:ease-in-out',
         className,
       )
     "
@@ -33,7 +33,7 @@ const item = useRatingGroupItemContext();
   >
     <slot>
       <RatingStarIcon
-        class="absolute inset-0 fill-transparent stroke-current text-muted-foreground"
+        class="absolute inset-0 fill-transparent stroke-current text-muted-foreground group-data-invalid/rating-group:text-destructive"
         data-slot="rating-group-item-indicator-bg"
       />
       <RatingStarIcon

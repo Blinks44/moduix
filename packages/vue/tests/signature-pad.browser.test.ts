@@ -396,10 +396,7 @@ test('commits pointer strokes and preserves uncontrolled drawing details', async
     .toHaveAttribute('d', paths.value[0]);
 });
 
-// Ark Vue 5.39.2 emits drawEnd before the controlled paths prop reflects the committed stroke.
-// Re-enable after upstream supplies the committed paths in the event details.
-
-test.skip('includes the committed paths in controlled drawEnd details in direct Ark', async () => {
+test('includes the committed paths in controlled drawEnd details in direct Ark', async () => {
   const paths = ref<string[]>([]);
   const committed: string[][] = [];
   const App = defineComponent({
@@ -407,7 +404,7 @@ test.skip('includes the committed paths in controlled drawEnd details in direct 
     setup: () => ({ paths, committed, translations }),
     template: `
       <ArkSignaturePadRoot v-model:paths="paths" :translations="translations" @draw-end="committed.push($event.paths)">
-        <ArkSignaturePadControl><ArkSignaturePadSegment /></ArkSignaturePadControl>
+        <ArkSignaturePadControl style="width: 240px; height: 120px"><ArkSignaturePadSegment /></ArkSignaturePadControl>
       </ArkSignaturePadRoot>
     `,
   });

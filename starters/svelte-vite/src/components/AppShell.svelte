@@ -31,8 +31,10 @@
         variant="ghost"
         size="icon-md"
         aria-label="Open navigation"
-        onclick={() => (menuOpen = true)}><span class="icon icon-menu"></span></Button
+        onclick={() => (menuOpen = true)}
       >
+        <span class="icon icon-menu"></span>
+      </Button>
       <nav aria-label="Breadcrumb" class="breadcrumbs">
         <span>Workspace</span><span>/</span><strong>{page}</strong>
       </nav>
@@ -41,10 +43,12 @@
           variant="ghost"
           size="icon-md"
           aria-label="Toggle color scheme"
-          onclick={toggleTheme}><span class="icon icon-sun"></span></Button
-        ><a class="icon-link" aria-label="GitHub" href="https://github.com/Blinks44/moduix"
-          ><span class="icon icon-github"></span></a
+          onclick={toggleTheme}
         >
+          <span class="icon icon-sun"></span>
+        </Button><a class="icon-link" aria-label="GitHub" href="https://github.com/Blinks44/moduix">
+          <span class="icon icon-github"></span>
+        </a>
       </div>
     </header>
     <main>{@render children()}</main>

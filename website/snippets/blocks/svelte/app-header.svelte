@@ -128,8 +128,10 @@
         <a
           class={styles.navigationLink}
           href={item.href}
-          aria-current={index === 0 ? 'page' : undefined}>{item.label}</a
+          aria-current={index === 0 ? 'page' : undefined}
         >
+          {item.label}
+        </a>
       {/each}
     </nav>
     <div class={styles.actions}>
@@ -153,8 +155,10 @@
                         <a
                           {...props()}
                           href={item.href}
-                          aria-current={index === 0 ? 'page' : undefined}>{item.label}</a
+                          aria-current={index === 0 ? 'page' : undefined}
                         >
+                          {item.label}
+                        </a>
                       {/snippet}
                     </MenuItem>
                   {/each}

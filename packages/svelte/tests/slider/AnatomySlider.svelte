@@ -30,5 +30,7 @@
 </Slider>
 <Slider defaultValue={[20, 80]} name="range" form="slider-form">
   <SliderLabel>Range</SliderLabel>
-  <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+  <SliderControl>
+    <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+  </SliderControl>
 </Slider>

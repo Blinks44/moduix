@@ -46,9 +46,9 @@
     <CardHeader
       class="relative z-1 mt-auto [transform:translateZ(24px)] py-6 text-white [text-shadow:0_1px_16px_rgb(0_0_0/32%)] motion-reduce:transform-none"
     >
-      <span class="col-start-1 text-xs font-medium tracking-[0.08em] text-white/76 uppercase"
-        >Weekend guide</span
-      >
+      <span class="col-start-1 text-xs font-medium tracking-[0.08em] text-white/76 uppercase">
+        Weekend guide
+      </span>
       <CardTitle class="text-inherit">A quieter way to travel</CardTitle>
       <CardDescription class="text-white/80">
         Three places to slow down, look around, and stay a little longer.

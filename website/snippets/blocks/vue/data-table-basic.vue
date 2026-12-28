@@ -74,8 +74,7 @@ const table = useTable({ features, data: payments, columns });
             :numeric="cell.column.id === 'amount'"
             ><Badge v-if="cell.column.id === 'status'" variant="outline">{{
               cell.getValue()
-            }}</Badge
-            ><FlexRender v-else :cell="cell"
+            }}</Badge><FlexRender v-else :cell="cell"
           /></TableCell> </TableRow
       ></TableBody> </Table
   ></TableScrollArea>

@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Typeset, TypesetScroll } from '@/components/typeset';
   import styles from './Typeset.stories.module.css';
 
@@ -13,8 +13,9 @@
 </script>
 
 <Story name="Basic" asChild>
-  <Typeset class={styles.article}
-    >{#snippet asChild(props)}<article {...props()}>
+  <Typeset class={styles.article}>
+    {#snippet asChild(props)}
+      <article {...props()}>
         <h1>Reading rhythm for rendered Markdown</h1>
         <p>
           Typeset styles semantic HTML while the application keeps ownership of the content, layout,
@@ -23,8 +24,8 @@
         </p>
         <h2>Lists need no extra classes</h2>
         <p>
-          Use a normal <code>ul</code> for bullets. Nested lists get a different marker so the hierarchy
-          remains visible.
+          Use a normal <code>ul</code> for bullets. Nested lists get a different marker so the
+          hierarchy remains visible.
         </p>
         <ul>
           <li>
@@ -32,7 +33,9 @@
             <ul>
               <li>
                 Hollow markers identify nested items.
-                <ul><li>Square markers identify a third level.</li></ul>
+                <ul>
+                  <li>Square markers identify a third level.</li>
+                </ul>
               </li>
             </ul>
           </li>
@@ -48,11 +51,24 @@
         <h2>Long-form content</h2>
         <pre><code>{basicCode}</code></pre>
         <table>
-          <caption>Rendered HTML at a glance</caption>
-          <thead><tr><th>Element</th><th>Result</th></tr></thead>
+          <caption>
+            Rendered HTML at a glance
+          </caption>
+          <thead>
+            <tr>
+              <th>Element</th>
+              <th>Result</th>
+            </tr>
+          </thead>
           <tbody>
-            <tr><td><code>blockquote</code></td><td>A calm, separated quotation.</td></tr>
-            <tr><td><code>pre</code></td><td>A readable code block.</td></tr>
+            <tr>
+              <td><code>blockquote</code></td>
+              <td>A calm, separated quotation.</td>
+            </tr>
+            <tr>
+              <td><code>pre</code></td>
+              <td>A readable code block.</td>
+            </tr>
           </tbody>
         </table>
         <details open>
@@ -61,8 +77,9 @@
             Markdown parsing, HTML sanitization, and the page layout remain application concerns.
           </p>
         </details>
-      </article>{/snippet}</Typeset
-  >
+      </article>
+    {/snippet}
+  </Typeset>
 </Story>
 
 <Story name="Compact" asChild>
@@ -77,9 +94,21 @@
     <TypesetScroll aria-label="Content comparison table">
       <table class={styles.wideTable}>
         <thead>
-          <tr><th>Feature</th><th>Blog</th><th>Documentation</th><th>Streaming chat</th></tr>
+          <tr>
+            <th>Feature</th>
+            <th>Blog</th>
+            <th>Documentation</th>
+            <th>Streaming chat</th>
+          </tr>
         </thead>
-        <tbody><tr><td>Container-aware type</td><td>Yes</td><td>Yes</td><td>Yes</td></tr></tbody>
+        <tbody>
+          <tr>
+            <td>Container-aware type</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+        </tbody>
       </table>
     </TypesetScroll>
   </Typeset>
@@ -96,8 +125,9 @@
 </Story>
 
 <Story name="Markdown Extensions" asChild>
-  <Typeset class={styles.article}
-    >{#snippet asChild(props)}<article {...props()}>
+  <Typeset class={styles.article}>
+    {#snippet asChild(props)}
+      <article {...props()}>
         <h2 id="markdown-extensions">Markdown extensions</h2>
         <ul class="contains-task-list">
           <li class="task-list-item">
@@ -113,6 +143,7 @@
           <dd>Space before a rendered block.</dd>
         </dl>
         <section class="footnotes"><p>1. Footnotes use a compact, separated treatment.</p></section>
-      </article>{/snippet}</Typeset
-  >
+      </article>
+    {/snippet}
+  </Typeset>
 </Story>

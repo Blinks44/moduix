@@ -1,6 +1,6 @@
 <script module lang="ts">
   import CircleX from '@lucide/svelte/icons/circle-x';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { CloseButton } from '@/components/close-button';
   import styles from './CloseButton.stories.module.css';
 

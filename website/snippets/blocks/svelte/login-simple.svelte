@@ -37,7 +37,7 @@
       <Field required>
         <div class={styles.passwordLabel}>
           <FieldLabel>Password</FieldLabel>
-          <a class={styles.link} href="/forgot-password"> Forgot password? </a>
+          <a class={styles.link} href="/forgot-password">Forgot password?</a>
         </div>
         <Input name="password" type="password" autocomplete="current-password" />
       </Field>
@@ -55,7 +55,7 @@
   <CardFooter class={styles.footer}>
     <p>
       New here?
-      <a class={styles.link} href="/sign-up"> Create an account </a>
+      <a class={styles.link} href="/sign-up">Create an account</a>
     </p>
   </CardFooter>
 </Card>

@@ -31,9 +31,9 @@
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>
-      <FloatingPanelBody
-        >The content receives focus on open, so Escape dismisses this topmost panel immediately.</FloatingPanelBody
-      >
+      <FloatingPanelBody>
+        The content receives focus on open, so Escape dismisses this topmost panel immediately.
+      </FloatingPanelBody>
       <FloatingPanelFooter>Esc closes the focused topmost panel.</FloatingPanelFooter>
       <FloatingPanelResizeTriggerGroup />
     </FloatingPanelContent>

@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import { Field, FieldHelperText } from '@/components/field';
   import {
@@ -164,9 +164,9 @@
     <RatingGroupLabel>Styled rating</RatingGroupLabel>
     <RatingGroupControl class="gap-2">
       <RatingGroupItems>
-        <RatingGroupItemIndicator class={customIndicatorClass}
-          ><HeartIcon /></RatingGroupItemIndicator
-        >
+        <RatingGroupItemIndicator class={customIndicatorClass}>
+          <HeartIcon />
+        </RatingGroupItemIndicator>
       </RatingGroupItems>
     </RatingGroupControl>
   </RatingGroup>

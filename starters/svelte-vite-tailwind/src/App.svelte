@@ -79,12 +79,13 @@
         <div class="flex items-center gap-3 p-4">
           <span
             class="inline-grid size-6 shrink-0 place-items-center rounded-full bg-border text-xs text-muted-foreground"
-            >{initials(owner)}</span
           >
+            {initials(owner)}
+          </span>
           <strong>{owner}</strong>
-          <span class="ml-auto text-muted-foreground"
-            >{projects.filter((project) => project.owner === owner).length} projects</span
-          >
+          <span class="ml-auto text-muted-foreground">
+            {projects.filter((project) => project.owner === owner).length} projects
+          </span>
         </div>
       {/each}
     </div>
@@ -93,9 +94,9 @@
       {#each statuses as status (status)}
         <div class="grid gap-4 rounded-xl border border-border p-6">
           <span>{status} projects</span>
-          <strong class="text-[2rem] leading-10"
-            >{projects.filter((project) => project.status === status).length}</strong
-          >
+          <strong class="text-[2rem] leading-10">
+            {projects.filter((project) => project.status === status).length}
+          </strong>
         </div>
       {/each}
     </div>

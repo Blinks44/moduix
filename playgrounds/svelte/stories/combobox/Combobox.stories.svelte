@@ -1,7 +1,7 @@
 <script module lang="ts">
   import { createListCollection, useListCollection } from '@ark-ui/svelte/collection';
   import { useFilter } from '@ark-ui/svelte/locale';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Combobox,
     ComboboxClearTrigger,

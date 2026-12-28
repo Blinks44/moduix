@@ -23,6 +23,7 @@ export type {
   EditableLabelProps,
   EditablePointerDownOutsideEvent,
   EditablePreviewProps,
+  EditableRootProps,
   EditableRootProviderProps,
   EditableSubmitTriggerProps,
   EditableValueChangeDetails,
@@ -30,4 +31,3 @@ export type {
   UseEditableProps,
   UseEditableReturn,
 } from '@ark-ui/svelte/editable';
-export type { EditableRootProps } from './Editable.svelte';

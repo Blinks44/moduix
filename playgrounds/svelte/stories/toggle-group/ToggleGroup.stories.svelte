@@ -1,7 +1,7 @@
 <script module lang="ts">
   import Bell from '@lucide/svelte/icons/bell';
   import Star from '@lucide/svelte/icons/star';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     ToggleGroup,
     ToggleGroupItem,
@@ -37,9 +37,9 @@
   <ToggleGroup multiple defaultValue={['bold', 'italic']} aria-label="Text formatting" size="md">
     <ToggleGroupItem value="bold" aria-label="Bold"><strong>B</strong></ToggleGroupItem>
     <ToggleGroupItem value="italic" aria-label="Italic"><em>I</em></ToggleGroupItem>
-    <ToggleGroupItem value="underline" aria-label="Underline"
-      ><span class={styles.underline}>U</span></ToggleGroupItem
-    >
+    <ToggleGroupItem value="underline" aria-label="Underline">
+      <span class={styles.underline}>U</span>
+    </ToggleGroupItem>
   </ToggleGroup>
 </Story>
 
@@ -86,12 +86,12 @@
 
 <Story name="With Icons" exportName="WithIcons" asChild>
   <ToggleGroup defaultValue={['favorites']} aria-label="Notification channels">
-    <ToggleGroupItem value="favorites"
-      ><Star aria-hidden="true" focusable="false" /> Favorites</ToggleGroupItem
-    >
-    <ToggleGroupItem value="alerts"
-      ><Bell aria-hidden="true" focusable="false" /> Alerts</ToggleGroupItem
-    >
+    <ToggleGroupItem value="favorites">
+      <Star aria-hidden="true" focusable="false" /> Favorites
+    </ToggleGroupItem>
+    <ToggleGroupItem value="alerts">
+      <Bell aria-hidden="true" focusable="false" /> Alerts
+    </ToggleGroupItem>
   </ToggleGroup>
 </Story>
 
@@ -133,15 +133,16 @@
   <div class={styles.stack}>
     <ToggleGroup bind:value aria-label="Controlled options" multiple>
       <ToggleGroupItem value="favorites">
-        {#if value.includes('favorites')}<UiIcon icon="check" />{:else}<Star
-            aria-hidden="true"
-            focusable="false"
-          />{/if}
+        {#if value.includes('favorites')}
+          <UiIcon icon="check" />
+        {:else}
+          <Star aria-hidden="true" focusable="false" />
+        {/if}
         Favorites
       </ToggleGroupItem>
-      <ToggleGroupItem value="alerts"
-        ><Bell aria-hidden="true" focusable="false" /> Alerts</ToggleGroupItem
-      >
+      <ToggleGroupItem value="alerts">
+        <Bell aria-hidden="true" focusable="false" /> Alerts
+      </ToggleGroupItem>
     </ToggleGroup>
     <span class={styles.hint}>Current value: {value.join(', ') || 'empty'}</span>
   </div>

@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     createSplitterRegistry,
     Splitter,
@@ -142,8 +142,9 @@
       >
         <SplitterPanel id="top" class="grid place-items-center font-medium">Top</SplitterPanel>
         <SplitterResizeTrigger id="top:bottom" aria-label="Resize panels" />
-        <SplitterPanel id="bottom" class="grid place-items-center font-medium">Bottom</SplitterPanel
-        >
+        <SplitterPanel id="bottom" class="grid place-items-center font-medium">
+          Bottom
+        </SplitterPanel>
       </Splitter>
     </SplitterPanel>
   </Splitter>

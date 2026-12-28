@@ -67,8 +67,9 @@
       <DialogDescription>You have unsaved changes.</DialogDescription>
       <DialogFooter>
         <DialogCloseTrigger>
-          {#snippet asChild(props)}<Button {...props()} variant="outline">Keep editing</Button
-            >{/snippet}
+          {#snippet asChild(props)}
+            <Button {...props()} variant="outline">Keep editing</Button>
+          {/snippet}
         </DialogCloseTrigger>
         <Button onclick={handleDiscard}>Discard</Button>
       </DialogFooter>

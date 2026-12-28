@@ -13,9 +13,9 @@
 <SplitButton aria-label="Documentation actions" variant="outline">
   <SplitButtonAction>
     {#snippet asChild(props)}
-      <a {...props()} href="#split-button"
-        >Open Docs<ArrowUpRightIcon aria-hidden="true" focusable="false" /></a
-      >
+      <a {...props()} href="#split-button">
+        Open Docs<ArrowUpRightIcon aria-hidden="true" focusable="false" />
+      </a>
     {/snippet}
   </SplitButtonAction>
   <SplitButtonTrigger aria-label="More docs actions" />

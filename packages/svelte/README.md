@@ -61,9 +61,9 @@ shared tokens and base styles; component imports load their own CSS Modules.
       <AccordionItemIndicator />
     </AccordionItemTrigger>
     <AccordionItemContent>
-      <AccordionItemBody
-        >A component library built on accessible Ark UI primitives.</AccordionItemBody
-      >
+      <AccordionItemBody>
+        A component library built on accessible Ark UI primitives.
+      </AccordionItemBody>
     </AccordionItemContent>
   </AccordionItem>
 </Accordion>

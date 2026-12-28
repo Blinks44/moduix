@@ -14,6 +14,8 @@
 
 <Slider bind:value onValueChange={(event) => details.push(event.value)}>
   <SliderLabel>Volume</SliderLabel>
-  <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+  <SliderControl>
+    <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+  </SliderControl>
 </Slider>
 <output>Value: {value.join(', ')}</output>

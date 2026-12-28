@@ -71,9 +71,9 @@
               {#snippet children(tooltipProps)}
                 <SidebarNavigationButton {...tooltipProps()} active>
                   {#snippet asChild(buttonProps)}
-                    <a {...buttonProps()} href="/overview"
-                      ><Gauge /><SidebarLabel>Overview</SidebarLabel></a
-                    >
+                    <a {...buttonProps()} href="/overview">
+                      <Gauge /><SidebarLabel>Overview</SidebarLabel>
+                    </a>
                   {/snippet}
                 </SidebarNavigationButton>
               {/snippet}
@@ -87,8 +87,9 @@
                     <CollapsibleTrigger>
                       {#snippet asChild(triggerProps)}
                         <SidebarNavigationButton {...tooltipProps(triggerProps())}>
-                          <FolderOpen /><SidebarLabel>Projects</SidebarLabel><CollapsibleIndicator
-                          />
+                          <FolderOpen /><SidebarLabel>
+                            Projects
+                          </SidebarLabel><CollapsibleIndicator />
                         </SidebarNavigationButton>
                       {/snippet}
                     </CollapsibleTrigger>
@@ -147,8 +148,9 @@
               {#snippet children(tooltipProps)}
                 <SidebarNavigationButton {...tooltipProps()}>
                   {#snippet asChild(buttonProps)}
-                    <a {...buttonProps()} href="/team"><Users /><SidebarLabel>Team</SidebarLabel></a
-                    >
+                    <a {...buttonProps()} href="/team">
+                      <Users /><SidebarLabel>Team</SidebarLabel>
+                    </a>
                   {/snippet}
                 </SidebarNavigationButton>
               {/snippet}

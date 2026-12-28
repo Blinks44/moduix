@@ -17,10 +17,6 @@ updates:
       # Vue SFC tooling does not support TypeScript 7 yet; React and Solid packages opt in directly.
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
-      # Vue language tools are pinned until https://github.com/vuejs/language-tools/issues/6240 is fixed.
-      - dependency-name: '@vue/language-core'
-      - dependency-name: '@vue/language-server'
-      - dependency-name: 'vue-tsc'
       # Solid adapters target Solid 1.x; Solid 2 requires a dedicated migration.
       - dependency-name: 'solid-js'
         update-types: ['version-update:semver-major']
@@ -41,7 +37,6 @@ updates:
     ignore:
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
-      - dependency-name: 'vue-tsc'
       - dependency-name: 'solid-js'
         update-types: ['version-update:semver-major']
     groups:

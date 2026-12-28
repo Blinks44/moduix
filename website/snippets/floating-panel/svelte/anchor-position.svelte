@@ -39,9 +39,9 @@
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>
-      <FloatingPanelBody
-        >The initial panel position is derived from the trigger rect.</FloatingPanelBody
-      >
+      <FloatingPanelBody>
+        The initial panel position is derived from the trigger rect.
+      </FloatingPanelBody>
       <FloatingPanelResizeTriggerGroup />
     </FloatingPanelContent>
   </FloatingPanelPositioner>

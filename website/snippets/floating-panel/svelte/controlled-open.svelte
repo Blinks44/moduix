@@ -21,9 +21,9 @@
 
 <FloatingPanel bind:open defaultSize={{ width: 360, height: 260 }}>
   <FloatingPanelTrigger>
-    {#snippet asChild(props)}<Button {...props()}
-        >{open ? 'Focus panel' : 'Open controlled panel'}</Button
-      >{/snippet}
+    {#snippet asChild(props)}
+      <Button {...props()}>{open ? 'Focus panel' : 'Open controlled panel'}</Button>
+    {/snippet}
   </FloatingPanelTrigger>
   <FloatingPanelPositioner>
     <FloatingPanelContent>

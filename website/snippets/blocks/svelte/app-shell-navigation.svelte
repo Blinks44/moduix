@@ -15,9 +15,7 @@
 
 <div class={styles.brand}>
   <span class={styles.brandMark}>A</span>
-  <div>
-    <strong>{workspace}</strong><span>moduix + Svelte</span>
-  </div>
+  <div><strong>{workspace}</strong><span>moduix + Svelte</span></div>
 </div>
 <nav aria-label="Workspace">
   <p class={styles.navHeading}>Workspace</p>

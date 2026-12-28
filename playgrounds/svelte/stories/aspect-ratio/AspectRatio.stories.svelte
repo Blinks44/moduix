@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { AspectRatio } from '@/components/aspect-ratio';
   import styles from './AspectRatio.stories.module.css';
 
@@ -13,17 +13,13 @@
 </script>
 
 <Story name="Image" asChild>
-  {@const args = { ratio: 16 / 9 }}
-
-  <AspectRatio ratio={args.ratio} class={styles.container}>
+  <AspectRatio ratio={16 / 9} class={styles.container}>
     <img src={imageUrl} alt="Mountain landscape" class={styles.image} />
   </AspectRatio>
 </Story>
 
 <Story name="Embedded Content" asChild>
-  {@const args = { ratio: 16 / 9 }}
-
-  <AspectRatio ratio={args.ratio} class={styles.container}>
+  <AspectRatio ratio={16 / 9} class={styles.container}>
     <iframe
       src="https://www.youtube.com/embed/dQw4w9WgXcQ"
       title="Video embed"
@@ -35,27 +31,23 @@
 </Story>
 
 <Story name="Shadcn Migration" asChild>
-  {@const args = { ratio: 16 / 9 }}
-
-  <AspectRatio ratio={args.ratio} class={[styles.container, styles.migrationFrame]}>
+  <AspectRatio ratio={16 / 9} class={[styles.container, styles.migrationFrame]}>
     <img src={imageUrl} alt="Mountain landscape" class={styles.fillImage} />
   </AspectRatio>
 </Story>
 
 <Story name="As Child" asChild>
-  {@const args = { ratio: 16 / 9 }}
-
-  <AspectRatio ratio={args.ratio} class={styles.container}
-    >{#snippet asChild(props)}<figure {...props({ class: styles.figure })}>
+  <AspectRatio ratio={16 / 9} class={styles.container}>
+    {#snippet asChild(props)}
+      <figure {...props({ class: styles.figure })}>
         <img src={imageUrl} alt="Mountain landscape" class={styles.image} />
-      </figure>{/snippet}</AspectRatio
-  >
+      </figure>
+    {/snippet}
+  </AspectRatio>
 </Story>
 
 <Story name="Custom Radius" asChild>
-  {@const args = { ratio: 16 / 9 }}
-
-  <AspectRatio ratio={args.ratio} class={[styles.container, styles.roundedFrame]}>
+  <AspectRatio ratio={16 / 9} class={[styles.container, styles.roundedFrame]}>
     <img src={imageUrl} alt="Mountain landscape" class={styles.image} />
   </AspectRatio>
 </Story>

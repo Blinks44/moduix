@@ -51,7 +51,11 @@
 
 <script
   lang="ts"
-  generics="TDatum, TXValue extends ChartValue = ChartValue, TYValue extends ChartValue = ChartValue"
+  generics="
+    TDatum,
+    TXValue extends ChartValue = ChartValue,
+    TYValue extends ChartValue = ChartValue
+  "
 >
   import type { ChartTooltipBodyTarget, ChartTooltipContent } from '@tanstack/charts';
   import { resolveChartAdapterLayout } from '@tanstack/charts/adapter';
@@ -174,8 +178,7 @@
   </div>
 </div>
 
-{#if tooltipTarget}
-  {@const target = tooltipTarget}
+{#snippet tooltipSurface(target: ChartTooltipBodyTarget<TDatum, TXValue, TYValue>)}
   {#snippet defaultBody()}
     {@render moduixTooltipBody(target.content)}
   {/snippet}
@@ -197,4 +200,8 @@
       {@render defaultBody()}
     {/if}
   </div>
+{/snippet}
+
+{#if tooltipTarget}
+  {@render tooltipSurface(tooltipTarget)}
 {/if}

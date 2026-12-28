@@ -4,8 +4,8 @@
 
 <TableScrollArea>
   <Table data-testid="table" class="hydrated-table">
-    {#snippet asChild(props)}<section {...props()} aria-label="Invoice table">
-        Invoice table
-      </section>{/snippet}
+    {#snippet asChild(props)}
+      <section {...props()} aria-label="Invoice table">Invoice table</section>
+    {/snippet}
   </Table>
 </TableScrollArea>

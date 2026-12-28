@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Kbd, KbdGroup } from '@/components/kbd';
 
   const rowClass = 'flex flex-wrap items-center gap-2';
@@ -17,9 +17,7 @@
 </script>
 
 <Story name="Basic" asChild>
-  <KbdGroup aria-label="Command K">
-    <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-  </KbdGroup>
+  <KbdGroup aria-label="Command K"><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></KbdGroup>
 </Story>
 
 <Story name="Single Key" asChild>
@@ -31,15 +29,17 @@
 </Story>
 
 <Story name="As Child" asChild>
-  <Kbd>{#snippet asChild(props)}<kbd {...props()} title="Escape">Esc</kbd>{/snippet}</Kbd>
+  <Kbd>
+    {#snippet asChild(props)}<kbd {...props()} title="Escape">Esc</kbd>{/snippet}
+  </Kbd>
 </Story>
 
 <Story name="Group As Child" asChild>
-  <KbdGroup aria-label="Command K"
-    >{#snippet asChild(props)}<span {...props()}>
-        <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-      </span>{/snippet}</KbdGroup
-  >
+  <KbdGroup aria-label="Command K">
+    {#snippet asChild(props)}
+      <span {...props()}><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></span>
+    {/snippet}
+  </KbdGroup>
 </Story>
 
 <Story name="Shortcut List" asChild>
@@ -47,17 +47,13 @@
     <div
       class="grid grid-cols-[max-content_1fr] items-center gap-3 text-sm leading-5 text-muted-foreground"
     >
-      <KbdGroup aria-label="Command K">
-        <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-      </KbdGroup>
+      <KbdGroup aria-label="Command K"><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></KbdGroup>
       Open command menu
     </div>
     <div
       class="grid grid-cols-[max-content_1fr] items-center gap-3 text-sm leading-5 text-muted-foreground"
     >
-      <KbdGroup aria-label="Shift question mark">
-        <Kbd>Shift</Kbd>+<Kbd>?</Kbd>
-      </KbdGroup>
+      <KbdGroup aria-label="Shift question mark"><Kbd>Shift</Kbd>+<Kbd>?</Kbd></KbdGroup>
       Show shortcuts
     </div>
     <div

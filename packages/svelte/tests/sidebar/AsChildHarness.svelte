@@ -10,9 +10,9 @@
 
 <Sidebar bind:ref={rootRef} data-probe="root">
   <SidebarPanel bind:ref={panelRef}>
-    {#snippet asChild(props)}<section {...props()} data-testid="panel-host">
-        Navigation
-      </section>{/snippet}
+    {#snippet asChild(props)}
+      <section {...props()} data-testid="panel-host">Navigation</section>
+    {/snippet}
   </SidebarPanel>
   <SidebarResizeTrigger bind:ref={resizeRef}>
     {#snippet asChild(props)}<button {...props()} type="button">Resize sidebar</button>{/snippet}

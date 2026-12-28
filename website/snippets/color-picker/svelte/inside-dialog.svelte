@@ -33,9 +33,9 @@
     <DialogContent>
       <DialogCloseIcon />
       <DialogTitle>Choose a color</DialogTitle>
-      <DialogDescription
-        >The color picker stays inside the dialog stacking context.</DialogDescription
-      >
+      <DialogDescription>
+        The color picker stays inside the dialog stacking context.
+      </DialogDescription>
       <Stack gap="1rem">
         <ColorPicker portalled={false} defaultValue={parseColor('#eb5e41')}>
           <ColorPickerLabel>Color</ColorPickerLabel>
