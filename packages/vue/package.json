@@ -438,7 +438,7 @@
     "vue-tsc": "catalog:"
   },
   "peerDependencies": {
-    "@ark-ui/vue": "^5.40.0",
+    "@ark-ui/vue": "^5.40.3",
     "@tanstack/charts": "^1.1.0",
     "@unpic/core": "^1.0.3",
     "unpic": "^4.2.2",

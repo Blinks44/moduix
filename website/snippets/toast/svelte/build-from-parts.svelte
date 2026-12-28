@@ -30,7 +30,8 @@
         title: 'Scheduled for tomorrow',
         description: 'Your meeting has been scheduled for tomorrow at 10am.',
         type: 'info',
-      })}
+      })
+    }
   >
     Schedule meeting
   </Button>

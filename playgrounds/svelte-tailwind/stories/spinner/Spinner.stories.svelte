@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Spinner } from '@/components/spinner';
 
   const brandSpinnerClass = 'text-primary [&_[data-slot=spinner-ring]]:border-4';
@@ -36,9 +36,7 @@
 </Story>
 
 <Story name="Inherited Size" asChild>
-  <span class="text-xl">
-    <Spinner decorative size="inherit" /> Loading report
-  </span>
+  <span class="text-xl"><Spinner decorative size="inherit" /> Loading report</span>
 </Story>
 
 <Story name="Custom Indicator" asChild>
@@ -59,12 +57,21 @@
     size="lg"
     aria-label="Loading report"
     class="animate-(--moduix-animation-spin) text-primary motion-reduce:animate-none"
-    >{#snippet asChild(props)}<svg {...props()} viewBox="0 0 24 24" fill="none">
-        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" opacity="0.22"
+  >
+    {#snippet asChild(props)}
+      <svg {...props()} viewBox="0 0 24 24" fill="none">
+        <circle
+          cx="12"
+          cy="12"
+          r="9"
+          stroke="currentColor"
+          stroke-width="2"
+          opacity="0.22"
         ></circle>
         <path d="M12 3a9 9 0 0 1 9 9" stroke="currentColor" stroke-width="2"></path>
-      </svg>{/snippet}</Spinner
-  >
+      </svg>
+    {/snippet}
+  </Spinner>
 </Story>
 
 <Story name="Styling" asChild>

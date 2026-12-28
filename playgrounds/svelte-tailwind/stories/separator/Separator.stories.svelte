@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Separator } from '@/components/separator';
 
   const cardClass = 'w-72 rounded-md border border-border bg-background p-4';
@@ -70,7 +70,9 @@
 <Story name="As Child" asChild>
   <div class={sectionClass}>
     <span class={linkClass}>Native host</span>
-    <Separator>{#snippet asChild(props)}<hr {...props()} />{/snippet}</Separator>
+    <Separator>
+      {#snippet asChild(props)}<hr {...props()} />{/snippet}
+    </Separator>
     <span class={linkClass}>Still styled by moduix hooks</span>
   </div>
 </Story>

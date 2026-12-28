@@ -147,8 +147,10 @@
       >
         <span
           class="grid size-control-sm flex-none place-items-center rounded-sm bg-primary text-xs text-primary-foreground"
-          data-sidebar-icon>M</span
+          data-sidebar-icon
         >
+          M
+        </span>
         <SidebarLabel>moduix</SidebarLabel>
       </a>
     </SidebarHeader>
@@ -187,9 +189,9 @@
                   <SidebarNavigationSubItem>
                     <SidebarNavigationSubButton active>
                       {#snippet asChild(props)}
-                        <a {...props()} href="#projects"
-                          ><SidebarLabel>All projects</SidebarLabel></a
-                        >
+                        <a {...props()} href="#projects">
+                          <SidebarLabel>All projects</SidebarLabel>
+                        </a>
                       {/snippet}
                     </SidebarNavigationSubButton>
                     <SidebarNavigationBadge>{projects.length}</SidebarNavigationBadge>
@@ -256,8 +258,10 @@
                 >
                   <span
                     class="grid size-control-sm flex-none place-items-center rounded-sm bg-muted text-xs font-semibold text-foreground"
-                    data-sidebar-icon>AC</span
+                    data-sidebar-icon
                   >
+                    AC
+                  </span>
                   <SidebarLabel>Acme Inc.</SidebarLabel>
                   <MenuIndicator><ChevronsUpDown /></MenuIndicator>
                 </SidebarNavigationButton>

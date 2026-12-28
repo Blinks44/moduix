@@ -29,19 +29,19 @@
   <SidebarGroupLabel>Workspace</SidebarGroupLabel>
   <SidebarNavigationList>
     <SidebarNavigationItem>
-      <SidebarNavigationButton active
-        ><UiIcon icon="folder-open" /><SidebarLabel>Overview</SidebarLabel></SidebarNavigationButton
-      >
+      <SidebarNavigationButton active>
+        <UiIcon icon="folder-open" /><SidebarLabel>Overview</SidebarLabel>
+      </SidebarNavigationButton>
     </SidebarNavigationItem>
     <SidebarNavigationItem>
-      <SidebarNavigationButton
-        ><UiIcon icon="folder" /><SidebarLabel>Projects</SidebarLabel></SidebarNavigationButton
-      >
+      <SidebarNavigationButton>
+        <UiIcon icon="folder" /><SidebarLabel>Projects</SidebarLabel>
+      </SidebarNavigationButton>
     </SidebarNavigationItem>
     <SidebarNavigationItem>
-      <SidebarNavigationButton
-        ><UiIcon icon="file" /><SidebarLabel>Documents</SidebarLabel></SidebarNavigationButton
-      >
+      <SidebarNavigationButton>
+        <UiIcon icon="file" /><SidebarLabel>Documents</SidebarLabel>
+      </SidebarNavigationButton>
     </SidebarNavigationItem>
   </SidebarNavigationList>
 </SidebarGroup>
@@ -50,9 +50,9 @@
   <SidebarNavigationList>
     {#each projects as project (project)}
       <SidebarNavigationItem>
-        <SidebarNavigationButton
-          ><UiIcon icon="file" /><SidebarLabel>{project}</SidebarLabel></SidebarNavigationButton
-        >
+        <SidebarNavigationButton>
+          <UiIcon icon="file" /><SidebarLabel>{project}</SidebarLabel>
+        </SidebarNavigationButton>
       </SidebarNavigationItem>
     {/each}
   </SidebarNavigationList>

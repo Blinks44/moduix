@@ -6,7 +6,6 @@ import {
 import { clsx } from 'clsx';
 import type { ComponentProps } from 'solid-js';
 import { For, splitProps } from 'solid-js';
-import { callEventHandler } from '@/lib/moduix/callEventHandler';
 import styles from './AngleSlider.module.css';
 
 function AngleSlider(props: ComponentProps<typeof AngleSliderPrimitive.Root>) {
@@ -50,23 +49,12 @@ function AngleSliderRootProvider(props: ComponentProps<typeof AngleSliderPrimiti
 }
 
 function AngleSliderControl(props: ComponentProps<typeof AngleSliderPrimitive.Control>) {
-  const [local, others] = splitProps(props, ['class', 'onPointerDown']);
+  const [local, others] = splitProps(props, ['class']);
 
   return (
     <AngleSliderPrimitive.Control
       class={clsx(styles.control, local.class)}
       {...others}
-      onPointerDown={(event) => {
-        callEventHandler(local.onPointerDown, event);
-
-        if (event.defaultPrevented || event.button !== 0) return;
-        if (event.currentTarget.matches('[data-disabled], [data-readonly]')) return;
-
-        event.preventDefault();
-        event.currentTarget
-          .querySelector<HTMLElement>('[data-scope="angle-slider"][data-part="thumb"]')
-          ?.focus({ preventScroll: true, focusVisible: false });
-      }}
       data-slot="angle-slider-control"
     />
   );

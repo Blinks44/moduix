@@ -31,9 +31,9 @@
       openDelay={0}
     >
       {#snippet children(props)}
-        <SidebarNavigationButton {...props()} aria-label="Overview"
-          >Overview</SidebarNavigationButton
-        >
+        <SidebarNavigationButton {...props()} aria-label="Overview">
+          Overview
+        </SidebarNavigationButton>
       {/snippet}
     </SidebarTooltip>
   </SidebarPanel>

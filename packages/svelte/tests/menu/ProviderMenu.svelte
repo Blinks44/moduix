@@ -21,8 +21,9 @@
 <MenuRootProvider value={menu} portalled={false}>
   <MenuState />
   <MenuContext>
-    {#snippet render(context)}<output>{context().open ? 'Open slot' : 'Closed slot'}</output
-      >{/snippet}
+    {#snippet render(context)}
+      <output>{context().open ? 'Open slot' : 'Closed slot'}</output>
+    {/snippet}
   </MenuContext>
   <MenuTrigger>Actions</MenuTrigger>
   <MenuPositioner>
@@ -34,9 +35,9 @@
             Show toolbar
             <ItemState />
             <MenuItemContext>
-              {#snippet render(item)}<span
-                  >{item().checked ? 'Checked slot' : 'Unchecked slot'}</span
-                >{/snippet}
+              {#snippet render(item)}
+                <span>{item().checked ? 'Checked slot' : 'Unchecked slot'}</span>
+              {/snippet}
             </MenuItemContext>
           </MenuItemText>
         </MenuCheckboxItem>

@@ -7,7 +7,6 @@ import {
 import { clsx } from 'clsx';
 import type { ComponentProps, JSX } from 'solid-js';
 import { children, For, splitProps } from 'solid-js';
-import { callEventHandler } from '@/lib/moduix/callEventHandler';
 import { RatingStarIcon } from '@/lib/moduix/icons/ui';
 import styles from './RatingGroup.module.css';
 
@@ -74,20 +73,12 @@ function RatingGroupControl(props: ComponentProps<typeof RatingGroupPrimitive.Co
 }
 
 function RatingGroupItem(props: ComponentProps<typeof RatingGroupPrimitive.Item>) {
-  const [local, others] = splitProps(props, ['class', 'onPointerDown']);
+  const [local, others] = splitProps(props, ['class']);
 
   return (
     <RatingGroupPrimitive.Item
       class={clsx(styles.item, local.class)}
       {...others}
-      onPointerDown={(event) => {
-        callEventHandler(local.onPointerDown, event);
-
-        if (event.button !== 0) return;
-        if (event.currentTarget.matches('[data-disabled], [data-readonly]')) return;
-
-        event.currentTarget.focus({ preventScroll: true, focusVisible: false });
-      }}
       data-slot="rating-group-item"
     />
   );

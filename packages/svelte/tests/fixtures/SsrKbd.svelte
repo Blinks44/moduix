@@ -2,6 +2,4 @@
   import { Kbd, KbdGroup } from '@/components/kbd';
 </script>
 
-<KbdGroup aria-label="Command K">
-  <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-</KbdGroup>
+<KbdGroup aria-label="Command K"><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></KbdGroup>

@@ -12,13 +12,14 @@
 </script>
 
 <div class="mb-0.5 flex items-center gap-2.5 px-2 pt-1 pb-5">
-  <span class="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">A</span
-  >
+  <span class="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
+    A
+  </span>
   <div>
     <strong class="block text-sm font-semibold">{workspace}</strong>
-    <span class="block text-xs leading-[17px] text-muted-foreground"
-      >moduix + Svelte + Tailwind</span
-    >
+    <span class="block text-xs leading-[17px] text-muted-foreground">
+      moduix + Svelte + Tailwind
+    </span>
   </div>
 </div>
 <nav aria-label="Workspace">
@@ -41,8 +42,9 @@
 <div class="mt-auto flex items-center gap-2.5 p-2">
   <span
     class="inline-grid size-8 shrink-0 place-items-center rounded-full bg-border text-xs text-foreground"
-    >AL</span
   >
+    AL
+  </span>
   <div>
     <strong class="block text-sm font-semibold">Ada Lovelace</strong>
     <span class="block text-xs leading-[17px] text-muted-foreground">ada@acme.dev</span>

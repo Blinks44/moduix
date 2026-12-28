@@ -46,8 +46,9 @@
   <PopoverIndicator bind:ref={refs.indicator}>!</PopoverIndicator>
   <PopoverPositioner bind:ref={refs.positioner}>
     <PopoverContent bind:ref={refs.content}>
-      <PopoverArrow bind:ref={refs.arrow}><PopoverArrowTip bind:ref={refs.arrowTip} /></PopoverArrow
-      >
+      <PopoverArrow bind:ref={refs.arrow}>
+        <PopoverArrowTip bind:ref={refs.arrowTip} />
+      </PopoverArrow>
       <PopoverHeader bind:ref={refs.header}>
         <PopoverTitle bind:ref={refs.title}>Title</PopoverTitle>
         <PopoverDescription bind:ref={refs.description}>Description</PopoverDescription>

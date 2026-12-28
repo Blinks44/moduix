@@ -1,7 +1,7 @@
 <script module lang="ts">
   import { useListCollection } from '@ark-ui/svelte/collection';
   import { useFilter } from '@ark-ui/svelte/locale';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     CommandPaletteEmpty,
     CommandPaletteFooter,
@@ -64,12 +64,12 @@
     {#snippet trigger()}Open palette <span class="opacity-70">Alt+K</span>{/snippet}
     <CommandPaletteItems groups={basic.collection().group()} />
     <CommandPaletteFooter>
-      <span class="inline-flex min-w-0 items-center gap-1"
-        ><CommandPaletteKbd>Enter</CommandPaletteKbd> run</span
-      >
-      <span class="inline-flex min-w-0 items-center gap-1"
-        ><CommandPaletteKbd>Esc</CommandPaletteKbd> close</span
-      >
+      <span class="inline-flex min-w-0 items-center gap-1">
+        <CommandPaletteKbd>Enter</CommandPaletteKbd> run
+      </span>
+      <span class="inline-flex min-w-0 items-center gap-1">
+        <CommandPaletteKbd>Esc</CommandPaletteKbd> close
+      </span>
     </CommandPaletteFooter>
   </CommandPaletteShell>
 </Story>
@@ -85,9 +85,9 @@
     {#snippet trigger()}Open actions{/snippet}
     <CommandPaletteItems groups={actions.collection().group()} />
     <CommandPaletteFooter>
-      <span class="inline-flex min-w-0 items-center gap-1"
-        ><CommandPaletteKbd>Enter</CommandPaletteKbd> run</span
-      ><span>{lastCommand}</span>
+      <span class="inline-flex min-w-0 items-center gap-1">
+        <CommandPaletteKbd>Enter</CommandPaletteKbd> run
+      </span><span>{lastCommand}</span>
     </CommandPaletteFooter>
   </CommandPaletteShell>
 </Story>
@@ -113,9 +113,9 @@
       {/each}
     </CommandPaletteList>
     <CommandPaletteFooter>
-      <span class="inline-flex min-w-0 items-center gap-1"
-        ><CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd></span
-      >
+      <span class="inline-flex min-w-0 items-center gap-1">
+        <CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd>
+      </span>
     </CommandPaletteFooter>
   </CommandPaletteShell>
 </Story>

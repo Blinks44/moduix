@@ -59,8 +59,10 @@
       >
         <span
           class="grid size-control-sm flex-none place-items-center rounded-sm bg-primary text-xs text-primary-foreground"
-          data-sidebar-icon>M</span
+          data-sidebar-icon
         >
+          M
+        </span>
         <SidebarLabel>moduix</SidebarLabel>
       </a>
     </SidebarHeader>
@@ -106,9 +108,9 @@
                   <SidebarNavigationSubItem>
                     <SidebarNavigationSubButton>
                       {#snippet asChild(props)}
-                        <a {...props()} href="#mobile-app"
-                          ><SidebarLabel>Mobile app</SidebarLabel></a
-                        >
+                        <a {...props()} href="#mobile-app">
+                          <SidebarLabel>Mobile app</SidebarLabel>
+                        </a>
                       {/snippet}
                     </SidebarNavigationSubButton>
                   </SidebarNavigationSubItem>
@@ -166,8 +168,10 @@
                 >
                   <span
                     class="grid size-control-sm flex-none place-items-center rounded-sm bg-muted text-xs font-semibold text-foreground"
-                    data-sidebar-icon>AC</span
+                    data-sidebar-icon
                   >
+                    AC
+                  </span>
                   <SidebarLabel>Acme Inc.</SidebarLabel>
                   <MenuIndicator><ChevronsUpDown /></MenuIndicator>
                 </SidebarNavigationButton>
@@ -213,20 +217,23 @@
         <Card size="sm">
           <CardBody
             class="grid justify-items-center gap-2 text-center [&_span]:text-sm [&_span]:text-muted-foreground [&_strong]:text-3xl"
-            ><span>Active projects</span><strong>12</strong></CardBody
           >
+            <span>Active projects</span><strong>12</strong>
+          </CardBody>
         </Card>
         <Card size="sm">
           <CardBody
             class="grid justify-items-center gap-2 text-center [&_span]:text-sm [&_span]:text-muted-foreground [&_strong]:text-3xl"
-            ><span>Team members</span><strong>8</strong></CardBody
           >
+            <span>Team members</span><strong>8</strong>
+          </CardBody>
         </Card>
         <Card size="sm">
           <CardBody
             class="grid justify-items-center gap-2 text-center [&_span]:text-sm [&_span]:text-muted-foreground [&_strong]:text-3xl"
-            ><span>Open tasks</span><strong>24</strong></CardBody
           >
+            <span>Open tasks</span><strong>24</strong>
+          </CardBody>
         </Card>
       </section>
       <Card class="self-start" size="sm">

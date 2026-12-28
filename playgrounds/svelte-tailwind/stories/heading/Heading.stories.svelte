@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Heading } from '@/components/heading';
 
   const stackClass = 'flex w-full max-w-lg flex-col gap-3';
@@ -31,9 +31,9 @@
 </Story>
 
 <Story name="Custom Host" asChild>
-  <Heading size="xl"
-    >{#snippet asChild(props)}<h2 {...props()}>Factory-composed heading</h2>{/snippet}</Heading
-  >
+  <Heading size="xl">
+    {#snippet asChild(props)}<h2 {...props()}>Factory-composed heading</h2>{/snippet}
+  </Heading>
 </Story>
 
 <Story name="Visual Sizes" asChild>

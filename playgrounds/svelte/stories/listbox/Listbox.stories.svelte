@@ -4,7 +4,7 @@
     createListCollection,
     useListCollection,
   } from '@ark-ui/svelte/collection';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Listbox,
     ListboxClearTrigger,
@@ -324,7 +324,8 @@
           class={styles.button}
           type="button"
           onclick={() =>
-            context().setValue(context().value.length === allValues.length ? [] : allValues)}
+            context().setValue(context().value.length === allValues.length ? [] : allValues)
+          }
         >
           {context().value.length === allValues.length ? 'Clear all' : 'Select all'}
         </button>

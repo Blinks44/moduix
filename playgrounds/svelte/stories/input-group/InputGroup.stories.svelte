@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import { Field, FieldErrorText, FieldLabel } from '@/components/field';
   import {
@@ -88,27 +88,21 @@
 
 <Story name="Sizes" asChild>
   <div class={styles.stack}>
-    <InputGroup size="xs"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Extra-small group"
-      /></InputGroup
-    >
-    <InputGroup size="sm"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Small group" /></InputGroup
-    >
-    <InputGroup size="md"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Medium group"
-      /></InputGroup
-    >
-    <InputGroup size="lg"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Large group" /></InputGroup
-    >
-    <InputGroup size="xl"
-      ><InputGroupAddon>@</InputGroupAddon><InputGroupInput
-        placeholder="Extra-large group"
-      /></InputGroup
-    >
+    <InputGroup size="xs">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Extra-small group" />
+    </InputGroup>
+    <InputGroup size="sm">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Small group" />
+    </InputGroup>
+    <InputGroup size="md">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Medium group" />
+    </InputGroup>
+    <InputGroup size="lg">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Large group" />
+    </InputGroup>
+    <InputGroup size="xl">
+      <InputGroupAddon>@</InputGroupAddon><InputGroupInput placeholder="Extra-large group" />
+    </InputGroup>
   </div>
 </Story>
 

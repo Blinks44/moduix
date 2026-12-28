@@ -135,7 +135,8 @@
                       checked={allChecked}
                       aria-label="Select all rows on this page"
                       onCheckedChange={(details) =>
-                        table.toggleAllPageRowsSelected(details.checked === true)}
+                        table.toggleAllPageRowsSelected(details.checked === true)
+                      }
                     >
                       <CheckboxControl /><CheckboxHiddenInput />
                     </Checkbox>
@@ -146,7 +147,8 @@
                       size="sm"
                       aria-label={`Sort ${header.column.id} ${header.column.getIsSorted() === 'asc' ? 'descending' : 'ascending'}`}
                       onclick={() =>
-                        header.column.toggleSorting(header.column.getIsSorted() === 'asc')}
+                        header.column.toggleSorting(header.column.getIsSorted() === 'asc')
+                      }
                     >
                       <FlexRender {header} />
                       {#if header.column.getIsSorted() === 'asc'}
@@ -206,14 +208,18 @@
         variant="outline"
         size="sm"
         disabled={!table.getCanPreviousPage()}
-        onclick={() => table.previousPage()}>Previous</Button
-      ><Button
+        onclick={() => table.previousPage()}
+      >
+        Previous
+      </Button><Button
         type="button"
         variant="outline"
         size="sm"
         disabled={!table.getCanNextPage()}
-        onclick={() => table.nextPage()}>Next</Button
+        onclick={() => table.nextPage()}
       >
+        Next
+      </Button>
     </div>
   </div>
 </div>

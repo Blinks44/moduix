@@ -15,8 +15,9 @@
 {#if styled}
   <Menu defaultOpen>
     <MenuContextTrigger>
-      {#snippet asChild(props)}<button {...props()} type="button">Open context menu</button
-        >{/snippet}
+      {#snippet asChild(props)}
+        <button {...props()} type="button">Open context menu</button>
+      {/snippet}
     </MenuContextTrigger>
     <MenuPositioner>
       <MenuContent>

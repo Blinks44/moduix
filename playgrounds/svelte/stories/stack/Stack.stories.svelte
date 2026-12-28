@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Stack } from '@/components/stack';
   import styles from './Stack.stories.module.css';
 
@@ -85,12 +85,14 @@
 </Story>
 
 <Story name="Semantic Element" asChild>
-  <Stack gap={12} class={styles.panel}
-    >{#snippet asChild(props)}<section {...props()}>
+  <Stack gap={12} class={styles.panel}>
+    {#snippet asChild(props)}
+      <section {...props()}>
         <p class={styles.strong}>Rendered as section</p>
         <p class={styles.muted}>
           Use asChild when the layout wrapper should also carry document semantics.
         </p>
-      </section>{/snippet}</Stack
-  >
+      </section>
+    {/snippet}
+  </Stack>
 </Story>

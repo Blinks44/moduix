@@ -13,13 +13,19 @@
 
 <Slider onValueChange={(details) => changes.push(details)}>
   <SliderLabel>Volume</SliderLabel>
-  <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+  <SliderControl>
+    <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+  </SliderControl>
 </Slider>
 <Slider readOnly onValueChange={(details) => changes.push(details)}>
   <SliderLabel>Read-only volume</SliderLabel>
-  <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+  <SliderControl>
+    <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+  </SliderControl>
 </Slider>
 <Slider disabled onValueChange={(details) => changes.push(details)}>
   <SliderLabel>Disabled volume</SliderLabel>
-  <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+  <SliderControl>
+    <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+  </SliderControl>
 </Slider>

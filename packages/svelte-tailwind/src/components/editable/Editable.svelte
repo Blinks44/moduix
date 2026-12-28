@@ -1,14 +1,5 @@
-<script module lang="ts">
-  import type { PolymorphicProps } from '@ark-ui/svelte';
-  import type { EditableRootProps as ArkEditableRootProps } from '@ark-ui/svelte/editable';
-
-  // Ark Svelte renders the root through `Ark`, so `asChild` works but its type omits it.
-  export interface EditableRootProps
-    extends ArkEditableRootProps, Pick<PolymorphicProps<'div'>, 'asChild'> {}
-</script>
-
 <script lang="ts">
-  import { EditableRoot } from '@ark-ui/svelte/editable';
+  import { EditableRoot, type EditableRootProps } from '@ark-ui/svelte/editable';
   import { cn } from '@/lib/moduix/cn';
 
   const rootClass =

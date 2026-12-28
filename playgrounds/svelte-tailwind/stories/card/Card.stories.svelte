@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Badge } from '@/components/badge';
   import { Button } from '@/components/button';
   import {
@@ -31,50 +31,58 @@
 
 <Story name="Basic" asChild>
   <Card class={cardClass}>
-    <CardHeader
-      ><CardTitle>Release health</CardTitle><CardDescription
-        >Summary for the current production rollout.</CardDescription
-      ></CardHeader
-    >
+    <CardHeader>
+      <CardTitle>Release health</CardTitle><CardDescription>
+        Summary for the current production rollout.
+      </CardDescription>
+    </CardHeader>
     <CardBody>
       <div class="grid grid-cols-2 gap-3">
         <div>
           <span class="block text-xl font-semibold text-foreground">98.4%</span><span
-            class="text-sm text-muted-foreground">successful sessions</span
+            class="text-sm text-muted-foreground"
           >
+            successful sessions
+          </span>
         </div>
         <div>
           <span class="block text-xl font-semibold text-foreground">12</span><span
-            class="text-sm text-muted-foreground">checks passed</span
+            class="text-sm text-muted-foreground"
           >
+            checks passed
+          </span>
         </div>
       </div>
     </CardBody>
-    <CardFooter
-      ><Button variant="outline">View log</Button><Button>Promote release</Button></CardFooter
-    >
+    <CardFooter>
+      <Button variant="outline">View log</Button><Button>Promote release</Button>
+    </CardFooter>
   </Card>
 </Story>
 
 <Story name="With Action" asChild>
   <Card class={cardClass}>
     <CardHeader>
-      <CardTitle>Incident response</CardTitle><CardDescription
-        >Owner rotation and escalation readiness.</CardDescription
-      >
+      <CardTitle>Incident response</CardTitle><CardDescription>
+        Owner rotation and escalation readiness.
+      </CardDescription>
       <CardAction><Badge variant="secondary">Stable</Badge></CardAction>
     </CardHeader>
     <CardBody>
       <div class="grid grid-cols-2 gap-3">
         <div>
           <span class="block text-xl font-semibold text-foreground">18 min</span><span
-            class="text-sm text-muted-foreground">median response</span
+            class="text-sm text-muted-foreground"
           >
+            median response
+          </span>
         </div>
         <div>
           <span class="block text-xl font-semibold text-foreground">99.97%</span><span
-            class="text-sm text-muted-foreground">service uptime</span
+            class="text-sm text-muted-foreground"
           >
+            service uptime
+          </span>
         </div>
       </div>
     </CardBody>
@@ -83,45 +91,51 @@
 
 <Story name="Compact" asChild>
   <Card size="sm" class={cardClass}>
-    <CardHeader
-      ><CardTitle>Billing plan</CardTitle><CardDescription
-        >Team workspace, monthly billing.</CardDescription
-      ></CardHeader
-    >
-    <CardBody
-      ><div class="grid gap-1">
+    <CardHeader>
+      <CardTitle>Billing plan</CardTitle><CardDescription>
+        Team workspace, monthly billing.
+      </CardDescription>
+    </CardHeader>
+    <CardBody>
+      <div class="grid gap-1">
         <span class="text-2xl font-semibold text-foreground">$48</span><span
-          class="text-sm text-muted-foreground">per month</span
+          class="text-sm text-muted-foreground"
         >
-      </div></CardBody
-    >
+          per month
+        </span>
+      </div>
+    </CardBody>
     <CardFooter><Button variant="outline">Cancel</Button><Button>Upgrade</Button></CardFooter>
   </Card>
 </Story>
 
 <Story name="Variants" asChild>
   <div class={cardGridClass}>
-    {#each variants as variant (variant)}<Card {variant} class={cardGridItemClass}>
-        <CardHeader
-          ><CardTitle>{variant}</CardTitle><CardDescription
-            >Card surface using the {variant} visual treatment.</CardDescription
-          ></CardHeader
-        >
+    {#each variants as variant (variant)}
+      <Card {variant} class={cardGridItemClass}>
+        <CardHeader>
+          <CardTitle>{variant}</CardTitle><CardDescription>
+            Card surface using the {variant} visual treatment.
+          </CardDescription>
+        </CardHeader>
         <CardBody>Use variants to communicate surface hierarchy.</CardBody>
-      </Card>{/each}
+      </Card>
+    {/each}
   </div>
 </Story>
 
 <Story name="Sizes" asChild>
   <div class={cardGridClass}>
-    {#each sizes as size (size)}<Card {size} class={cardGridItemClass}>
-        <CardHeader
-          ><CardTitle>Card {size}</CardTitle><CardDescription
-            >Spacing and title scale for the {size} size.</CardDescription
-          ></CardHeader
-        >
+    {#each sizes as size (size)}
+      <Card {size} class={cardGridItemClass}>
+        <CardHeader>
+          <CardTitle>Card {size}</CardTitle><CardDescription>
+            Spacing and title scale for the {size} size.
+          </CardDescription>
+        </CardHeader>
         <CardBody>Shared content with size-specific density.</CardBody>
-      </Card>{/each}
+      </Card>
+    {/each}
   </div>
 </Story>
 
@@ -129,76 +143,76 @@
   <Card class={cardClass}>
     <CardHeader>
       <CardTitle>Production-readiness-review-for-the-international-warehouse-platform</CardTitle>
-      <CardDescription
-        >A deliberately long description verifies wrapping at narrow widths and increased text
-        scaling without forcing the trailing content outside the card.</CardDescription
-      >
+      <CardDescription>
+        A deliberately long description verifies wrapping at narrow widths and increased text
+        scaling without forcing the trailing content outside the card.
+      </CardDescription>
       <CardAction><Badge variant="secondary">Needs review</Badge></CardAction>
     </CardHeader>
-    <CardBody
-      >Owners in logistics, reliability engineering, and customer support are coordinating the final
-      rollout window.</CardBody
-    >
-    <CardFooter
-      ><Button variant="outline">Review dependencies</Button><Button>Approve rollout</Button
-      ></CardFooter
-    >
+    <CardBody>
+      Owners in logistics, reliability engineering, and customer support are coordinating the final
+      rollout window.
+    </CardBody>
+    <CardFooter>
+      <Button variant="outline">Review dependencies</Button><Button>Approve rollout</Button>
+    </CardFooter>
   </Card>
 </Story>
 
 <Story name="Within Form" asChild>
-  <Card class={cardClass}
-    >{#snippet asChild(props)}<form {...props()}>
-        <CardHeader
-          ><CardTitle>Create account</CardTitle><CardDescription
-            >Enter the contact details for the new member.</CardDescription
-          ></CardHeader
-        >
+  <Card class={cardClass}>
+    {#snippet asChild(props)}
+      <form {...props()}>
+        <CardHeader>
+          <CardTitle>Create account</CardTitle><CardDescription>
+            Enter the contact details for the new member.
+          </CardDescription>
+        </CardHeader>
         <CardBody>
           <div class="grid gap-3">
-            <label class="grid gap-1 font-medium text-foreground"
-              >First name<Input name="firstName" /></label
-            >
-            <label class="grid gap-1 font-medium text-foreground"
-              >Last name<Input name="lastName" /></label
-            >
+            <label class="grid gap-1 font-medium text-foreground">
+              First name<Input name="firstName" />
+            </label>
+            <label class="grid gap-1 font-medium text-foreground">
+              Last name<Input name="lastName" />
+            </label>
           </div>
         </CardBody>
-        <CardFooter
-          ><Button type="reset" variant="outline">Cancel</Button><Button type="submit"
-            >Create account</Button
-          ></CardFooter
-        >
-      </form>{/snippet}</Card
-  >
+        <CardFooter>
+          <Button type="reset" variant="outline">Cancel</Button><Button type="submit">
+            Create account
+          </Button>
+        </CardFooter>
+      </form>
+    {/snippet}
+  </Card>
 </Story>
 
 <Story name="With Image" asChild>
   <Card class={cardClass}>
-    <CardMedia
-      ><img
+    <CardMedia>
+      <img
         alt="A warehouse with neatly stacked delivery boxes."
         src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=960&q=80"
         class="aspect-video w-full object-cover"
-      /></CardMedia
-    >
-    <CardHeader
-      ><CardTitle>Warehouse capacity</CardTitle><CardDescription
-        >North region allocation for the next planning cycle.</CardDescription
-      ></CardHeader
-    >
-    <CardBody
-      ><div class="grid gap-2 text-2xl font-semibold text-foreground">
+      />
+    </CardMedia>
+    <CardHeader>
+      <CardTitle>Warehouse capacity</CardTitle><CardDescription>
+        North region allocation for the next planning cycle.
+      </CardDescription>
+    </CardHeader>
+    <CardBody>
+      <div class="grid gap-2 text-2xl font-semibold text-foreground">
         <span>72%</span>
         <div class="h-2 overflow-hidden rounded-full bg-muted">
           <div class="h-full w-[72%] rounded-[inherit] bg-primary"></div>
         </div>
-      </div></CardBody
-    >
-    <CardFooter class="justify-between"
-      ><Badge variant="outline">Forecast</Badge><Button variant="outline">Open report</Button
-      ></CardFooter
-    >
+      </div>
+    </CardBody>
+    <CardFooter class="justify-between">
+      <Badge variant="outline">Forecast</Badge><Button variant="outline">Open report</Button>
+    </CardFooter>
   </Card>
 </Story>
 
@@ -217,9 +231,9 @@
     </CardBackground>
     <CardHeader class="mt-auto py-6 text-inherit [text-shadow:0_1px_16px_rgb(0_0_0/32%)]">
       <CardTitle>Weekend guide</CardTitle>
-      <CardDescription class="text-white/80"
-        >Three places to slow down, look around, and stay a little longer.</CardDescription
-      >
+      <CardDescription class="text-white/80">
+        Three places to slow down, look around, and stay a little longer.
+      </CardDescription>
     </CardHeader>
   </Card>
 </Story>
@@ -234,11 +248,11 @@
       src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=720&q=80"
     />
     <div class="flex min-w-0 flex-col">
-      <CardHeader
-        ><CardTitle>The perfect latte</CardTitle><CardDescription
-          >Espresso balanced with steamed milk and a light foam.</CardDescription
-        ></CardHeader
-      >
+      <CardHeader>
+        <CardTitle>The perfect latte</CardTitle><CardDescription>
+          Espresso balanced with steamed milk and a light foam.
+        </CardDescription>
+      </CardHeader>
       <CardBody><Badge variant="secondary">Hot</Badge></CardBody>
       <CardFooter><Button>Buy latte</Button></CardFooter>
     </div>
@@ -252,8 +266,9 @@
         <span
           aria-hidden="true"
           class="inline-grid size-12 shrink-0 place-items-center rounded-full bg-primary font-semibold text-primary-foreground"
-          >NF</span
         >
+          NF
+        </span>
         <div><CardTitle>Nate Foss</CardTitle><CardDescription>@natefoss</CardDescription></div>
       </div>
     </CardHeader>
@@ -263,29 +278,35 @@
 </Story>
 
 <Story name="As Link" asChild>
-  <Card class={cardClass}
-    >{#snippet asChild(props)}<a {...props()} href="/docs/card">
-        <CardHeader
-          ><CardTitle>Release health</CardTitle><CardDescription
-            >Summary for the current production rollout.</CardDescription
-          ></CardHeader
-        >
+  <Card class={cardClass}>
+    {#snippet asChild(props)}
+      <a {...props()} href="/docs/card">
+        <CardHeader>
+          <CardTitle>Release health</CardTitle><CardDescription>
+            Summary for the current production rollout.
+          </CardDescription>
+        </CardHeader>
         <CardBody>
           <div class="grid grid-cols-2 gap-3">
             <div>
               <span class="block text-xl font-semibold text-foreground">98.4%</span><span
-                class="text-sm text-muted-foreground">successful sessions</span
+                class="text-sm text-muted-foreground"
               >
+                successful sessions
+              </span>
             </div>
             <div>
               <span class="block text-xl font-semibold text-foreground">12</span><span
-                class="text-sm text-muted-foreground">checks passed</span
+                class="text-sm text-muted-foreground"
               >
+                checks passed
+              </span>
             </div>
           </div>
         </CardBody>
-      </a>{/snippet}</Card
-  >
+      </a>
+    {/snippet}
+  </Card>
 </Story>
 
 <Story name="Link With Actions" asChild>
@@ -299,13 +320,17 @@
       <div class="grid grid-cols-2 gap-3">
         <div>
           <span class="block text-xl font-semibold text-foreground">18 min</span><span
-            class="text-sm text-muted-foreground">median response</span
+            class="text-sm text-muted-foreground"
           >
+            median response
+          </span>
         </div>
         <div>
           <span class="block text-xl font-semibold text-foreground">99.97%</span><span
-            class="text-sm text-muted-foreground">service uptime</span
+            class="text-sm text-muted-foreground"
           >
+            service uptime
+          </span>
         </div>
       </div>
     </CardBody>
@@ -316,38 +341,42 @@
   <Card
     class="w-[min(24rem,calc(100vw-var(--spacing-8)))] rounded-md border-primary/35 bg-[color-mix(in_oklab,var(--color-card)_94%,var(--color-primary))] shadow-md"
   >
-    <CardHeader
-      ><CardTitle>{#snippet asChild(props)}<h2 {...props()}>System load</h2>{/snippet}</CardTitle
-      ><CardDescription>Aggregated worker utilization across the current batch.</CardDescription
-      ></CardHeader
-    >
-    <CardBody
-      ><div class="grid gap-2 text-2xl font-semibold text-foreground">
+    <CardHeader>
+      <CardTitle>
+        {#snippet asChild(props)}<h2 {...props()}>System load</h2>{/snippet}
+      </CardTitle><CardDescription>
+        Aggregated worker utilization across the current batch.
+      </CardDescription>
+    </CardHeader>
+    <CardBody>
+      <div class="grid gap-2 text-2xl font-semibold text-foreground">
         <span>64%</span>
         <div class="h-2 overflow-hidden rounded-full bg-muted">
           <div class="h-full w-[72%] rounded-[inherit] bg-primary"></div>
         </div>
-      </div></CardBody
-    >
+      </div>
+    </CardBody>
   </Card>
 </Story>
 
 <Story name="Custom Spacing" asChild>
   <Card class={[cardClass, '[--card-spacing:var(--moduix-spacing-4)]']}>
-    <CardHeader
-      ><CardTitle>Scheduled reports</CardTitle><CardDescription
-        >Weekly snapshots with denser card spacing.</CardDescription
-      ></CardHeader
-    >
-    <CardBody
-      ><div class="grid gap-1">
+    <CardHeader>
+      <CardTitle>Scheduled reports</CardTitle><CardDescription>
+        Weekly snapshots with denser card spacing.
+      </CardDescription>
+    </CardHeader>
+    <CardBody>
+      <div class="grid gap-1">
         <span class="text-2xl font-semibold text-foreground">24</span><span
-          class="text-sm text-muted-foreground">active report schedules</span
+          class="text-sm text-muted-foreground"
         >
-      </div></CardBody
-    >
-    <CardFooter
-      ><Button variant="outline">See details</Button><Button>Set up report</Button></CardFooter
-    >
+          active report schedules
+        </span>
+      </div>
+    </CardBody>
+    <CardFooter>
+      <Button variant="outline">See details</Button><Button>Set up report</Button>
+    </CardFooter>
   </Card>
 </Story>

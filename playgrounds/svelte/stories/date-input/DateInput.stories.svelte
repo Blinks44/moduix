@@ -1,6 +1,6 @@
 <script module lang="ts">
   import { CalendarDate, CalendarDateTime, today } from '@internationalized/date';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     DateInput,
     DateInputControl,

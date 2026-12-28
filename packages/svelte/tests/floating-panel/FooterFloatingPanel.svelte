@@ -4,6 +4,7 @@
 </script>
 
 <FloatingPanel defaultOpen portalled={false} defaultSize={{ width: 360, height: 260 }}>
-  <PanelContent><FloatingPanelFooter data-testid="footer">Status</FloatingPanelFooter></PanelContent
-  >
+  <PanelContent>
+    <FloatingPanelFooter data-testid="footer">Status</FloatingPanelFooter>
+  </PanelContent>
 </FloatingPanel>

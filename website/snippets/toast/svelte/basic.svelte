@@ -10,7 +10,8 @@
     onclick={() =>
       toast('Scheduled for tomorrow', {
         description: 'Your meeting has been scheduled for tomorrow at 10am.',
-      })}
+      })
+    }
   >
     Schedule meeting
   </Button>

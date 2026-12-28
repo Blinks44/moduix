@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Separator } from '@/components/separator';
   import styles from './Separator.stories.module.css';
 
@@ -64,7 +64,9 @@
 <Story name="As Child" asChild>
   <div class={styles.section}>
     <span class={styles.link}>Native host</span>
-    <Separator>{#snippet asChild(props)}<hr {...props()} />{/snippet}</Separator>
+    <Separator>
+      {#snippet asChild(props)}<hr {...props()} />{/snippet}
+    </Separator>
     <span class={styles.link}>Still styled by moduix hooks</span>
   </div>
 </Story>

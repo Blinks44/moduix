@@ -21,8 +21,9 @@
   {#each sizes as size (size)}
     <Dialog>
       <DialogTrigger>
-        {#snippet asChild(props)}<Button {...props()} variant="outline">Open {size}</Button
-          >{/snippet}
+        {#snippet asChild(props)}
+          <Button {...props()} variant="outline">Open {size}</Button>
+        {/snippet}
       </DialogTrigger>
       <DialogBackdrop />
       <DialogPositioner>

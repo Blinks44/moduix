@@ -21,7 +21,9 @@
         <output>Slot: {context().value.join(', ')}</output>
       {/snippet}
     </SliderContext>
-    <SliderControl><SliderTrack><SliderRange /></SliderTrack><SliderThumbs /></SliderControl>
+    <SliderControl>
+      <SliderTrack><SliderRange /></SliderTrack><SliderThumbs />
+    </SliderControl>
   </SliderRootProvider>
   <button type="button" onclick={() => slider().setValue([80])}>Set to 80</button>
 </div>

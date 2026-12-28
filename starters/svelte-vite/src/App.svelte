@@ -77,9 +77,9 @@
     <div class="team-list">
       {#each owners as owner (owner)}
         <div class="team-member">
-          <span class="avatar">{initials(owner)}</span><strong>{owner}</strong><span
-            >{projects.filter((project) => project.owner === owner).length} projects</span
-          >
+          <span class="avatar">{initials(owner)}</span><strong>{owner}</strong><span>
+            {projects.filter((project) => project.owner === owner).length} projects
+          </span>
         </div>
       {/each}
     </div>
@@ -87,22 +87,22 @@
     <div class="report-grid">
       {#each statuses as status (status)}
         <div class="report-card">
-          <span>{status} projects</span><strong
-            >{projects.filter((project) => project.status === status).length}</strong
-          >
+          <span>{status} projects</span><strong>
+            {projects.filter((project) => project.status === status).length}
+          </strong>
         </div>
       {/each}
     </div>
   {:else}
     <form class="settings" onsubmit={handleSettings}>
-      <Field required
-        ><FieldLabel>Workspace name</FieldLabel><Input
+      <Field required>
+        <FieldLabel>Workspace name</FieldLabel><Input
           name="workspace"
           required
           maxlength={60}
           value={workspace}
-        /></Field
-      ><Button type="submit">Save changes</Button>
+        />
+      </Field><Button type="submit">Save changes</Button>
     </form>
   {/if}
   <ProjectDialog

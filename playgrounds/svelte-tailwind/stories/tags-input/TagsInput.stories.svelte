@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Field, FieldErrorText, FieldHelperText } from '@/components/field';
   import {
     TagsInput,
@@ -164,8 +164,10 @@
               class:
                 'w-max cursor-pointer rounded-md border border-border bg-background px-3 py-1.5 text-sm leading-5 text-foreground',
             })}
-            type="button">Clear all tags</button
+            type="button"
           >
+            Clear all tags
+          </button>
         {/snippet}
       </TagsInputClearTrigger>
     </TagsInput>

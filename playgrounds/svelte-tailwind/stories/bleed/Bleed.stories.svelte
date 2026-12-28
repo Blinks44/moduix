@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Bleed } from '@/components/bleed';
 
   const containerClass =
@@ -33,9 +33,9 @@
 <Story name="Block Bleed" asChild>
   <div class={paddedContainerClass}>
     <p class="m-0 text-muted-foreground">Container padding above.</p>
-    <Bleed inline="md" block="md" class={contentClass}
-      ><p class="m-0">Inline and block bleed</p></Bleed
-    >
+    <Bleed inline="md" block="md" class={contentClass}>
+      <p class="m-0">Inline and block bleed</p>
+    </Bleed>
     <p class="m-0 text-muted-foreground">Container padding below.</p>
   </div>
 </Story>
@@ -58,13 +58,15 @@
 
 <Story name="Semantic Element" asChild>
   <div class={contentContainerClass}>
-    <Bleed class={figureClass}
-      >{#snippet asChild(props)}<figure {...props()}>
+    <Bleed class={figureClass}>
+      {#snippet asChild(props)}
+        <figure {...props()}>
           <div class={mediaClass}></div>
           <p class="m-0 text-sm text-muted-foreground">
             Full-width media with a constrained parent.
           </p>
-        </figure>{/snippet}</Bleed
-    >
+        </figure>
+      {/snippet}
+    </Bleed>
   </div>
 </Story>

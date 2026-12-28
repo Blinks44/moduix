@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Toast,
@@ -138,7 +138,8 @@
         title: 'Scheduled for tomorrow',
         description: 'Your meeting has been scheduled for tomorrow at 10am.',
         type: 'info',
-      })}
+      })
+    }
   >
     Schedule meeting
   </Button>
@@ -156,7 +157,8 @@
           label: 'Undo',
           onClick: () => actionToaster.info({ description: 'Event restored to draft.' }),
         },
-      })}
+      })
+    }
   >
     Create event
   </Button>
@@ -176,8 +178,11 @@
                 : 'This notification will disappear in ' + duration.label + '.',
             type: 'info',
             duration: duration.value,
-          })}>{duration.label}</Button
+          })
+        }
       >
+        {duration.label}
+      </Button>
     {/each}
   </div>
   <ToastRenderer toaster={durationToaster} />
@@ -189,7 +194,8 @@
       expandedToaster.info({
         title: 'Expanded toast',
         description: 'Create several notifications to compare the always-expanded stack.',
-      })}
+      })
+    }
   >
     Create expanded toast
   </Button>
@@ -203,13 +209,17 @@
         maxToaster.info({
           title: 'New notification',
           description: 'You have a new message in your inbox.',
-        })}>Add notification</Button
+        })
+      }
     >
+      Add notification
+    </Button>
     <Button
       onclick={() =>
         maxDescriptions.forEach((description) =>
           maxToaster.info({ title: 'Notification', description }),
-        )}
+        )
+      }
     >
       Add 5 notifications
     </Button>
@@ -225,8 +235,10 @@
           type="button"
           class={styles.segment}
           data-active={item === placement ? true : undefined}
-          onclick={() => (placement = item)}>{item}</button
+          onclick={() => (placement = item)}
         >
+          {item}
+        </button>
       {/each}
     </div>
     <Button
@@ -234,7 +246,8 @@
         placementToasters[placement].info({
           title: 'Notification',
           description: 'This toast appears at ' + placement + '.',
-        })}
+        })
+      }
     >
       Show {placement}
     </Button>
@@ -258,8 +271,11 @@
             title: type === 'info' ? 'Update available' : type + ' toast',
             description: 'This notification uses the ' + type + ' status style.',
             type,
-          })}>{type}</Button
+          })
+        }
       >
+        {type}
+      </Button>
     {/each}
   </div>
   <ToastRenderer toaster={typeToaster} />
@@ -284,7 +300,8 @@
       customToaster.success({
         title: 'Workspace synced',
         description: 'Map edits are available to everyone.',
-      })}
+      })
+    }
   >
     Create custom toast
   </Button>

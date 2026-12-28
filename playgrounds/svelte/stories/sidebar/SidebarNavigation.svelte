@@ -67,9 +67,9 @@
           {#snippet children(tooltipProps)}
             <SidebarNavigationButton {...tooltipProps()} active>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="#overview"
-                  ><UiIcon icon="folder" /><SidebarLabel>Overview</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="#overview">
+                  <UiIcon icon="folder" /><SidebarLabel>Overview</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           {/snippet}
@@ -84,8 +84,9 @@
                 <CollapsibleTrigger>
                   {#snippet asChild(triggerProps)}
                     <SidebarNavigationButton {...tooltipProps(triggerProps())}>
-                      <UiIcon icon="folder" /><SidebarLabel>Projects</SidebarLabel
-                      ><CollapsibleIndicator />
+                      <UiIcon icon="folder" /><SidebarLabel>
+                        Projects
+                      </SidebarLabel><CollapsibleIndicator />
                     </SidebarNavigationButton>
                   {/snippet}
                 </CollapsibleTrigger>
@@ -94,15 +95,15 @@
             <CollapsibleContent>
               <SidebarNavigationSubList>
                 <SidebarNavigationSubItem>
-                  <SidebarNavigationSubButton href="#website"
-                    ><SidebarLabel>Website</SidebarLabel></SidebarNavigationSubButton
-                  >
+                  <SidebarNavigationSubButton href="#website">
+                    <SidebarLabel>Website</SidebarLabel>
+                  </SidebarNavigationSubButton>
                   <SidebarNavigationBadge>3</SidebarNavigationBadge>
                 </SidebarNavigationSubItem>
                 <SidebarNavigationSubItem>
-                  <SidebarNavigationSubButton href="#mobile"
-                    ><SidebarLabel>Mobile app</SidebarLabel></SidebarNavigationSubButton
-                  >
+                  <SidebarNavigationSubButton href="#mobile">
+                    <SidebarLabel>Mobile app</SidebarLabel>
+                  </SidebarNavigationSubButton>
                 </SidebarNavigationSubItem>
               </SidebarNavigationSubList>
             </CollapsibleContent>
@@ -125,12 +126,14 @@
               <MenuContent>
                 <MenuViewport>
                   <MenuItem value="website">
-                    {#snippet asChild(itemProps)}<a {...itemProps()} href="#website">Website</a
-                      >{/snippet}
+                    {#snippet asChild(itemProps)}
+                      <a {...itemProps()} href="#website">Website</a>
+                    {/snippet}
                   </MenuItem>
                   <MenuItem value="mobile">
-                    {#snippet asChild(itemProps)}<a {...itemProps()} href="#mobile">Mobile app</a
-                      >{/snippet}
+                    {#snippet asChild(itemProps)}
+                      <a {...itemProps()} href="#mobile">Mobile app</a>
+                    {/snippet}
                   </MenuItem>
                 </MenuViewport>
               </MenuContent>
@@ -143,9 +146,9 @@
           {#snippet children(tooltipProps)}
             <SidebarNavigationButton {...tooltipProps()}>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="#documents"
-                  ><UiIcon icon="file" /><SidebarLabel>Documents</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="#documents">
+                  <UiIcon icon="file" /><SidebarLabel>Documents</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           {/snippet}

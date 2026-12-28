@@ -73,9 +73,9 @@
 <Chart>
   <ChartHeader>
     <ChartTitle>Product comparison</ChartTitle>
-    <ChartDescription
-      >Scores out of 100. Hover a point or use arrow keys to compare a metric.</ChartDescription
-    >
+    <ChartDescription>
+      Scores out of 100. Hover a point or use arrow keys to compare a metric.
+    </ChartDescription>
   </ChartHeader>
   <ChartPlot definition={radarDefinition} height={360} ariaLabel="Product scores by metric" />
   <ChartLegend aria-label="Products">

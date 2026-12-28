@@ -2,8 +2,8 @@
 
 ## Upstream reference
 
-- TanStack Charts 1.5.0 published types and release-source docs:
-  https://github.com/TanStack/charts/tree/v1.5.0/docs (accessed 2026-11-11)
+- TanStack Charts 1.6.1 published types and release-source docs:
+  https://github.com/TanStack/charts/tree/v1.6.1/docs (accessed 2026-12-28)
 
 - TanStack Charts React chart reference: https://tanstack.com/charts/latest/docs/framework/react/reference/chart
   (accessed 2026-08-18)
@@ -61,6 +61,8 @@ it, or a slice of it, to a TanStack color `range` and reuse the same entries for
   the existing `renderer` prop for fade entrances and keyed SVG tweens.
   This does not shrink the moduix bundle: `ChartPlot` still imports the default full motion renderer.
   Keep `motion()` as the default: lite omits springs, specialized entrances, and tooltip motion.
+- Charts 1.6 adds opt-in `gridSpatialIndex` from `@tanstack/charts/spatial/grid-index` for dense
+  point charts; consumers pass it through their chart definition without growing the moduix bundle.
 
 - Create `areaY`, `barX`, `barY`, `cell`, `dot`, `lineY`, `pie`, `polar`, `radialArc`, scales, axes,
   layouts, focus behavior, and interactions with `@tanstack/charts`; moduix does not mirror the mark

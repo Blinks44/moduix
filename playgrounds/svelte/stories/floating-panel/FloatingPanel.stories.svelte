@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     FloatingPanel,
@@ -74,9 +74,7 @@
 
 <Story name="Controlled Position" asChild>
   <div class={storyStyles.stack}>
-    <span class={storyStyles.status}>
-      x: {Math.round(position.x)}, y: {Math.round(position.y)}
-    </span>
+    <span class={storyStyles.status}>x: {Math.round(position.x)}, y: {Math.round(position.y)}</span>
     <FloatingPanel
       defaultSize={DEFAULT_SIZE}
       {position}

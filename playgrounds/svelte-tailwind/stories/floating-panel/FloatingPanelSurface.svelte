@@ -43,36 +43,39 @@
         </FloatingPanelTitle>
         <FloatingPanelControl>
           <FloatingPanelStageTrigger
-            class={surfaceClass
-              ? 'border-primary/70 bg-primary/80 text-primary-foreground'
-              : undefined}
+            class={
+              surfaceClass ? 'border-primary/70 bg-primary/80 text-primary-foreground' : undefined
+            }
             stage="minimized"
           />
           <FloatingPanelStageTrigger
-            class={surfaceClass
-              ? 'border-primary/70 bg-primary/80 text-primary-foreground'
-              : undefined}
+            class={
+              surfaceClass ? 'border-primary/70 bg-primary/80 text-primary-foreground' : undefined
+            }
             stage="maximized"
           />
           <FloatingPanelStageTrigger
-            class={surfaceClass
-              ? 'border-primary/70 bg-primary/80 text-primary-foreground'
-              : undefined}
+            class={
+              surfaceClass ? 'border-primary/70 bg-primary/80 text-primary-foreground' : undefined
+            }
             stage="default"
           />
           <FloatingPanelCloseIcon
-            class={surfaceClass
-              ? 'border-primary/70 bg-primary/80 text-primary-foreground'
-              : undefined}
+            class={
+              surfaceClass ? 'border-primary/70 bg-primary/80 text-primary-foreground' : undefined
+            }
           />
         </FloatingPanelControl>
       </FloatingPanelHeader>
     </FloatingPanelDragTrigger>
     <FloatingPanelBody>{@render children?.()}</FloatingPanelBody>
-    {#if footer}<FloatingPanelFooter
+    {#if footer}
+      <FloatingPanelFooter
         class={surfaceClass ? 'border-t-primary/80 text-primary-foreground' : undefined}
-        >{footer}</FloatingPanelFooter
-      >{/if}
+      >
+        {footer}
+      </FloatingPanelFooter>
+    {/if}
     <FloatingPanelResizeTriggerGroup />
   </FloatingPanelContent>
 </FloatingPanelPositioner>

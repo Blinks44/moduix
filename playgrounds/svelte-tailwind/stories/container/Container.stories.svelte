@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Bleed } from '@/components/bleed';
   import { Container } from '@/components/container';
 
@@ -28,29 +28,35 @@
 
 <Story name="Sizes" asChild>
   <div class={stackClass}>
-    {#each sizes as size (size)}<Container {size} class={containerClass}>
+    {#each sizes as size (size)}
+      <Container {size} class={containerClass}>
         <p class={[contentClass, 'font-semibold']}>size="{size}"</p>
-      </Container>{/each}
+      </Container>
+    {/each}
   </div>
 </Story>
 
 <Story name="Gutters" asChild>
   <div class={stackClass}>
-    {#each gutters as gutter (gutter)}<Container {gutter} class={containerClass}>
+    {#each gutters as gutter (gutter)}
+      <Container {gutter} class={containerClass}>
         <p class={[contentClass, 'font-semibold']}>gutter="{gutter}"</p>
-      </Container>{/each}
+      </Container>
+    {/each}
   </div>
 </Story>
 
 <Story name="Semantic Element" asChild>
-  <Container size="md" class={containerClass}
-    >{#snippet asChild(props)}<main {...props()}>
+  <Container size="md" class={containerClass}>
+    {#snippet asChild(props)}
+      <main {...props()}>
         <p class={[contentClass, 'font-semibold']}>Rendered as main</p>
         <p class={[contentClass, 'text-muted-foreground']}>
           Use asChild when the layout wrapper also carries page semantics.
         </p>
-      </main>{/snippet}</Container
-  >
+      </main>
+    {/snippet}
+  </Container>
 </Story>
 
 <Story name="With Bleed" asChild>

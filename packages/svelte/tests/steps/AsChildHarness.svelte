@@ -27,7 +27,9 @@
           </StepsTrigger>
           <StepsSeparator />
         </StepsItem>
-        <StepsItem index={1}><StepsTrigger><StepsIndicator />Profile</StepsTrigger></StepsItem>
+        <StepsItem index={1}>
+          <StepsTrigger><StepsIndicator />Profile</StepsTrigger>
+        </StepsItem>
       </StepsList>
       <StepsContent index={0}>Account content</StepsContent>
       <StepsContent index={1}>Profile content</StepsContent>

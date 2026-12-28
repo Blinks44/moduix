@@ -55,7 +55,11 @@
     {#if children}
       {@render children()}
     {:else}
-      <span data-scope="spinner" data-part="ring" data-slot="spinner-ring" class={styles.ring}
+      <span
+        data-scope="spinner"
+        data-part="ring"
+        data-slot="spinner-ring"
+        class={styles.ring}
       ></span>
     {/if}
   </span>

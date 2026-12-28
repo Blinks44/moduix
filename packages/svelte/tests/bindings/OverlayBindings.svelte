@@ -79,9 +79,9 @@
     <PopoverTrigger value="a">Popover a</PopoverTrigger>
     <PopoverTrigger value="b">Popover b</PopoverTrigger>
     <PopoverPositioner>
-      <PopoverContent data-testid="popover-content"
-        ><PopoverTitle>Popover</PopoverTitle></PopoverContent
-      >
+      <PopoverContent data-testid="popover-content">
+        <PopoverTitle>Popover</PopoverTitle>
+      </PopoverContent>
     </PopoverPositioner>
   </Popover>
 

@@ -14,7 +14,9 @@
 {#if useAsChild}
   <List {...props} bind:ref>
     {#snippet asChild(hostProps)}
-      <ul {...hostProps()}><li>{label}</li></ul>
+      <ul {...hostProps()}>
+        <li>{label}</li>
+      </ul>
     {/snippet}
   </List>
 {:else}

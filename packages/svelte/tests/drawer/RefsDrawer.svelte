@@ -47,8 +47,9 @@
   <Drawer defaultOpen portalled={false}>
     <DrawerTrigger bind:ref={refs.trigger}>Open</DrawerTrigger>
     <DrawerTrigger>
-      {#snippet asChild(props)}<button {...props()} data-testid="composed">Composed</button
-        >{/snippet}
+      {#snippet asChild(props)}
+        <button {...props()} data-testid="composed">Composed</button>
+      {/snippet}
     </DrawerTrigger>
     <DrawerIndent bind:ref={refs.indent}><span>Indent</span></DrawerIndent>
     <DrawerBackdrop bind:ref={refs.backdrop} />

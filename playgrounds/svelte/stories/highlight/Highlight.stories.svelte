@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Highlight } from '@/components/highlight';
   import { Text } from '@/components/text';
   import styles from './Highlight.stories.module.css';

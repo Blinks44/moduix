@@ -114,11 +114,13 @@
           </TableCell>
           <TableCell class="h-[60px] py-0">
             <Badge
-              variant={project.status === 'Active'
-                ? 'success'
-                : project.status === 'Paused'
-                  ? 'warning'
-                  : 'secondary'}
+              variant={
+                project.status === 'Active'
+                  ? 'success'
+                  : project.status === 'Paused'
+                    ? 'warning'
+                    : 'secondary'
+              }
             >
               {project.status}
             </Badge>

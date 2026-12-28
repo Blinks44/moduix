@@ -21,8 +21,9 @@
   {#each sizes as size (size)}
     <Drawer swipeDirection="end">
       <DrawerTrigger>
-        {#snippet asChild(props)}<Button {...props()} variant="outline">Open {size}</Button
-          >{/snippet}
+        {#snippet asChild(props)}
+          <Button {...props()} variant="outline">Open {size}</Button>
+        {/snippet}
       </DrawerTrigger>
       <DrawerBackdrop />
       <DrawerPositioner>

@@ -92,9 +92,9 @@
           <div
             class="absolute inset-x-3 bottom-3 z-1 flex max-w-[calc(100%-1.5rem)] flex-col items-start gap-1 text-white sm:inset-x-5 sm:bottom-5 sm:max-w-[min(34rem,calc(100%-2.5rem))]"
           >
-            <span class="text-xs font-semibold tracking-[0.08em] text-white/78 uppercase"
-              >{slide.category}</span
-            >
+            <span class="text-xs font-semibold tracking-[0.08em] text-white/78 uppercase">
+              {slide.category}
+            </span>
             <h2
               class="m-0 max-w-[22ch] text-base leading-[1.15] text-balance text-inherit sm:text-[clamp(var(--text-xl),3vw,var(--text-3xl))]"
             >

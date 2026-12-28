@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { List, ListIndicator, ListItem } from '@/components/list';
   import AccentListItem from './AccentListItem.svelte';
   import styles from './List.stories.module.css';
@@ -56,9 +56,9 @@
     </List>
     <List size="md">
       <ListItem>Default body content for a release summary.</ListItem>
-      <ListItem
-        >Items can wrap across multiple lines without losing their marker alignment.</ListItem
-      >
+      <ListItem>
+        Items can wrap across multiple lines without losing their marker alignment.
+      </ListItem>
     </List>
     <List size="xl">
       <ListItem>Large, high-emphasis content.</ListItem>
@@ -85,32 +85,40 @@
 
 <Story name="Advanced Customization" exportName="CustomItemComposition" asChild>
   <List class={styles.accentList}>
-    <ListItem
-      >{#snippet asChild(props)}<AccentListItem {...props()}
-          >Native markers stay available for per-item styling.</AccentListItem
-        >{/snippet}</ListItem
-    >
-    <ListItem
-      >{#snippet asChild(props)}<AccentListItem {...props()}
-          >A class on the root still controls the indentation.</AccentListItem
-        >{/snippet}</ListItem
-    >
-    <ListItem
-      >{#snippet asChild(props)}<AccentListItem {...props()}
-          >asChild keeps the semantic li contract for a custom item.</AccentListItem
-        >{/snippet}</ListItem
-    >
+    <ListItem>
+      {#snippet asChild(props)}
+        <AccentListItem {...props()}>
+          Native markers stay available for per-item styling.
+        </AccentListItem>
+      {/snippet}
+    </ListItem>
+    <ListItem>
+      {#snippet asChild(props)}
+        <AccentListItem {...props()}>
+          A class on the root still controls the indentation.
+        </AccentListItem>
+      {/snippet}
+    </ListItem>
+    <ListItem>
+      {#snippet asChild(props)}
+        <AccentListItem {...props()}>
+          asChild keeps the semantic li contract for a custom item.
+        </AccentListItem>
+      {/snippet}
+    </ListItem>
   </List>
 </Story>
 
 <Story name="Custom Root Composition" asChild>
-  <List
-    >{#snippet asChild(props)}<ReleaseList {...props({ class: styles.list })}>
+  <List>
+    {#snippet asChild(props)}
+      <ReleaseList {...props({ class: styles.list })}>
         <ListItem>Prepare the release notes.</ListItem>
         <ListItem>Publish the package.</ListItem>
         <ListItem>Announce the release.</ListItem>
-      </ReleaseList>{/snippet}</List
-  >
+      </ReleaseList>
+    {/snippet}
+  </List>
 </Story>
 
 <Story name="Nested" asChild>
@@ -128,9 +136,9 @@
 
 <Story name="With Indicator" asChild>
   <List marker="none" class={styles.list}>
-    <ListItem
-      ><ListIndicator
-        ><svg
+    <ListItem>
+      <ListIndicator>
+        <svg
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -138,13 +146,15 @@
           stroke-linecap="round"
           stroke-linejoin="round"
           aria-hidden="true"
-          ><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg
-        ></ListIndicator
-      >Tests pass in every adapter.</ListItem
-    >
-    <ListItem
-      ><ListIndicator
-        ><svg
+        >
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+      </ListIndicator>Tests pass in every adapter.
+    </ListItem>
+    <ListItem>
+      <ListIndicator>
+        <svg
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
@@ -152,9 +162,12 @@
           stroke-linecap="round"
           stroke-linejoin="round"
           aria-hidden="true"
-          ><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg
-        ></ListIndicator
-      >Long items wrap next to the indicator instead of under it, so the text stays aligned.</ListItem
-    >
+        >
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+      </ListIndicator>Long items wrap next to the indicator instead of under it, so the text stays
+      aligned.
+    </ListItem>
   </List>
 </Story>

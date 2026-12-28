@@ -101,9 +101,9 @@
                   <SidebarNavigationSubItem>
                     <SidebarNavigationSubButton>
                       {#snippet asChild(props)}
-                        <a {...props()} href="#mobile-app"
-                          ><SidebarLabel>Mobile app</SidebarLabel></a
-                        >
+                        <a {...props()} href="#mobile-app">
+                          <SidebarLabel>Mobile app</SidebarLabel>
+                        </a>
                       {/snippet}
                     </SidebarNavigationSubButton>
                   </SidebarNavigationSubItem>

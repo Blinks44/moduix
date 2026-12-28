@@ -6,9 +6,9 @@
 </script>
 
 <TimerControl>
-  <TimerActionTrigger action="start" class={actionClassName}
-    ><UiIcon icon="play" /> Start</TimerActionTrigger
-  >
+  <TimerActionTrigger action="start" class={actionClassName}>
+    <UiIcon icon="play" /> Start
+  </TimerActionTrigger>
   <TimerActionTrigger action="resume" class={actionClassName}>
     <UiIcon icon="play" /> Resume
   </TimerActionTrigger>

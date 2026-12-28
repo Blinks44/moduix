@@ -18,7 +18,9 @@
 >
   <table>
     <tbody>
-      <tr><td>Wide content</td></tr>
+      <tr>
+        <td>Wide content</td>
+      </tr>
     </tbody>
   </table>
 </TypesetScroll>

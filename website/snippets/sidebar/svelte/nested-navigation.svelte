@@ -48,8 +48,9 @@
                 <CollapsibleTrigger>
                   {#snippet asChild(triggerProps)}
                     <SidebarNavigationButton {...triggerProps()}>
-                      <FolderOpenIcon /><SidebarLabel>Projects</SidebarLabel><CollapsibleIndicator
-                      />
+                      <FolderOpenIcon /><SidebarLabel>
+                        Projects
+                      </SidebarLabel><CollapsibleIndicator />
                     </SidebarNavigationButton>
                   {/snippet}
                 </CollapsibleTrigger>

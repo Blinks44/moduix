@@ -1,7 +1,7 @@
 <script module lang="ts">
   import { useListCollection } from '@ark-ui/svelte/collection';
   import { useFilter } from '@ark-ui/svelte/locale';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     CommandPaletteEmpty,
     CommandPaletteFooter,
@@ -110,9 +110,9 @@
       {/each}
     </CommandPaletteList>
     <CommandPaletteFooter>
-      <span class={styles.footerHint}
-        ><CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd></span
-      >
+      <span class={styles.footerHint}>
+        <CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd>
+      </span>
     </CommandPaletteFooter>
   </CommandPaletteShell>
 </Story>

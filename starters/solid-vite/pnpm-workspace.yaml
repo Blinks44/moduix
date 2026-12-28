@@ -1,5 +1,10 @@
 packages:
   - '.'
 
+overrides:
+  'parse5@>=7.0.0 <8.1.1': '>=8.1.1'
+  'semver@>=6.0.0 <6.3.2': '^6.3.2'
+  'semver@>=7.0.0 <7.8.6': '>=7.8.6'
+
 minimumReleaseAgeExclude:
   - '@moduix/solid@3.4.0'

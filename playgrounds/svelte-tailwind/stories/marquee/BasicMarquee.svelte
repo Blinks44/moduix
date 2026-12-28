@@ -14,5 +14,7 @@
 </script>
 
 <Marquee aria-label="Partner logos" {...props} class={cn(rootClass, className)}>
-  <MarqueeViewport><MarqueeContent><MarqueeItems /></MarqueeContent></MarqueeViewport>
+  <MarqueeViewport>
+    <MarqueeContent><MarqueeItems /></MarqueeContent>
+  </MarqueeViewport>
 </Marquee>

@@ -49,9 +49,9 @@
   {...props}
   bind:ref
   class={clsx(styles.root, className)}
-  style={clamp === undefined
-    ? style
-    : [style, `-webkit-line-clamp:${clamp}`].filter(Boolean).join(';')}
+  style={
+    clamp === undefined ? style : [style, `-webkit-line-clamp:${clamp}`].filter(Boolean).join(';')
+  }
   data-scope="text"
   data-part="root"
   data-slot="text-root"

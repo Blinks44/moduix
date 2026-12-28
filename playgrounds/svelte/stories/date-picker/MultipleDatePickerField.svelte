@@ -30,7 +30,8 @@
                 class={styles.selectedDateRemove}
                 aria-label={'Remove ' + formatSelectedDate(value)}
                 onclick={() =>
-                  context().setValue(context().value.filter((_, itemIndex) => itemIndex !== index))}
+                  context().setValue(context().value.filter((_, itemIndex) => itemIndex !== index))
+                }
               >
                 ×
               </button>

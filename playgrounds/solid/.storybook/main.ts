@@ -1,6 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import type { StorybookConfig } from 'storybook-solidjs-vite';
 import { mergeConfig } from 'vite';
+import solid from 'vite-plugin-solid';
 
 const fromHere = (path: string) => fileURLToPath(new URL(path, import.meta.url));
 
@@ -11,7 +12,7 @@ const config = {
     options: {},
   },
   viteFinal: (viteConfig) =>
-    mergeConfig(viteConfig, {
+    mergeConfig(mergeConfig({ plugins: [solid()] }, viteConfig), {
       resolve: {
         alias: [
           {

@@ -32,7 +32,7 @@ SignaturePad | SignaturePadRootProvider
 
 ## Read-only guard
 
-Ark keeps the clear trigger active in read-only mode, so a click erases a read-only signature.
+Ark blocks clearing on click in read-only mode (5.40.2+), but still keeps the clear button visible.
 moduix hides the trigger when `readOnly` comes from the root, a surrounding `Field`, or the moduix
 `useSignaturePad()`, as Ark already hides it while the pad is empty or drawing. Programmatic
 `clear()` stays available.
@@ -48,5 +48,6 @@ The CSS Modules package exposes seven variables: `--moduix-signature-pad-width`,
 a class on the part. The stroke color applies only when Ark `drawing.fill` is not set;
 `drawing.fill` must be a real CSS color.
 
-Disabled opacity is applied once on the root, so the clear trigger keeps full opacity inside it.
-The guide and clear trigger use logical inline offsets for RTL.
+Invalid controls (`invalid` or enclosing `Field invalid`) apply the destructive token to the control
+border and focus ring. Disabled opacity is applied once on the root, so the clear trigger keeps full
+opacity inside it. The guide and clear trigger use logical inline offsets for RTL.

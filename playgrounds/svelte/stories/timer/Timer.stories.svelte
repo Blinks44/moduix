@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Timer,
     TimerArea,
@@ -72,9 +72,7 @@
       <TimerItemGroup type="seconds" label="seconds" />
     </TimerArea>
     <TimerControls />
-    <p class={styles.status}>
-      Ticks: {ticks} / {complete ? 'Complete' : 'Running target'}
-    </p>
+    <p class={styles.status}>Ticks: {ticks} / {complete ? 'Complete' : 'Running target'}</p>
   </Timer>
 </Story>
 

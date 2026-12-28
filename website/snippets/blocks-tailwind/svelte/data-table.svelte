@@ -341,18 +341,20 @@
             <MenuViewport>
               <MenuItemGroup>
                 <MenuItemGroupLabel>Visible columns</MenuItemGroupLabel>
-                {#each table
-                  .getAllLeafColumns()
-                  .filter((column) => column.getCanHide()) as column (column.id)}
+                {#each
+                  table
+                    .getAllLeafColumns()
+                    .filter((column) => column.getCanHide()) as column (column.id)
+                }
                   <MenuCheckboxItem
                     checked={column.getIsVisible()}
                     value={column.id}
                     onCheckedChange={(checked) => column.toggleVisibility(checked)}
                   >
                     <MenuItemIndicator />
-                    <MenuItemText
-                      >{column.id === 'installations' ? 'Installs' : column.id}</MenuItemText
-                    >
+                    <MenuItemText>
+                      {column.id === 'installations' ? 'Installs' : column.id}
+                    </MenuItemText>
                   </MenuCheckboxItem>
                 {/each}
               </MenuItemGroup>
@@ -384,9 +386,11 @@
                 colspan={header.colSpan}
                 numeric={header.column.id === 'installations'}
                 class={['select', 'actions'].includes(header.column.id) ? 'text-center' : undefined}
-                aria-sort={header.column.getCanSort()
-                  ? sortDirection(header.column.getIsSorted())
-                  : undefined}
+                aria-sort={
+                  header.column.getCanSort()
+                    ? sortDirection(header.column.getIsSorted())
+                    : undefined
+                }
               >
                 {#if !header.isPlaceholder}
                   {#if header.column.id === 'select'}
@@ -394,7 +398,8 @@
                       checked={allChecked}
                       aria-label="Select all visible components"
                       onCheckedChange={(details) =>
-                        table.toggleAllPageRowsSelected(details.checked === true)}
+                        table.toggleAllPageRowsSelected(details.checked === true)
+                      }
                     >
                       <CheckboxControl /><CheckboxHiddenInput />
                     </Checkbox>
@@ -405,7 +410,8 @@
                       size="sm"
                       aria-label={`Sort ${header.column.id} ${header.column.getIsSorted() === 'asc' ? 'descending' : 'ascending'}`}
                       onclick={() =>
-                        header.column.toggleSorting(header.column.getIsSorted() === 'asc')}
+                        header.column.toggleSorting(header.column.getIsSorted() === 'asc')
+                      }
                     >
                       <FlexRender {header} />
                       {#if header.column.getIsSorted() === 'asc'}
@@ -518,9 +524,9 @@
       >
         <ArrowLeft size={16} aria-hidden="true" />
       </Button>
-      <span class="text-xs whitespace-nowrap text-muted-foreground"
-        >Page {pagination.pageIndex + 1} of {table.getPageCount()}</span
-      >
+      <span class="text-xs whitespace-nowrap text-muted-foreground">
+        Page {pagination.pageIndex + 1} of {table.getPageCount()}
+      </span>
       <Button
         type="button"
         variant="outline"

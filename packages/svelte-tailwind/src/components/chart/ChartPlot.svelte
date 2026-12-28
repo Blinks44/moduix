@@ -51,7 +51,11 @@
 
 <script
   lang="ts"
-  generics="TDatum, TXValue extends ChartValue = ChartValue, TYValue extends ChartValue = ChartValue"
+  generics="
+    TDatum,
+    TXValue extends ChartValue = ChartValue,
+    TYValue extends ChartValue = ChartValue
+  "
 >
   import type { ChartTooltipBodyTarget, ChartTooltipContent } from '@tanstack/charts';
   import { resolveChartAdapterLayout } from '@tanstack/charts/adapter';
@@ -162,14 +166,15 @@
               class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 data-active:rounded-sm data-active:bg-muted data-active:ring-4 data-active:ring-muted data-[has-swatch]:grid-cols-[0.625rem_minmax(0,1fr)_auto]"
             >
               {#if row.color}{@render tooltipSwatch(row.color)}{/if}
-              <span data-slot="chart-tooltip-label" class="min-w-0 text-muted-foreground"
-                >{row.label}</span
-              >
+              <span data-slot="chart-tooltip-label" class="min-w-0 text-muted-foreground">
+                {row.label}
+              </span>
               <span
                 data-slot="chart-tooltip-value"
                 class="text-end font-semibold whitespace-nowrap text-popover-foreground tabular-nums"
-                >{row.value}</span
               >
+                {row.value}
+              </span>
             </div>
           {/each}
         </div>
@@ -184,8 +189,7 @@
   </div>
 </div>
 
-{#if tooltipTarget}
-  {@const target = tooltipTarget}
+{#snippet tooltipSurface(target: ChartTooltipBodyTarget<TDatum, TXValue, TYValue>)}
   {#snippet defaultBody()}
     {@render moduixTooltipBody(target.content)}
   {/snippet}
@@ -207,4 +211,8 @@
       {@render defaultBody()}
     {/if}
   </div>
+{/snippet}
+
+{#if tooltipTarget}
+  {@render tooltipSurface(tooltipTarget)}
 {/if}

@@ -1,6 +1,6 @@
 <script module lang="ts">
   import Bell from '@lucide/svelte/icons/bell';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Popover,
@@ -129,9 +129,9 @@
             Read the popover state from a descendant without prop drilling.
           </PopoverDescription>
         </PopoverHeader>
-        <PopoverFooter
-          ><PopoverState /><PopoverCloseTrigger>Close</PopoverCloseTrigger></PopoverFooter
-        >
+        <PopoverFooter>
+          <PopoverState /><PopoverCloseTrigger>Close</PopoverCloseTrigger>
+        </PopoverFooter>
       </PopoverContent>
     </PopoverPositioner>
   </Popover>
@@ -257,8 +257,9 @@
     <PopoverPositioner>
       <PopoverContent>
         <PopoverTitle>{activeItem?.label ?? 'Select an action'}</PopoverTitle>
-        <PopoverDescription>{activeItem?.detail ?? 'Choose one of the actions.'}</PopoverDescription
-        >
+        <PopoverDescription>
+          {activeItem?.detail ?? 'Choose one of the actions.'}
+        </PopoverDescription>
       </PopoverContent>
     </PopoverPositioner>
   </Popover>
@@ -278,8 +279,9 @@
         <PopoverBody class={nestedBodyClass}>
           <Popover portalled={false} positioning={{ placement: 'right', gutter: 8 }}>
             <PopoverTrigger>
-              {#snippet asChild(props)}<Button {...props()} variant="outline">Advanced</Button
-                >{/snippet}
+              {#snippet asChild(props)}
+                <Button {...props()} variant="outline">Advanced</Button>
+              {/snippet}
             </PopoverTrigger>
             <PopoverSurface
               title="Advanced settings"

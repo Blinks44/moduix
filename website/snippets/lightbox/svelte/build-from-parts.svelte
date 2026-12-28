@@ -34,9 +34,9 @@
     <LightboxContent aria-label={image.alt}>
       <LightboxCloseTrigger>
         {#snippet asChild(props)}
-          <CloseButton {...props()} aria-label="Close image" class={styles.closeButton}
-            ><XIcon strokeWidth={3} /></CloseButton
-          >
+          <CloseButton {...props()} aria-label="Close image" class={styles.closeButton}>
+            <XIcon strokeWidth={3} />
+          </CloseButton>
         {/snippet}
       </LightboxCloseTrigger>
       <LightboxBody>

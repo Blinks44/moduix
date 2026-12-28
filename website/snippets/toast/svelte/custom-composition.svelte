@@ -34,7 +34,8 @@
       toaster.success({
         title: 'Workspace synced',
         description: 'Map edits are available to everyone.',
-      })}
+      })
+    }
   >
     Create custom toast
   </Button>

@@ -59,6 +59,10 @@
       outline: var(--moduix-focus-ring-inset-width) solid var(--moduix-ring);
       outline-offset: var(--moduix-border-width-sm);
     }
+
+    &[data-invalid]:focus-visible {
+      outline-color: var(--moduix-destructive);
+    }
   }
 
   .itemIndicator {
@@ -69,6 +73,10 @@
     width: var(--moduix-rating-group-icon-size, var(--_rating-group-icon-size));
     height: var(--moduix-rating-group-icon-size, var(--_rating-group-icon-size));
     color: var(--moduix-rating-group-active-color, var(--moduix-primary));
+
+    .root[data-invalid] & {
+      color: var(--moduix-destructive);
+    }
 
     & > svg {
       flex: none;
@@ -87,6 +95,10 @@
     color: var(--moduix-rating-group-color, var(--moduix-muted-foreground));
     fill: transparent;
     stroke: currentColor;
+
+    .root[data-invalid] & {
+      color: var(--moduix-destructive);
+    }
   }
 
   /* The filled star inherits the indicator color and is clipped from Ark item state. */

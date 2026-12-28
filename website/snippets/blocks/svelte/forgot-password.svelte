@@ -35,7 +35,7 @@
   <CardFooter class={styles.footer}>
     <p>
       Remembered your password?
-      <a class={styles.link} href="/sign-in"> Sign in </a>
+      <a class={styles.link} href="/sign-in">Sign in</a>
     </p>
   </CardFooter>
 </Card>

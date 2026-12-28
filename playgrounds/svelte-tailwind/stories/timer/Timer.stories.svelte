@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Timer,
     TimerArea,
@@ -74,9 +74,7 @@
       <TimerItemGroup type="seconds" label="seconds" />
     </TimerArea>
     <TimerControls />
-    <p class={statusClass}>
-      Ticks: {ticks} / {complete ? 'Complete' : 'Running target'}
-    </p>
+    <p class={statusClass}>Ticks: {ticks} / {complete ? 'Complete' : 'Running target'}</p>
   </Timer>
 </Story>
 
@@ -100,9 +98,7 @@
   <TimerRootProvider value={timer}>
     <TimerContext>
       {#snippet render(api)}
-        <p class={statusClass}>
-          Progress: {(api().progressPercent * 100).toFixed(0)}%
-        </p>
+        <p class={statusClass}>Progress: {(api().progressPercent * 100).toFixed(0)}%</p>
       {/snippet}
     </TimerContext>
     <ShortTimerValue />

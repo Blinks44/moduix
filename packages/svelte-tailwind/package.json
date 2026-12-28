@@ -526,7 +526,7 @@
     "unpic": "catalog:"
   },
   "peerDependencies": {
-    "@ark-ui/svelte": "^5.25.1",
+    "@ark-ui/svelte": "^5.25.4",
     "@tanstack/charts": "^1.1.0",
     "@unpic/core": "^1.0.3",
     "svelte": "^5.29.0",

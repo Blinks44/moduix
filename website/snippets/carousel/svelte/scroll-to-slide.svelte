@@ -60,9 +60,9 @@
   <CarouselContext>
     {#snippet render(api)}
       <div data-preview-meta style="margin-inline: auto">
-        <Button size="sm" variant="outline" onclick={() => api().scrollToIndex(3)}
-          >Go to slide 4</Button
-        >
+        <Button size="sm" variant="outline" onclick={() => api().scrollToIndex(3)}>
+          Go to slide 4
+        </Button>
       </div>
     {/snippet}
   </CarouselContext>

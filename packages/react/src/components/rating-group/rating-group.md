@@ -23,13 +23,6 @@ Upstream docs:
 - `RatingGroupItemIndicator` renders the default star (an outlined background star and a filled
   foreground star clipped from item state). It mirrors Ark item `data-highlighted` and `data-half`
   so custom children can style themselves. The filled star inherits the indicator `color`.
-- `RatingGroupItem` focuses itself synchronously on a left pointer down with
-  `focus({ preventScroll: true, focusVisible: false })`, after calling the consumer
-  `onPointerDown`, unless the item is disabled or read-only. Zag prevents the native press focus
-  and focuses the selected item in a later frame, which Chrome flags with `:focus-visible`; the
-  earlier suppressed focus makes that call a no-op, so a click leaves no ring while keyboard focus
-  still shows it. Zag calls `preventDefault()` before the consumer handler, so the wrapper cannot
-  skip the focus based on `defaultPrevented`.
 - Native form participation needs an explicit `RatingGroupHiddenInput`.
 - The barrel re-exports `useRatingGroup`, `useRatingGroupContext`, `useRatingGroupItemContext`,
   `RatingGroupContext`, `RatingGroupItemContext`, and `RatingGroupHiddenInput` unchanged from Ark.
@@ -64,7 +57,8 @@ RatingGroup[size]
   `icon-size` (overrides every size), all with the `--moduix-rating-group-` prefix.
 - Label typography, focus ring, disabled opacity, and transitions come from foundation tokens;
   override them with a class over the `moduix.components` layer.
-- Half-star clipping follows `:dir(rtl)`.
+- Half-star clipping follows `:dir(rtl)`. Invalid groups (`invalid` or enclosing `Field invalid`)
+  apply the destructive token to star outlines, filled stars, and item focus outlines.
 
 ## Agent notes
 

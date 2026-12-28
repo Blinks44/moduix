@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     Dialog,
@@ -191,9 +191,9 @@
       <DialogContent>
         <DialogTitle>Non-modal dialog</DialogTitle>
         <DialogCloseIcon />
-        <DialogDescription
-          >The page remains interactive while this dialog is open.</DialogDescription
-        >
+        <DialogDescription>
+          The page remains interactive while this dialog is open.
+        </DialogDescription>
       </DialogContent>
     </DialogPositioner>
   </Dialog>
@@ -219,9 +219,9 @@
     <DialogSurface>
       <DialogHeader>
         <DialogTitle>Edit profile</DialogTitle>
-        <DialogCloseIcon aria-label="Close dialog"
-          ><span aria-hidden="true">×</span></DialogCloseIcon
-        >
+        <DialogCloseIcon aria-label="Close dialog">
+          <span aria-hidden="true">×</span>
+        </DialogCloseIcon>
         <DialogDescription>The close icon supports custom content.</DialogDescription>
       </DialogHeader>
     </DialogSurface>

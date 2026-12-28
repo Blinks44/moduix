@@ -24,16 +24,18 @@
   <BreadcrumbsPath
     links={[{ href: '/', label: home }]}
     page={overview}
-    separator={separatorKind === 'custom'
-      ? dot
-      : separatorKind === 'updated'
-        ? slash
-        : separatorKind === 'null'
-          ? null
-          : separatorKind === 'empty'
-            ? ''
-            : separatorKind === 'zero'
-              ? '0'
-              : undefined}
+    separator={
+      separatorKind === 'custom'
+        ? dot
+        : separatorKind === 'updated'
+          ? slash
+          : separatorKind === 'null'
+            ? null
+            : separatorKind === 'empty'
+              ? ''
+              : separatorKind === 'zero'
+                ? '0'
+                : undefined
+    }
   />
 </Breadcrumbs>

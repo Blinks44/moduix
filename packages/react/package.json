@@ -435,11 +435,11 @@
     "@unpic/react": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "typescript": "~7.0.2",
+    "typescript": "~7.1.2",
     "unpic": "catalog:"
   },
   "peerDependencies": {
-    "@ark-ui/react": "^5.40.0",
+    "@ark-ui/react": "^5.40.3",
     "@tanstack/charts": "^1.1.0",
     "@unpic/core": "^1.0.3",
     "@unpic/react": "^1.0.2",

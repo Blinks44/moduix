@@ -1,7 +1,7 @@
 <script module lang="ts">
   import { createListCollection, useListCollection } from '@ark-ui/svelte/collection';
   import { useFilter } from '@ark-ui/svelte/locale';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import {
     Combobox,
     ComboboxClearTrigger,
@@ -171,14 +171,14 @@
     <ComboboxLabel>Fruits</ComboboxLabel>
     <div class="flex min-h-6 flex-wrap gap-1">
       {#if selectedItems.length === 0}
-        <span class="inline-flex items-center rounded-sm px-2 py-1 text-xs text-muted-foreground"
-          >None selected</span
-        >
+        <span class="inline-flex items-center rounded-sm px-2 py-1 text-xs text-muted-foreground">
+          None selected
+        </span>
       {/if}
       {#each selectedItems as item (item.value)}
-        <span class="inline-flex items-center rounded-sm bg-muted px-2 py-1 text-xs"
-          >{item.label}</span
-        >
+        <span class="inline-flex items-center rounded-sm bg-muted px-2 py-1 text-xs">
+          {item.label}
+        </span>
       {/each}
     </div>
     <ComboboxControl>

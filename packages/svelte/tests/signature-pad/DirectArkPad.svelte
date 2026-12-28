@@ -13,7 +13,7 @@
 </script>
 
 <SignaturePadRoot bind:paths {translations} onDrawEnd={(details) => committed.push(details.paths)}>
-  <SignaturePadControl style="width: 240px; height: 120px"
-    ><SignaturePadSegment /></SignaturePadControl
-  >
+  <SignaturePadControl style="width: 240px; height: 120px">
+    <SignaturePadSegment />
+  </SignaturePadControl>
 </SignaturePadRoot>

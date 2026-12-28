@@ -103,10 +103,9 @@
         {/each}
       </CommandPaletteList>
       <CommandPaletteFooter>
-        <span
-          ><CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd
-          ></span
-        >
+        <span>
+          <CommandPaletteKbd>Alt</CommandPaletteKbd> + <CommandPaletteKbd>K</CommandPaletteKbd>
+        </span>
       </CommandPaletteFooter>
     </CommandPaletteCombobox>
   </CommandPalettePanel>

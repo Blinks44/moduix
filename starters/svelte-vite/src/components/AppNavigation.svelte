@@ -11,9 +11,7 @@
 
 <div class="brand">
   <span class="brand-mark">A</span>
-  <div>
-    <strong>{workspace}</strong><span>moduix + Svelte</span>
-  </div>
+  <div><strong>{workspace}</strong><span>moduix + Svelte</span></div>
 </div>
 <nav aria-label="Workspace">
   <p class="nav-heading">Workspace</p>
@@ -29,8 +27,10 @@
   <p class="nav-heading resources">Resources</p>
   <a class="nav-item" href="https://moduix.dev/docs/quick-start">Documentation</a><a
     class="nav-item"
-    href="https://moduix.dev/docs/components">Components</a
+    href="https://moduix.dev/docs/components"
   >
+    Components
+  </a>
 </nav>
 <div class="user">
   <span class="avatar">AL</span>

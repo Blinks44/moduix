@@ -11,7 +11,6 @@
     "@ark-ui/svelte": "catalog:",
     "@internationalized/date": "catalog:",
     "@lucide/svelte": "catalog:",
-    "@storybook/addon-svelte-csf": "catalog:",
     "@storybook/svelte-vite": "catalog:",
     "@sveltejs/vite-plugin-svelte": "catalog:",
     "@tailwindcss/vite": "catalog:",

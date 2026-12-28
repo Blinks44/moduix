@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Kbd, KbdGroup } from '@/components/kbd';
   import styles from './Kbd.stories.module.css';
 
@@ -11,9 +11,7 @@
 </script>
 
 <Story name="Basic" asChild>
-  <KbdGroup aria-label="Command K">
-    <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-  </KbdGroup>
+  <KbdGroup aria-label="Command K"><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></KbdGroup>
 </Story>
 
 <Story name="Single Key" asChild>
@@ -25,29 +23,27 @@
 </Story>
 
 <Story name="As Child" asChild>
-  <Kbd>{#snippet asChild(props)}<kbd {...props()} title="Escape">Esc</kbd>{/snippet}</Kbd>
+  <Kbd>
+    {#snippet asChild(props)}<kbd {...props()} title="Escape">Esc</kbd>{/snippet}
+  </Kbd>
 </Story>
 
 <Story name="Group As Child" asChild>
-  <KbdGroup aria-label="Command K"
-    >{#snippet asChild(props)}<span {...props()}>
-        <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-      </span>{/snippet}</KbdGroup
-  >
+  <KbdGroup aria-label="Command K">
+    {#snippet asChild(props)}
+      <span {...props()}><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></span>
+    {/snippet}
+  </KbdGroup>
 </Story>
 
 <Story name="Shortcut List" asChild>
   <div class={styles.column}>
     <div class={styles.shortcutRow}>
-      <KbdGroup aria-label="Command K">
-        <Kbd>Cmd</Kbd>+<Kbd>K</Kbd>
-      </KbdGroup>
+      <KbdGroup aria-label="Command K"><Kbd>Cmd</Kbd>+<Kbd>K</Kbd></KbdGroup>
       Open command menu
     </div>
     <div class={styles.shortcutRow}>
-      <KbdGroup aria-label="Shift question mark">
-        <Kbd>Shift</Kbd>+<Kbd>?</Kbd>
-      </KbdGroup>
+      <KbdGroup aria-label="Shift question mark"><Kbd>Shift</Kbd>+<Kbd>?</Kbd></KbdGroup>
       Show shortcuts
     </div>
     <div class={styles.shortcutRow}>

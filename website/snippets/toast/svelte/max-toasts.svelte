@@ -24,7 +24,8 @@
       toaster.info({
         title: 'New notification',
         description: 'You have a new message in your inbox.',
-      })}
+      })
+    }
   >
     Add notification
   </Button>

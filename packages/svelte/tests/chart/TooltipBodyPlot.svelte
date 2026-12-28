@@ -17,11 +17,13 @@
 <ChartPlot
   ariaLabel="Revenue"
   definition={{} as never}
-  renderTooltipBody={mode === 'empty'
-    ? empty
-    : mode === 'replacement'
-      ? replacement
-      : mode === 'wrap'
-        ? wrap
-        : undefined}
+  renderTooltipBody={
+    mode === 'empty'
+      ? empty
+      : mode === 'replacement'
+        ? replacement
+        : mode === 'wrap'
+          ? wrap
+          : undefined
+  }
 />

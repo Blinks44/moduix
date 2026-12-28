@@ -1,7 +1,7 @@
 <script module lang="ts">
   import { parseDate, type DateValue } from '@ark-ui/svelte/date-picker';
   import { today } from '@internationalized/date';
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     DatePicker,
@@ -113,9 +113,7 @@
           <div class={styles.monthYearSelects}>
             <DatePickerMonthSelect /><DatePickerYearSelect />
           </div>
-          <div class={styles.monthYearNav}>
-            <DatePickerPrevTrigger /><DatePickerNextTrigger />
-          </div>
+          <div class={styles.monthYearNav}><DatePickerPrevTrigger /><DatePickerNextTrigger /></div>
         </DatePickerViewControl>
         <DatePickerView view="day"><DatePickerDayTable showHeader={false} /></DatePickerView>
       </DatePickerContent>

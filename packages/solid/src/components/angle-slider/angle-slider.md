@@ -18,11 +18,6 @@ surface follows the shared flat API: `AngleSlider`, `AngleSliderLabel`, `AngleSl
   `AngleSliderControl`; outside the control it stays in normal flow. It renders the value with a
   degree sign (`135°`) unless children are passed.
 - The dial is `9rem` wide by default (`--moduix-angle-slider-size`; `w-36` in Tailwind).
-- `AngleSliderControl` focuses the thumb synchronously on a left pointer down with
-  `focus({ preventScroll: true, focusVisible: false })` after `event.preventDefault()`, so the
-  pointer interaction and its release state stay free of the keyboard focus ring; the deferred Ark
-  focus becomes redundant. The handler calls the consumer `onPointerDown` first and skips the focus
-  when the event is prevented or the control is disabled or read-only.
 - While the dial is pressed, the thumb shows the dragging ring through the native `:active` control
   state (Zag exposes no `data-dragging` attribute on the angle slider thumb).
 
@@ -32,9 +27,6 @@ Ark Solid uses a render-function `asChild` prop, for example
 `asChild={(props) => <section {...props()} />}`. Its factory does not forward `ref` through
 `asChild`, so custom-host composition and ordinary refs are supported as separate native paths.
 The Solid tests cover both paths independently.
-
-`onPointerDown` accepts Solid callbacks and bound `[handler, data]` pairs; both can cancel
-the default focus behavior with `preventDefault()`.
 
 `useAngleSlider()` and `useAngleSliderContext()` keep their Solid accessor-based APIs.
 `AngleSliderRootProvider` accepts the accessor returned by `useAngleSlider()`, while controlled

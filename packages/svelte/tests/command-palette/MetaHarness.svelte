@@ -23,9 +23,9 @@
     <CommandPaletteCombobox {collection}>
       <CommandPaletteList>
         <CommandPaletteItem item={collection.items[0]}>
-          <CommandPaletteItemText
-            ><CommandPaletteItemLabel>{longLabel}</CommandPaletteItemLabel></CommandPaletteItemText
-          >
+          <CommandPaletteItemText>
+            <CommandPaletteItemLabel>{longLabel}</CommandPaletteItemLabel>
+          </CommandPaletteItemText>
           <CommandPaletteItemMeta>Ctrl K</CommandPaletteItemMeta>
         </CommandPaletteItem>
       </CommandPaletteList>

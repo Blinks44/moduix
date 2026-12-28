@@ -123,8 +123,9 @@
                   <CommandPaletteItemIcon>{item.icon}</CommandPaletteItemIcon>
                   <CommandPaletteItemText>
                     <CommandPaletteItemLabel>{item.label}</CommandPaletteItemLabel>
-                    <CommandPaletteItemDescription>{item.description}</CommandPaletteItemDescription
-                    >
+                    <CommandPaletteItemDescription>
+                      {item.description}
+                    </CommandPaletteItemDescription>
                   </CommandPaletteItemText>
                   {#if item.shortcut}
                     <CommandPaletteItemMeta>{item.shortcut}</CommandPaletteItemMeta>

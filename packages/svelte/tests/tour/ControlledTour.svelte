@@ -65,9 +65,9 @@
           {#each actions() as action (action.label)}
             <TourActionTrigger {action} bind:ref={actionRef}>
               {#snippet asChild(props)}
-                <button {...props()} type="button" data-testid="custom-action"
-                  >{action.label}</button
-                >
+                <button {...props()} type="button" data-testid="custom-action">
+                  {action.label}
+                </button>
               {/snippet}
             </TourActionTrigger>
           {/each}

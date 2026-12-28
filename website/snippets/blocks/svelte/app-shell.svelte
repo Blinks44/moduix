@@ -58,9 +58,9 @@
             {/snippet}
           </DrawerTrigger>
           <nav aria-label="Breadcrumb" class={styles.breadcrumbs}>
-            <span>Workspace</span><span aria-hidden="true">/</span><strong aria-current="page"
-              >{page}</strong
-            >
+            <span>Workspace</span><span aria-hidden="true">/</span><strong aria-current="page">
+              {page}
+            </strong>
           </nav>
           <div class={styles.actions}>
             <Button

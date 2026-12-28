@@ -29,9 +29,9 @@
     <SidebarCollapsedContent data-testid="collapsed">Collapsed</SidebarCollapsedContent>
     <SidebarTooltip content="Overview">
       {#snippet children(props)}
-        <SidebarNavigationButton {...props()} aria-label="Overview"
-          >Overview</SidebarNavigationButton
-        >
+        <SidebarNavigationButton {...props()} aria-label="Overview">
+          Overview
+        </SidebarNavigationButton>
       {/snippet}
     </SidebarTooltip>
   </SidebarPanel>

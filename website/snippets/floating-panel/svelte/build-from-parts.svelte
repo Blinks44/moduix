@@ -48,8 +48,9 @@
             <FloatingPanelStageTrigger stage="default">
               <RestoreIcon />
             </FloatingPanelStageTrigger>
-            <FloatingPanelCloseTrigger aria-label="Close panel"><XIcon /></FloatingPanelCloseTrigger
-            >
+            <FloatingPanelCloseTrigger aria-label="Close panel">
+              <XIcon />
+            </FloatingPanelCloseTrigger>
           </FloatingPanelControl>
         </FloatingPanelHeader>
       </FloatingPanelDragTrigger>

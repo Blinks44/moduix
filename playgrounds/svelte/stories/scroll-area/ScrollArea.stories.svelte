@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Button } from '@/components/button';
   import {
     ScrollArea,
@@ -76,8 +76,8 @@
     <ScrollAreaViewport aria-label="ملاحظات الإصدار">
       <ScrollAreaContent>
         <p class={styles.wideParagraph}>
-          تدعم منطقة التمرير اتجاه النص من اليمين إلى اليسار مع الحفاظ على التمرير الأصلي وأجزاء
-          شريط التمرير القابلة للتخصيص.
+          تدعم منطقة التمرير اتجاه النص من اليمين إلى اليسار مع الحفاظ على التمرير الأصلي وأجزاء شريط
+          التمرير القابلة للتخصيص.
         </p>
       </ScrollAreaContent>
     </ScrollAreaViewport>

@@ -111,18 +111,18 @@
           <SidebarNavigationItem>
             <SidebarNavigationButton active>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/overview"
-                  ><Gauge /><SidebarLabel>Overview</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/overview">
+                  <Gauge /><SidebarLabel>Overview</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>
           <SidebarNavigationItem>
             <SidebarNavigationButton>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/calendar"
-                  ><CalendarDays /><SidebarLabel>Calendar</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/calendar">
+                  <CalendarDays /><SidebarLabel>Calendar</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>
@@ -141,36 +141,36 @@
           <SidebarNavigationItem>
             <SidebarNavigationButton>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/documents"
-                  ><FileText /><SidebarLabel>Documents</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/documents">
+                  <FileText /><SidebarLabel>Documents</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>
           <SidebarNavigationItem>
             <SidebarNavigationButton>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/analytics"
-                  ><BarChart3 /><SidebarLabel>Analytics</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/analytics">
+                  <BarChart3 /><SidebarLabel>Analytics</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>
           <SidebarNavigationItem>
             <SidebarNavigationButton>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/notifications"
-                  ><Bell /><SidebarLabel>Notifications</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/notifications">
+                  <Bell /><SidebarLabel>Notifications</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>
           <SidebarNavigationItem>
             <SidebarNavigationButton>
               {#snippet asChild(buttonProps)}
-                <a {...buttonProps()} href="/settings"
-                  ><Settings /><SidebarLabel>Settings</SidebarLabel></a
-                >
+                <a {...buttonProps()} href="/settings">
+                  <Settings /><SidebarLabel>Settings</SidebarLabel>
+                </a>
               {/snippet}
             </SidebarNavigationButton>
           </SidebarNavigationItem>

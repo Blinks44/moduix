@@ -17,9 +17,9 @@
         <h2 {...props()}>System load</h2>
       {/snippet}
     </CardTitle>
-    <CardDescription
-      >Bypasses <code>CardMedia</code> to fully control media framing.</CardDescription
-    >
+    <CardDescription>
+      Bypasses <code>CardMedia</code> to fully control media framing.
+    </CardDescription>
   </CardHeader>
   <CardBody>
     <div class={styles.metric}>

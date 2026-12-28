@@ -17,8 +17,8 @@
       </p>
       <h2>Everyday Markdown</h2>
       <p>
-        Write a normal <code>ul</code> for bullets-no utility class is required. Nested lists use a distinct
-        marker, so their structure stays easy to scan.
+        Write a normal <code>ul</code> for bullets-no utility class is required. Nested lists use a
+        distinct marker, so their structure stays easy to scan.
       </p>
       <ul>
         <li>
@@ -48,7 +48,9 @@
       <h2>Longer blocks stay legible</h2>
       <pre><code>{basicCode}</code></pre>
       <table>
-        <caption> Common content surfaces </caption>
+        <caption>
+          Common content surfaces
+        </caption>
         <thead>
           <tr>
             <th>Element</th>

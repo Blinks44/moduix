@@ -37,9 +37,9 @@
       </DrawerHeader>
       <DrawerBody class={styles.body}>
         <Card size="sm" class={styles.card}>
-          <CardBody
-            ><Button data-no-drag variant="outline">Interactive no-drag region</Button></CardBody
-          >
+          <CardBody>
+            <Button data-no-drag variant="outline">Interactive no-drag region</Button>
+          </CardBody>
         </Card>
       </DrawerBody>
     </DrawerContent>

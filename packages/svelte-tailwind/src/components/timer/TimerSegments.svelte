@@ -25,8 +25,10 @@
 
 <TimerArea {...props} bind:ref>
   {#each types as type, index (`${type}-${index}`)}
-    <TimerItem {type} />{#if index < types.length - 1}<TimerSeparator
-        >{#if typeof separator === 'string'}{separator}{:else}{@render separator()}{/if}</TimerSeparator
-      >{/if}
+    <TimerItem {type} />{#if index < types.length - 1}
+      <TimerSeparator>
+        {#if typeof separator === 'string'}{separator}{:else}{@render separator()}{/if}
+      </TimerSeparator>
+    {/if}
   {/each}
 </TimerArea>

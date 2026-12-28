@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Field, FieldErrorText, FieldHelperText } from '@/components/field';
   import {
     SignaturePad,
@@ -59,11 +59,9 @@
 <Story name="Image Preview" exportName="ImagePreview" asChild>
   <div class="grid justify-items-center gap-4">
     <SignaturePadParts onDrawEnd={handleDrawEnd} />
-    {#if imageUrl}<img
-        class="block h-auto w-70 max-w-full"
-        src={imageUrl}
-        alt="Signature preview"
-      />{/if}
+    {#if imageUrl}
+      <img class="block h-auto w-70 max-w-full" src={imageUrl} alt="Signature preview" />
+    {/if}
   </div>
 </Story>
 
@@ -100,8 +98,8 @@
         {/snippet}
       </SignaturePadContext>
     </SignaturePadRootProvider>
-    <output class="text-sm leading-5 text-muted-foreground"
-      >Paths: {signaturePad().paths.length}</output
-    >
+    <output class="text-sm leading-5 text-muted-foreground">
+      Paths: {signaturePad().paths.length}
+    </output>
   </div>
 </Story>

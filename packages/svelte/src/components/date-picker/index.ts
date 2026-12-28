@@ -43,7 +43,6 @@ export type { DatePickerMonthTableProps } from './DatePickerMonthTable.svelte';
 export type { DatePickerPanelProps } from './DatePickerPanel.svelte';
 export type { DatePickerYearTableProps } from './DatePickerYearTable.svelte';
 export type { DatePickerFieldProps } from './DatePickerField.svelte';
-export type { DatePickerValueTextProps } from './DatePickerValueText.svelte';
 export type { DatePickerRangeFieldProps } from './DatePickerRangeField.svelte';
 
 export type {
@@ -72,6 +71,7 @@ export type {
   DatePickerTableRowProps,
   DatePickerTriggerProps,
   DatePickerValueChangeDetails,
+  DatePickerValueTextProps,
   DatePickerValueTextRenderProps,
   DatePickerViewChangeDetails,
   DatePickerViewControlProps,

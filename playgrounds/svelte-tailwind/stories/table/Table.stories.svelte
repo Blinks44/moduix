@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Badge } from '@/components/badge';
   import { Button } from '@/components/button';
   import { Card, CardBody, CardHeader, CardTitle } from '@/components/card';
@@ -80,9 +80,9 @@
   <div class="w-[min(44rem,calc(100vw-2rem))]">
     <TableScrollArea>
       <Table class="min-w-160">
-        <TableCaption side="top"
-          >A list of recent invoices for the current billing cycle.</TableCaption
-        >
+        <TableCaption side="top">
+          A list of recent invoices for the current billing cycle.
+        </TableCaption>
         <TableHeader>
           <TableRow>
             <TableColumnHeader>Invoice</TableColumnHeader>

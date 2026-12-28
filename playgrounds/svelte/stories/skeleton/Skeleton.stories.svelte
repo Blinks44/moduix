@@ -1,5 +1,5 @@
 <script module lang="ts">
-  import { defineMeta } from '@storybook/addon-svelte-csf';
+  import { defineMeta } from '@storybook/svelte-vite';
   import { Skeleton } from '@/components/skeleton';
   import { Stack } from '@/components/stack';
   import styles from './Skeleton.stories.module.css';
@@ -85,12 +85,9 @@
 </Story>
 
 <Story name="As Child" asChild>
-  <Skeleton height={72} borderRadius="var(--moduix-radius-lg)" class={styles.asChild}
-    >{#snippet asChild(props)}<section
-        {...props()}
-        aria-label="Loading summary"
-      ></section>{/snippet}</Skeleton
-  >
+  <Skeleton height={72} borderRadius="var(--moduix-radius-lg)" class={styles.asChild}>
+    {#snippet asChild(props)}<section {...props()} aria-label="Loading summary"></section>{/snippet}
+  </Skeleton>
 </Story>
 
 <Story name="Custom Styling" asChild>

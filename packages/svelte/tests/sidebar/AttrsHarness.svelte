@@ -23,9 +23,9 @@
 <Sidebar data-probe={probe} data-testid="root">
   <SidebarPanel>
     <SidebarNavigationButton aria-current={current}>Navigation</SidebarNavigationButton>
-    <SidebarNavigationSubButton aria-current={current} href="#nested"
-      >Nested</SidebarNavigationSubButton
-    >
+    <SidebarNavigationSubButton aria-current={current} href="#nested">
+      Nested
+    </SidebarNavigationSubButton>
   </SidebarPanel>
   <SidebarResizeTrigger aria-label={label} />
   <SidebarTrigger aria-label={label} />
