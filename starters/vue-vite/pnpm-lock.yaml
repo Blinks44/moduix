@@ -173,8 +173,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1
       '@moduix/vue':
-        specifier: ^3.4.4
-        version: 3.4.4(@ark-ui/vue@5.40.3(vue@3.5.48(typescript@6.0.3)))(@unpic/core@1.0.3)(unpic@4.2.2)(vue@3.5.48(typescript@6.0.3))
+        specifier: ^3.4.5
+        version: 3.4.5(@ark-ui/vue@5.40.3(vue@3.5.48(typescript@6.0.3)))(@unpic/core@1.0.3)(unpic@4.2.2)(vue@3.5.48(typescript@6.0.3))
       vue:
         specifier: ^3.5.48
         version: 3.5.48(typescript@6.0.3)
@@ -237,8 +237,8 @@ packages:
   '@jridgewell/sourcemap-codec@1.6.0':
     resolution: {integrity: sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw==}
 
-  '@moduix/vue@3.4.4':
-    resolution: {integrity: sha512-DPvkDrbYJe35LFY2KCs60si6mBF7IMEGoUbblqSz4fmY3Ur6dy1qXwq8PfdMVpGUs2+2Ko+NLbhwwA5C/N+VZw==}
+  '@moduix/vue@3.4.5':
+    resolution: {integrity: sha512-ZPl9IE109UZyUEvdbForQD8RYZl0oCON+xFkLnuc2IC3kHupe07O4D7v2N+O6hCJki+YiZZmDZ8vHCOeo7LPQg==}
     peerDependencies:
       '@ark-ui/vue': ^5.40.3
       '@tanstack/charts': ^1.1.0
@@ -1044,7 +1044,7 @@ snapshots:
 
   '@jridgewell/sourcemap-codec@1.6.0': {}
 
-  '@moduix/vue@3.4.4(@ark-ui/vue@5.40.3(vue@3.5.48(typescript@6.0.3)))(@unpic/core@1.0.3)(unpic@4.2.2)(vue@3.5.48(typescript@6.0.3))':
+  '@moduix/vue@3.4.5(@ark-ui/vue@5.40.3(vue@3.5.48(typescript@6.0.3)))(@unpic/core@1.0.3)(unpic@4.2.2)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@ark-ui/vue': 5.40.3(vue@3.5.48(typescript@6.0.3))
       clsx: 2.1.1

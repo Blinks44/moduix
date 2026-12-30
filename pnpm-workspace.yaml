@@ -19,7 +19,7 @@ peerDependencyRules:
 overrides:
   'glob@>=9.0.0 <=14.0.1': '>=14.0.2'
   'ip-address@<=10.7.3': '>=10.7.4'
-  'minimatch@>=7.0.0 <11.0.1': '>=11.0.1'
+  'minimatch@>=7.0.0 <11.0.25': '>=11.0.25'
   'parse5@>=7.0.0 <8.1.1': '>=8.1.1'
   'postcss-selector-parser@>=7.0.0 <7.1.8': '>=7.1.8'
   'semver@>=6.0.0 <6.3.2': '^6.3.2'

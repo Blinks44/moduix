@@ -178,8 +178,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1
       '@moduix/solid':
-        specifier: ^3.4.4
-        version: 3.4.4(@ark-ui/solid@5.40.3(solid-js@1.9.21))(@unpic/core@1.0.3)(solid-js@1.9.21)(unpic@4.2.2)
+        specifier: ^3.4.5
+        version: 3.4.5(@ark-ui/solid@5.40.3(solid-js@1.9.21))(@unpic/core@1.0.3)(solid-js@1.9.21)(unpic@4.2.2)
       solid-js:
         specifier: ^1.9.21
         version: 1.9.21
@@ -316,8 +316,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@moduix/solid@3.4.4':
-    resolution: {integrity: sha512-vS/FeU/0ZH/olxpPcIoXr9aJYpAuqilyeQsp7nqZOoNTjrNuV05VxDU0xoxskFiTJ0qhZQYVX2a7sFkgtAo9fA==}
+  '@moduix/solid@3.4.5':
+    resolution: {integrity: sha512-vH295Juje1qahE5PLCwbhhbUxpg4MHekleskWVTe5pr5EZK53DHBxKA1L0XmXaQ2OfHVOvkFsLf6nnABBTbr+A==}
     peerDependencies:
       '@ark-ui/solid': ^5.40.3
       '@tanstack/charts': ^1.1.0
@@ -1270,7 +1270,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@moduix/solid@3.4.4(@ark-ui/solid@5.40.3(solid-js@1.9.21))(@unpic/core@1.0.3)(solid-js@1.9.21)(unpic@4.2.2)':
+  '@moduix/solid@3.4.5(@ark-ui/solid@5.40.3(solid-js@1.9.21))(@unpic/core@1.0.3)(solid-js@1.9.21)(unpic@4.2.2)':
     dependencies:
       '@ark-ui/solid': 5.40.3(solid-js@1.9.21)
       clsx: 2.1.1

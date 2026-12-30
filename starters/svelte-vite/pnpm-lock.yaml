@@ -173,8 +173,8 @@ importers:
         specifier: ^6.0.1
         version: 6.0.1
       '@moduix/svelte':
-        specifier: ^3.4.4
-        version: 3.4.4(@ark-ui/svelte@5.25.4(svelte@5.63.0))(@unpic/core@1.0.3)(svelte@5.63.0)(unpic@4.2.2)
+        specifier: ^3.4.5
+        version: 3.4.5(@ark-ui/svelte@5.25.4(svelte@5.63.0))(@unpic/core@1.0.3)(svelte@5.63.0)(unpic@4.2.2)
       svelte:
         specifier: ^5.63.0
         version: 5.63.0
@@ -233,8 +233,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@moduix/svelte@3.4.4':
-    resolution: {integrity: sha512-geF2CmYYdBXcFWHjRqGyogSsb9mkkbOkJgNd5BMXU5Bc6SLQNq0yaiHm/iNWJdAhJcgK38FRLP6QpG0Nl+stJA==}
+  '@moduix/svelte@3.4.5':
+    resolution: {integrity: sha512-l/3nkSS5mX9rdt38VBL5vf7rgCKVvNOpg7xONMDKn7xwp2lTw/aYta86rAli2+CLejad3TWzoVxVB5ylZKq9aw==}
     peerDependencies:
       '@ark-ui/svelte': ^5.25.4
       '@tanstack/charts': ^1.1.0
@@ -1009,7 +1009,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@moduix/svelte@3.4.4(@ark-ui/svelte@5.25.4(svelte@5.63.0))(@unpic/core@1.0.3)(svelte@5.63.0)(unpic@4.2.2)':
+  '@moduix/svelte@3.4.5(@ark-ui/svelte@5.25.4(svelte@5.63.0))(@unpic/core@1.0.3)(svelte@5.63.0)(unpic@4.2.2)':
     dependencies:
       '@ark-ui/svelte': 5.25.4(svelte@5.63.0)
       clsx: 2.1.1

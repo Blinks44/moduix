@@ -7,4 +7,4 @@ overrides:
   'semver@>=7.0.0 <7.8.6': '>=7.8.6'
 
 minimumReleaseAgeExclude:
-  - '@moduix/solid-tailwind@3.4.0 || 3.4.4'
+  - '@moduix/solid-tailwind@3.4.5'
