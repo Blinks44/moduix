@@ -170,11 +170,11 @@ importers:
         specifier: ^5.25.4
         version: 5.25.4(svelte@5.63.0)
       '@fontsource-variable/noto-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@moduix/svelte-tailwind':
-        specifier: ^3.4.4
-        version: 3.4.4(@ark-ui/svelte@5.25.4(svelte@5.63.0))(svelte@5.63.0)(tailwindcss@4.3.5)
+        specifier: ^3.4.5
+        version: 3.4.5(@ark-ui/svelte@5.25.4(svelte@5.63.0))(svelte@5.63.0)(tailwindcss@4.3.5)
       svelte:
         specifier: ^5.63.0
         version: 5.63.0
@@ -214,8 +214,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/noto-sans@5.3.1':
-    resolution: {integrity: sha512-0gTcGz9cgdVkek5D/eg611+2tb+cksWMBU76i/FJZmBIUraTDUDJKRiyxWGneubCbOUY1aQURcNzvzMFJBvQug==}
+  '@fontsource-variable/noto-sans@6.0.1':
+    resolution: {integrity: sha512-zl/s0uTGqGF5ghyVh0wxO8ERn2qj5i0DM8dJ4+G4ciSMFQm9V07HaqdXyvz3wsl+13D3yTeDycVtX1janVz2Ng==}
 
   '@internationalized/date@3.12.4':
     resolution: {integrity: sha512-M1dEn4c1U1HsSlaVR8upZtSqvXrTkHDfv18H01uCSJyjVLDxnBR38v/fMxecmlwXKR4i9HeZcmgQAPE6A+aGJQ==}
@@ -239,8 +239,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@moduix/svelte-tailwind@3.4.4':
-    resolution: {integrity: sha512-sgzdbbr/AfmCy5QmPSdQWUBl9UqFfrhb5IdbAunGaIHVMmQU40rxSJqG3u4Nd0YLnQsC8Mz8vS9o+MK8K5FFzg==}
+  '@moduix/svelte-tailwind@3.4.5':
+    resolution: {integrity: sha512-B90YQGDPUPvI8Kg0I2kgZGS0sjqDmmgt7NKe36mtrrEftKjdf/XOKBtC8sR1FQbn/sHfaEg2l4vCAYmYQrrRNg==}
     peerDependencies:
       '@ark-ui/svelte': ^5.25.4
       '@tanstack/charts': ^1.1.0
@@ -1105,7 +1105,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/noto-sans@5.3.1': {}
+  '@fontsource-variable/noto-sans@6.0.1': {}
 
   '@internationalized/date@3.12.4':
     dependencies:
@@ -1134,7 +1134,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@moduix/svelte-tailwind@3.4.4(@ark-ui/svelte@5.25.4(svelte@5.63.0))(svelte@5.63.0)(tailwindcss@4.3.5)':
+  '@moduix/svelte-tailwind@3.4.5(@ark-ui/svelte@5.25.4(svelte@5.63.0))(svelte@5.63.0)(tailwindcss@4.3.5)':
     dependencies:
       '@ark-ui/svelte': 5.25.4(svelte@5.63.0)
       class-variance-authority: 0.7.1

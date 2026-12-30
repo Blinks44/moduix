@@ -170,11 +170,11 @@ importers:
         specifier: ^5.40.3
         version: 5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fontsource-variable/noto-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@moduix/react':
-        specifier: ^3.4.4
-        version: 3.4.4(@ark-ui/react@5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@unpic/core@1.0.3)(@unpic/react@1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(unpic@4.2.2)
+        specifier: ^3.4.5
+        version: 3.4.5(@ark-ui/react@5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@unpic/core@1.0.3)(@unpic/react@1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(unpic@4.2.2)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -215,8 +215,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/noto-sans@5.3.1':
-    resolution: {integrity: sha512-0gTcGz9cgdVkek5D/eg611+2tb+cksWMBU76i/FJZmBIUraTDUDJKRiyxWGneubCbOUY1aQURcNzvzMFJBvQug==}
+  '@fontsource-variable/noto-sans@6.0.1':
+    resolution: {integrity: sha512-zl/s0uTGqGF5ghyVh0wxO8ERn2qj5i0DM8dJ4+G4ciSMFQm9V07HaqdXyvz3wsl+13D3yTeDycVtX1janVz2Ng==}
 
   '@internationalized/date@3.12.4':
     resolution: {integrity: sha512-M1dEn4c1U1HsSlaVR8upZtSqvXrTkHDfv18H01uCSJyjVLDxnBR38v/fMxecmlwXKR4i9HeZcmgQAPE6A+aGJQ==}
@@ -224,8 +224,8 @@ packages:
   '@internationalized/number@3.6.10':
     resolution: {integrity: sha512-3O/Lxb+GVotSWoHnDdAAMk1EZGvONa7hAKr+YCCMsSjpfbCg0Z7Yx1QrQueTCfJR+unaIBQ+yJqrN53WNPwyfA==}
 
-  '@moduix/react@3.4.4':
-    resolution: {integrity: sha512-NckRReVxHoOUQnBsdUYT/LduWYPUbXm7RpCRc/X8n+Pu9rbqAGoGlgBb4MewAkt5SCnAk0Lh3acMecn9PApomw==}
+  '@moduix/react@3.4.5':
+    resolution: {integrity: sha512-YEuQk4eWBvgOHJJLmPiktp6hpqlYGVcNeaEtZ5S+JTwBANc66z5Y+A4TY70j2ZIhkk25zvDvxpzpobvnR4I+mg==}
     peerDependencies:
       '@ark-ui/react': ^5.40.3
       '@tanstack/charts': ^1.1.0
@@ -936,7 +936,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/noto-sans@5.3.1': {}
+  '@fontsource-variable/noto-sans@6.0.1': {}
 
   '@internationalized/date@3.12.4':
     dependencies:
@@ -946,7 +946,7 @@ snapshots:
     dependencies:
       '@swc/helpers': 0.5.23
 
-  '@moduix/react@3.4.4(@ark-ui/react@5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@unpic/core@1.0.3)(@unpic/react@1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(unpic@4.2.2)':
+  '@moduix/react@3.4.5(@ark-ui/react@5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@unpic/core@1.0.3)(@unpic/react@1.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(unpic@4.2.2)':
     dependencies:
       '@ark-ui/react': 5.40.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
