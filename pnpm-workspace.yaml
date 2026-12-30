@@ -49,7 +49,7 @@ catalog:
   '@storybook/react-vite': '^11.1.0'
   '@storybook/svelte-vite': '^11.1.0'
   '@storybook/vue3-vite': '^11.1.0'
-  '@sveltejs/package': '^3.0.3'
+  '@sveltejs/package': '^4.0.1'
   '@sveltejs/vite-plugin-svelte': '^7.4.0'
   '@tailwindcss/vite': '^4.3.5'
   '@tanstack/charts': '^1.6.1'
