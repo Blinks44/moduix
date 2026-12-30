@@ -1,5 +1,12 @@
 # @moduix/vue
 
+## 3.4.5
+
+### Patch Changes
+
+- 2304d75: Keep Popover, Menu, and NavigationMenu borders flush with their panels when global focus styles set an outline offset.
+- 2304d75: Restore missing Vue type declarations for Editable and TimerSegments.
+
 ## 3.4.4
 
 ### Patch Changes
