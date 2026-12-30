@@ -14,7 +14,7 @@ export interface Props extends /* @vue-ignore */ EditableRootProps {
 
 export interface Emits extends /* @vue-ignore */ EditableRootEmits {}
 
-const { activationMode = 'dblclick', class: className } = defineProps<Props>();
+const { activationMode, class: className } = defineProps<Props>();
 defineEmits<Emits>();
 defineSlots<{ default?: () => unknown }>();
 
@@ -26,7 +26,7 @@ const rootClass =
 <template>
   <ArkEditableRoot
     v-bind="attrs"
-    :activation-mode="activationMode"
+    :activation-mode="activationMode ?? 'dblclick'"
     :class="cn(rootClass, className)"
     data-slot="editable-root"
   >

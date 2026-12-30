@@ -132,6 +132,7 @@
     background-color: var(--moduix-popover);
     color: var(--moduix-popover-foreground);
     outline: var(--moduix-border-width-sm) solid var(--moduix-border);
+    outline-offset: 0;
     box-shadow: var(--moduix-shadow-lg);
     transform-origin: top left;
     overscroll-behavior: contain;
@@ -242,6 +243,7 @@
     background-color: var(--moduix-popover);
     color: var(--moduix-popover-foreground);
     outline: var(--moduix-border-width-sm) solid var(--moduix-border);
+    outline-offset: 0;
     box-shadow: var(--moduix-shadow-lg);
     transform-origin: top center;
     transition:

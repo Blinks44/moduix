@@ -23,6 +23,8 @@ updates:
       - dependency-name: '@rsbuild/plugin-solid'
         update-types: ['version-update:semver-major']
     groups:
+      rstest:
+        patterns: ['@rstest/*']
       minor-and-patch:
         update-types:
           - minor

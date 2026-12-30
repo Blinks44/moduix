@@ -10,14 +10,15 @@
 ## State
 
 - `main` ships `@moduix/*@3.4.4` (PRs #188, #190) with updated workspace dependencies (`@ark-ui/*@5.40.3`, `@ark-ui/svelte@5.25.4`, Storybook 11 across all 8 playgrounds, unpinned Vue language tools `3.4.5`, removed upstream Ark/Zag workarounds, `SliderMarker` `[data-in-range]`, and `[data-invalid]` styling for `RatingGroup` and `SignaturePad`).
-- Branch `chore/deps-starters-and-solid` (ready for review/PR):
-  - Updated workspace `solid-js` to `1.9.21` (supersedes Dependabot PR #189).
-  - Updated all 8 `starters/*` minor/patch dependencies and lockfiles (`@moduix/*@3.4.4`, `@ark-ui/*@5.40.3`/`5.25.4`, `vite@8.4.6`, `svelte@5.63.0`, `vue@3.5.48`, `solid-js@1.9.21`, `vue-tsc@3.4.5`, Vite plugins, and `@fontsource-variable/noto-sans@5.3.1`; supersedes Dependabot PR #191).
+- PR #192 merged the Solid and starter dependency updates into `main`.
+- `fix/popup-outline-offset` pins decorative outlines to the panel edge in Popover, Menu, and NavigationMenu across all eight adapters. A patch changeset covers all eight packages.
+- PR #198 also covers Dependabot #193 through #197. Rstest packages move together to 1.0.0, JetBrains Mono to 6.0.1, and both Svelte adapters use @sveltejs/package 4.0.1 with the existing npm layout and registry aliases. Workspace builds use Node 24.22+ on the 24.x line.
+- Vue builds now fail on declaration diagnostics. Editable and TimerSegments ship declarations again in both variants.
 
 ## Next step
 
-1. Review, commit, and open a PR for `chore/deps-starters-and-solid` into `main` (which supersedes open Dependabot PRs #189 and #191).
-2. Evaluate deferred major upgrades separately when ecosystem peers align: `@rstest/*@1.0` (waits for stable `@rsbuild/core@2.4`), `@sveltejs/package@4` (requires TS 7), and `solid-js@2` (waits for `@ark-ui/solid` and `@tanstack/charts` v2 support).
+1. Review #198 and merge after CI. Then review the Changesets release PR.
+2. Revisit Solid 2 when Ark UI and TanStack Charts support it.
 
 ## Open questions
 

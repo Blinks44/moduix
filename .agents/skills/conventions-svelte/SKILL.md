@@ -112,14 +112,13 @@ Use this skill for JS/TS Svelte work in this repo. The adapter targets Svelte 5 
 
 ## Tooling
 
-- The npm package ships Svelte source, not compiled JavaScript: `svelte-package --input src`
-  publishes `.svelte` files (keeping `lang="ts"`, as Ark Svelte does), compiled `.ts`, `.d.ts` from
-  svelte2tsx, and copies CSS Modules as-is. Consumers compile with their own Svelte version, which
-  keeps SvelteKit SSR working. Do not move the package to Rslib or precompile components.
-- `svelte.config.js` declares top-level `alias` entries with absolute paths (`@/lib/moduix`, then
-  `@`); svelte-package rewrites them to relative imports. Keep the registry aliases in source.
-- `scripts/copy-foundation-styles.mjs` copies foundation styles and presets into `dist`
-  (`--no-reset` in the Tailwind package). svelte-package's `.svelte-kit/` temp dir is gitignored.
+- Both packages run `scripts/build-svelte.mjs` with `@sveltejs/package` v4. Consumers compile the
+  published Svelte source. Keep `dist/components` stable for Tailwind scans and public export paths.
+  The build merges runtime and declaration trees, keeps `.svelte.d.ts` filenames, and copies
+  foundation styles and presets based on the package exports.
+- Keep `@/lib/moduix/` imports in registry source. `scripts/build-svelte.mjs` rewrites them to
+  relative paths in published files and fails if any `@/` alias remains (the v4 packager only
+  rewrites package `#` imports).
 - `tsc:check` runs `svelte-check --fail-on-warnings`; it type-checks `.svelte` markup and scripts.
   Svelte compiler warnings (a11y, unused state) therefore fail the check; fix them instead of
   suppressing them, or add a `svelte-ignore` with the reason for an intentional Ark pattern.
@@ -139,9 +138,9 @@ Use this skill for JS/TS Svelte work in this repo. The adapter targets Svelte 5 
   `tests/ssr.test.ts` renders every fixture with `render` from `svelte/server` in the Node project.
   The Browser Mode project compiles only client code, so the Vue-style in-browser hydration test is
   not portable; hydration is checked in a real SvelteKit consumer (starter or one-off build).
-- Playground stories are `.stories.svelte` files using `defineMeta` from
-  `@storybook/addon-svelte-csf`. Mark every composed story `<Story name="Basic" asChild>`: without
-  `asChild` the addon renders the children inside the meta `component`, nesting a second root.
+- Playground stories are `.stories.svelte` files using `defineMeta` from `@storybook/svelte-vite`.
+  Mark every composed story `<Story name="Basic" asChild>`: without `asChild` the addon renders the
+  children inside the meta `component`, nesting a second root.
   Name stories with spaces (`"Disabled Item"`) so ids match the React exports
   (`components-accordion--disabled-item`), and keep data, layout, and demo classes identical.
   Shared story data and repeated item lists go in sibling `.ts` and `.svelte` files.

@@ -41,6 +41,7 @@
     color: var(--moduix-popover-foreground);
     /* An outline instead of a border lets MenuArrow paint over the edge and join it. */
     outline: var(--moduix-border-width-sm) solid var(--moduix-border);
+    outline-offset: 0;
     box-shadow: var(--moduix-shadow-lg);
     transform-origin: var(--transform-origin);
 

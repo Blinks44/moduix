@@ -15,28 +15,25 @@ const VNodeOutlet = defineComponent((props: { value: VNodeChild }) => () => prop
 </script>
 
 <script setup lang="ts">
-import { useAttrs } from 'vue';
+import { computed, useAttrs } from 'vue';
 import TimerArea from './TimerArea.vue';
 import TimerItem from './TimerItem.vue';
 import TimerSeparator from './TimerSeparator.vue';
 
 defineOptions({ inheritAttrs: false });
 
-const {
-  class: className,
-  separator = ':',
-  types = ['hours', 'minutes', 'seconds'] as TimerItemProps['type'][],
-} = defineProps<Props>();
+const { class: className, separator = ':', types } = defineProps<Props>();
 defineSlots<{ default?: never }>();
 
 const attrs = useAttrs();
+const segments = computed<TimerItemProps['type'][]>(() => types ?? ['hours', 'minutes', 'seconds']);
 </script>
 
 <template>
   <TimerArea v-bind="attrs" :class="className">
-    <template v-for="(type, index) in types" :key="`${type}-${index}`">
+    <template v-for="(type, index) in segments" :key="`${type}-${index}`">
       <TimerItem :type="type" />
-      <TimerSeparator v-if="index < types.length - 1">
+      <TimerSeparator v-if="index < segments.length - 1">
         <VNodeOutlet :value="separator" />
       </TimerSeparator>
     </template>

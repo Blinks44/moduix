@@ -493,10 +493,10 @@
     "access": "public"
   },
   "scripts": {
-    "build": "svelte-package --input src && node ../../scripts/copy-foundation-styles.mjs --no-reset",
-    "build:dev": "svelte-package --input src && node ../../scripts/copy-foundation-styles.mjs --no-reset",
+    "build": "node ../../scripts/build-svelte.mjs",
+    "build:dev": "node ../../scripts/build-svelte.mjs",
     "check:package": "publint",
-    "dev": "svelte-package --input src --watch",
+    "dev": "node ../../scripts/build-svelte.mjs --watch",
     "test": "rstest run",
     "test:watch": "rstest --watch",
     "tsc:check": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings"
