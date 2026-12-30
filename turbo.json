@@ -3,12 +3,24 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "inputs": ["$TURBO_DEFAULT$", ".env*", "$TURBO_ROOT$/packages/foundation/src/**"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env*",
+        "$TURBO_ROOT$/packages/foundation/src/**",
+        "$TURBO_ROOT$/scripts/build-svelte.mjs",
+        "$TURBO_ROOT$/scripts/copy-foundation-styles.mjs"
+      ],
       "outputs": ["dist/**", "doc_build/**", ".wrangler/deploy/**"]
     },
     "build:dev": {
       "dependsOn": ["^build:dev"],
-      "inputs": ["$TURBO_DEFAULT$", ".env*", "$TURBO_ROOT$/packages/foundation/src/**"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        ".env*",
+        "$TURBO_ROOT$/packages/foundation/src/**",
+        "$TURBO_ROOT$/scripts/build-svelte.mjs",
+        "$TURBO_ROOT$/scripts/copy-foundation-styles.mjs"
+      ],
       "outputs": ["dist/**"]
     },
     "dev": {

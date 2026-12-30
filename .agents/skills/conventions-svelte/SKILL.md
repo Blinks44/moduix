@@ -112,14 +112,12 @@ Use this skill for JS/TS Svelte work in this repo. The adapter targets Svelte 5 
 
 ## Tooling
 
-- The npm package ships Svelte source, not compiled JavaScript: `svelte-package --input src`
-  publishes `.svelte` files (keeping `lang="ts"`, as Ark Svelte does), compiled `.ts`, `.d.ts` from
-  svelte2tsx, and copies CSS Modules as-is. Consumers compile with their own Svelte version, which
-  keeps SvelteKit SSR working. Do not move the package to Rslib or precompile components.
-- `svelte.config.js` declares top-level `alias` entries with absolute paths (`@/lib/moduix`, then
-  `@`); svelte-package rewrites them to relative imports. Keep the registry aliases in source.
-- `scripts/copy-foundation-styles.mjs` copies foundation styles and presets into `dist`
-  (`--no-reset` in the Tailwind package). svelte-package's `.svelte-kit/` temp dir is gitignored.
+- Both packages run `scripts/build-svelte.mjs` with `@sveltejs/package` v4. Consumers compile the
+  published Svelte source. Keep `dist/components` stable for Tailwind scans and public export paths.
+  The build merges runtime and declaration trees and keeps `.svelte.d.ts` filenames.
+- Keep `@/lib/moduix/` imports in registry source. The build rewrites them to relative paths in
+  published files. The v4 packager only rewrites package import aliases starting with `#`.
+- `scripts/copy-foundation-styles.mjs` copies styles and presets based on the package exports.
 - `tsc:check` runs `svelte-check --fail-on-warnings`; it type-checks `.svelte` markup and scripts.
   Svelte compiler warnings (a11y, unused state) therefore fail the check; fix them instead of
   suppressing them, or add a `svelte-ignore` with the reason for an intentional Ark pattern.
