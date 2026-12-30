@@ -42,6 +42,13 @@ export default defineConfig({
           tsconfigPath: './tsconfig.build.json',
           cleanVueFileName: false,
           pathsToAliases: true,
+          afterDiagnostic(diagnostics) {
+            if (diagnostics.length) {
+              throw new Error(
+                'Vue declaration generation failed. See the TypeScript diagnostics above.',
+              );
+            }
+          },
         }),
       ],
     },
