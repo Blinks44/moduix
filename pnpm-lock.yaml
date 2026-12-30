@@ -210,8 +210,8 @@ catalogs:
       specifier: ^1.1.4
       version: 1.1.4
     '@rstest/adapter-rslib':
-      specifier: 0.12.6
-      version: 0.12.6
+      specifier: 1.0.0
+      version: 1.0.0
     '@rstest/browser':
       specifier: 0.12.6
       version: 0.12.6
@@ -443,7 +443,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -519,7 +519,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -592,7 +592,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -656,7 +656,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -827,7 +827,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -900,7 +900,7 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
+        version: 1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)
       '@rstest/browser':
         specifier: 'catalog:'
         version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
@@ -3451,15 +3451,12 @@ packages:
   '@rspress/shared@2.2.1':
     resolution: {integrity: sha512-xV9LJy48c54JoGq/Qk6viKFB1oCxQ2AJuXQONJCnyM1rn1qdiehoWMR/4P3QZHP0+uDVA3opOtaf3a0PS7yLCA==}
 
-  '@rstest/adapter-rslib@0.12.6':
-    resolution: {integrity: sha512-nU30P6gen7NF2BJVfzVkbZDg2F/jodO3RZutvOv7mlqnQS7OM/JoX/d5GzerpKSNi93K/1q/7NCRwASmvxVj3Q==}
+  '@rstest/adapter-rslib@1.0.0':
+    resolution: {integrity: sha512-Si8H2ctolD43d9jZNUQzxujSvAOA36m6smBVbsG8kfYBAb1s2iriEGnxnpCZcz8TPFO16xpAo7BIDXY36BJs5w==}
+    engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@rslib/core': '>=0.18.6 || ^1.0.0-0'
-      '@rstest/core': ^0.12.0
-      typescript: ^5.0.0 || ^6.0.0 || ^7.0.0
-    peerDependenciesMeta:
-      typescript:
-        optional: true
+      '@rstest/core': ^1.0.0
 
   '@rstest/browser@0.12.6':
     resolution: {integrity: sha512-QnU6e52qV+zC2fA3iJC4KbmEYPG5A/a4qt6s61FhGEyicUVxkNiicb0US1KV8GNrc2JmFBViXKp8vB9hFFSG2Q==}
@@ -10343,19 +10340,15 @@ snapshots:
       - core-js
       - supports-color
 
-  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)':
+  '@rstest/adapter-rslib@1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)':
     dependencies:
       '@rslib/core': 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
       '@rstest/core': 0.12.6
-    optionalDependencies:
-      typescript: 6.0.3
 
-  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)':
+  '@rstest/adapter-rslib@1.0.0(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)':
     dependencies:
       '@rslib/core': 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/core': 0.12.6
-    optionalDependencies:
-      typescript: 7.1.2
 
   '@rstest/browser@0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)':
     dependencies:
