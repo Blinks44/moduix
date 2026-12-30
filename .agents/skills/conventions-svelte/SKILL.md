@@ -138,9 +138,9 @@ Use this skill for JS/TS Svelte work in this repo. The adapter targets Svelte 5 
   `tests/ssr.test.ts` renders every fixture with `render` from `svelte/server` in the Node project.
   The Browser Mode project compiles only client code, so the Vue-style in-browser hydration test is
   not portable; hydration is checked in a real SvelteKit consumer (starter or one-off build).
-- Playground stories are `.stories.svelte` files using `defineMeta` from
-  `@storybook/addon-svelte-csf`. Mark every composed story `<Story name="Basic" asChild>`: without
-  `asChild` the addon renders the children inside the meta `component`, nesting a second root.
+- Playground stories are `.stories.svelte` files using `defineMeta` from `@storybook/svelte-vite`.
+  Mark every composed story `<Story name="Basic" asChild>`: without `asChild` the addon renders the
+  children inside the meta `component`, nesting a second root.
   Name stories with spaces (`"Disabled Item"`) so ids match the React exports
   (`components-accordion--disabled-item`), and keep data, layout, and demo classes identical.
   Shared story data and repeated item lists go in sibling `.ts` and `.svelte` files.
