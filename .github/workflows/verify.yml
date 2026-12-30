@@ -79,7 +79,7 @@ jobs:
           }
 
           GLOBAL_RE='^(package\.json|pnpm-lock\.yaml|pnpm-workspace\.yaml|turbo\.json|tsconfig.*\.json|\.github/workflows/verify\.yml)$'
-          PACKAGES_RE='^(packages/|\.size-limit\.mjs$|scripts/(check-css-modules|check-exports|build-svelte|copy-foundation-styles|bundle-foundation-registry)\.mjs$)'
+          PACKAGES_RE='^(packages/|\.size-limit\.mjs$|scripts/(check-css-modules|check-exports|build-svelte|bundle-foundation-registry)\.mjs$)'
           REACT_RE='^packages/(react|react-tailwind|foundation)/'
           STARTERS_RE='^(starters/|scripts/check-starters\.mjs$|\.github/workflows/verify\.yml$)'
 

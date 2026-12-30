@@ -20,5 +20,5 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src", "svelte.config.js", "rstest.config.ts", "rstest.browser.setup.ts", "tests"]
+  "include": ["src", "rstest.config.ts", "rstest.browser.setup.ts", "tests"]
 }

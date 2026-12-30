@@ -7,8 +7,7 @@
         "$TURBO_DEFAULT$",
         ".env*",
         "$TURBO_ROOT$/packages/foundation/src/**",
-        "$TURBO_ROOT$/scripts/build-svelte.mjs",
-        "$TURBO_ROOT$/scripts/copy-foundation-styles.mjs"
+        "$TURBO_ROOT$/scripts/build-svelte.mjs"
       ],
       "outputs": ["dist/**", "doc_build/**", ".wrangler/deploy/**"]
     },
@@ -18,8 +17,7 @@
         "$TURBO_DEFAULT$",
         ".env*",
         "$TURBO_ROOT$/packages/foundation/src/**",
-        "$TURBO_ROOT$/scripts/build-svelte.mjs",
-        "$TURBO_ROOT$/scripts/copy-foundation-styles.mjs"
+        "$TURBO_ROOT$/scripts/build-svelte.mjs"
       ],
       "outputs": ["dist/**"]
     },

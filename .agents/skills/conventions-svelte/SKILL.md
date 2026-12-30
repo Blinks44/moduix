@@ -114,10 +114,11 @@ Use this skill for JS/TS Svelte work in this repo. The adapter targets Svelte 5 
 
 - Both packages run `scripts/build-svelte.mjs` with `@sveltejs/package` v4. Consumers compile the
   published Svelte source. Keep `dist/components` stable for Tailwind scans and public export paths.
-  The build merges runtime and declaration trees and keeps `.svelte.d.ts` filenames.
-- Keep `@/lib/moduix/` imports in registry source. The build rewrites them to relative paths in
-  published files. The v4 packager only rewrites package import aliases starting with `#`.
-- `scripts/copy-foundation-styles.mjs` copies styles and presets based on the package exports.
+  The build merges runtime and declaration trees, keeps `.svelte.d.ts` filenames, and copies
+  foundation styles and presets based on the package exports.
+- Keep `@/lib/moduix/` imports in registry source. `scripts/build-svelte.mjs` rewrites them to
+  relative paths in published files and fails if any `@/` alias remains (the v4 packager only
+  rewrites package `#` imports).
 - `tsc:check` runs `svelte-check --fail-on-warnings`; it type-checks `.svelte` markup and scripts.
   Svelte compiler warnings (a11y, unused state) therefore fail the check; fix them instead of
   suppressing them, or add a `svelte-ignore` with the reason for an intentional Ark pattern.
