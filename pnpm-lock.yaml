@@ -213,8 +213,8 @@ catalogs:
       specifier: 0.12.6
       version: 0.12.6
     '@rstest/browser':
-      specifier: 0.12.6
-      version: 0.12.6
+      specifier: 1.0.0
+      version: 1.0.0
     '@rstest/core':
       specifier: 0.12.6
       version: 0.12.6
@@ -446,7 +446,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -522,7 +522,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -595,7 +595,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -659,7 +659,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -708,7 +708,7 @@ importers:
         version: 2.0.1(@babel/core@7.29.7(supports-color@10.2.2))(@rsbuild/core@2.3.10)(postcss@8.5.35)(pug@3.0.4)(svelte@5.63.0)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -769,7 +769,7 @@ importers:
         version: 2.0.5(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.23))(webpack@5.109.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -830,7 +830,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -903,7 +903,7 @@ importers:
         version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
         version: 0.12.6
@@ -3461,12 +3461,12 @@ packages:
       typescript:
         optional: true
 
-  '@rstest/browser@0.12.6':
-    resolution: {integrity: sha512-QnU6e52qV+zC2fA3iJC4KbmEYPG5A/a4qt6s61FhGEyicUVxkNiicb0US1KV8GNrc2JmFBViXKp8vB9hFFSG2Q==}
+  '@rstest/browser@1.0.0':
+    resolution: {integrity: sha512-/SeWRPqZnuzFJOy3yGbHddCdHZ1lxxSCvKfRnP9SeLVnaRzL/D6ZjREJ8IePwqWbtw+ORUFlOFuB0rrrE5Fr3g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      '@rstest/core': 0.12.6
-      playwright: ^1.49.1
+      '@rstest/core': 1.0.0
+      playwright: ^1.52.0
     peerDependenciesMeta:
       playwright:
         optional: true
@@ -8360,6 +8360,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   wsl-utils@1.0.0:
     resolution: {integrity: sha512-Hl0ZOAs672vg+06kfujwRhoS6/jehvULrlFkuF2dRu6pHgA8U06h3xqNIqNNU1LTXPcedxByAR4GS6pwQK0mgA==}
     engines: {node: '>=20'}
@@ -10357,7 +10369,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.1.2
 
-  '@rstest/browser@0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)':
+  '@rstest/browser@1.0.0(@rstest/core@0.12.6)(playwright@1.66.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rstest/core': 0.12.6
@@ -10367,7 +10379,7 @@ snapshots:
       pixelmatch: 5.3.0
       pngjs: 6.0.0
       sirv: 3.0.2
-      ws: 8.23.1
+      ws: 8.23.4
     optionalDependencies:
       playwright: 1.66.1
     transitivePeerDependencies:
@@ -16118,6 +16130,8 @@ snapshots:
       strip-ansi: 6.0.1
 
   ws@8.23.1: {}
+
+  ws@8.23.4: {}
 
   wsl-utils@1.0.0:
     dependencies:

@@ -43,7 +43,7 @@ catalog:
   '@rsbuild/plugin-vue': '^2.0.1'
   '@rslib/core': '^1.1.4'
   '@rstest/adapter-rslib': '0.12.6'
-  '@rstest/browser': '0.12.6'
+  '@rstest/browser': '1.0.0'
   '@rstest/core': '0.12.6'
   '@solidjs/testing-library': '^0.8.10'
   '@storybook/react-vite': '^11.1.0'
