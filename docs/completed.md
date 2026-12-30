@@ -30,3 +30,7 @@ Concise record of recently completed milestones, actual verification, and remain
 - **2026-12-30 - Popup outline offsets**
   - Popover, Menu, and NavigationMenu keep decorative outlines flush with their panels across all eight adapters. Chromium keyboard checks on isolated panels confirmed that a base focus offset of 2px no longer shifts the 1px outline.
   - Passed formatting, lint, type checks (25/25), CSS Modules parity, 289 focused tests, registry generation and inspection of all 24 affected entries, and changeset status (eight patches).
+
+- **2026-12-30 - Rstest 1, Svelte packaging v4, JetBrains Mono 6, and Vue declarations (#198)**
+  - Updated all three Rstest packages together and grouped future Dependabot updates. Preserved Svelte package exports, Tailwind scan paths, and registry imports. Fixed missing Editable and TimerSegments declarations in both Vue variants and made declaration diagnostics fail the build.
+  - Verified frozen installation, formatting, lint, type checks (25/25), exports, CSS parity, all eight test suites (6,712 passed, two skipped), both Svelte watch builds, local tarballs in both Svelte starters, and a Vue consumer fixture with positive and negative type checks.
