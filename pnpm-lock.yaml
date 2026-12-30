@@ -216,8 +216,8 @@ catalogs:
       specifier: 0.12.6
       version: 0.12.6
     '@rstest/core':
-      specifier: 0.12.6
-      version: 0.12.6
+      specifier: 1.0.0
+      version: 1.0.0
     '@solidjs/testing-library':
       specifier: ^0.8.10
       version: 0.8.10
@@ -443,13 +443,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@1.0.0)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@tanstack/charts':
         specifier: 'catalog:'
         version: 1.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(svelte@5.63.0)(vue@3.5.48(typescript@7.1.2))
@@ -519,13 +519,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@1.0.0)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@tanstack/charts':
         specifier: 'catalog:'
         version: 1.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(svelte@5.63.0)(vue@3.5.48(typescript@7.1.2))
@@ -592,13 +592,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@1.0.0)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@solidjs/testing-library':
         specifier: 'catalog:'
         version: 0.8.10(solid-js@1.9.21)
@@ -656,13 +656,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@1.0.0)(typescript@7.1.2)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@solidjs/testing-library':
         specifier: 'catalog:'
         version: 0.8.10(solid-js@1.9.21)
@@ -708,10 +708,10 @@ importers:
         version: 2.0.1(@babel/core@7.29.7(supports-color@10.2.2))(@rsbuild/core@2.3.10)(postcss@8.5.35)(pug@3.0.4)(svelte@5.63.0)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@sveltejs/package':
         specifier: 'catalog:'
         version: 3.0.3(svelte@5.63.0)(typescript@6.0.3)
@@ -769,10 +769,10 @@ importers:
         version: 2.0.5(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.23))(webpack@5.109.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.35))
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@sveltejs/package':
         specifier: 'catalog:'
         version: 3.0.3(svelte@5.63.0)(typescript@6.0.3)
@@ -827,13 +827,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@1.0.0)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@tanstack/charts':
         specifier: 'catalog:'
         version: 1.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(svelte@5.63.0)(vue@3.5.48(typescript@6.0.3))
@@ -900,13 +900,13 @@ importers:
         version: 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
       '@rstest/adapter-rslib':
         specifier: 'catalog:'
-        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)
+        version: 0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@1.0.0)(typescript@6.0.3)
       '@rstest/browser':
         specifier: 'catalog:'
-        version: 0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)
+        version: 0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)
       '@rstest/core':
         specifier: 'catalog:'
-        version: 0.12.6
+        version: 1.0.0
       '@tanstack/charts':
         specifier: 'catalog:'
         version: 1.6.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(solid-js@1.9.21)(svelte@5.63.0)(vue@3.5.48(typescript@6.0.3))
@@ -3261,6 +3261,16 @@ packages:
       core-js:
         optional: true
 
+  '@rsbuild/core@2.4.0-rc.0':
+    resolution: {integrity: sha512-ahwbOOZzfmzyQz2a7hwjZkjL17ue+GwluYr471cRm2em1rQwpxzaIfVAGuh3lI86eNkeGsCqOznNfz+PQw7IIA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    hasBin: true
+    peerDependencies:
+      core-js: '>= 3.0.0'
+    peerDependenciesMeta:
+      core-js:
+        optional: true
+
   '@rsbuild/plugin-babel@1.2.1':
     resolution: {integrity: sha512-6Zad7Ff/RUNc91AtftemJcJ1wcZRGOiwuJy349qlLJl9F++oRYwUhx+MxLSpNnVeIywWx2mKdZZBtD1hLqfj9w==}
     peerDependencies:
@@ -3336,13 +3346,29 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
+  '@rspack/binding-darwin-arm64@2.4.0-rc.0':
+    resolution: {integrity: sha512-jDNUkPhnQdlgq5lY70UlMzj/40VbhCdhvTzfBHB72QX6k6jgT16SjiazLnYUqA+RH4ujAqDn6zCcFs68/O4SQg==}
+    cpu: [arm64]
+    os: [darwin]
+
   '@rspack/binding-darwin-x64@2.3.7':
     resolution: {integrity: sha512-qYvKOfAFBUWCJDGvJXWA58+WZXY0Aw+0vLpU7CIvL4+CGJnrLNNZ1j6llTDJp1OmRvA8Nb8XI+h2iIeM3dLy1Q==}
     cpu: [x64]
     os: [darwin]
 
+  '@rspack/binding-darwin-x64@2.4.0-rc.0':
+    resolution: {integrity: sha512-6cot3WX2NykJotqYuGMxK00ai/CD8zz/fZ0F2itQJIvy/F+WSp+HMNkDQJHWdXpM6wAQK4B3HPH1wSdtHSRNdA==}
+    cpu: [x64]
+    os: [darwin]
+
   '@rspack/binding-linux-arm64-gnu@2.3.7':
     resolution: {integrity: sha512-O77j/y+6OqWb6efrZPNsLkH/xXqH6vhLzj0reQWz2B0rXwrOOTD9/ssnnxpjsMkObRHOVV1+zeFt4bTu8d63jw==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-arm64-gnu@2.4.0-rc.0':
+    resolution: {integrity: sha512-7RmxISZl7gF9zrmPcbcHsxEGaz0ZDAgyZX2xF+oBkyT1rfJyd+ratJU1ibkVUJcL2BdBc2tsmducJrV0yU3WPQ==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
@@ -3353,8 +3379,20 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rspack/binding-linux-arm64-musl@2.4.0-rc.0':
+    resolution: {integrity: sha512-ZH5z1JPnLDyhc+NAXgtsYSeTPF5+Hh1XG940pAyebZmmBQh6KmkoTGCQl9p+JGDtuX5gZ/1BDdcVaSjWRCioMA==}
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
   '@rspack/binding-linux-ppc64-gnu@2.3.7':
     resolution: {integrity: sha512-O7rWmhU45AegzRJX6R6y3V3tt2BxUx+465pZk3VAO4Rz+6+u9UfXFXFFuUPggi2lxXU6tmP/vZYr3BMEFkGlGQ==}
+    cpu: [ppc64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-ppc64-gnu@2.4.0-rc.0':
+    resolution: {integrity: sha512-rX2kVWjYLjvZykNnDCQ9Dsoj5Tx7iZIMONO9VRBn0zOnrDl5F4k+tzWRb7XkIhtVvJaHIj2fP+MraPWEx4otVA==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
@@ -3365,8 +3403,20 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rspack/binding-linux-riscv64-gnu@2.4.0-rc.0':
+    resolution: {integrity: sha512-rUNe/bQiK4AWHGWDiBuZPXgeL3O89aqBV+t1uRYbs9vSilyGeSFbbsxIdgSyt6I0SUKmJj5MjNxqtGSJc3tqew==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
   '@rspack/binding-linux-riscv64-musl@2.3.7':
     resolution: {integrity: sha512-imAdb2fymmdo028HPYBZ8Oea3x8uqmPVn7Qsv5DVxz+JaXfBDG6Q7AjVkYVAHnKS3Km4eG4SvJw2i4SVB+6/WQ==}
+    cpu: [riscv64]
+    os: [linux]
+    libc: [musl]
+
+  '@rspack/binding-linux-riscv64-musl@2.4.0-rc.0':
+    resolution: {integrity: sha512-vOFbj49s182iZTtHo8kBc6CrkEpgJn+4HX2kY0TWZV60bI8NteYYuNNvSdJmhg7kcOQ8M8m2LqRMk7eXGRTJdw==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
@@ -3377,8 +3427,20 @@ packages:
     os: [linux]
     libc: [glibc]
 
+  '@rspack/binding-linux-s390x-gnu@2.4.0-rc.0':
+    resolution: {integrity: sha512-sAVvwmftzAo70pY3kfc6pSkWa75v5239GaAaS2fGAyKxqKEeMK0Q/V6mf8Gn2+Za4ouQpr6TN2Zlr5DODhKPnw==}
+    cpu: [s390x]
+    os: [linux]
+    libc: [glibc]
+
   '@rspack/binding-linux-x64-gnu@2.3.7':
     resolution: {integrity: sha512-ehPKsAY6AbnYYB/yk9nJKBZG8YfKW+1oURtyuYjNS3/kcZXA41eEzVEZ0sSkYQlfZa5iQm2BRhMAasQX4nHWQA==}
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  '@rspack/binding-linux-x64-gnu@2.4.0-rc.0':
+    resolution: {integrity: sha512-BJHWzMWru/FV0zyne707j2iNTMXZccRm1qOE0KrRzxKZqTRaHvqVqcEv/drYnm4y8fPOc4OICfVq49MbwNIgTw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -3389,12 +3451,27 @@ packages:
     os: [linux]
     libc: [musl]
 
+  '@rspack/binding-linux-x64-musl@2.4.0-rc.0':
+    resolution: {integrity: sha512-mUD9rEv5XdrwNfD+5vuz1PEy9T2sTpkgPqGFAuD8vKebpVRcRx//c5v5BGQUn7qE5ZhYW1X6rRkYtnGnA9ruMA==}
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
   '@rspack/binding-wasm32-wasi@2.3.7':
     resolution: {integrity: sha512-7cnWrQqtl+qcYOJSx5Xkr9V0gKeuujFcTGlBbCxWen+KUD4Y3lAUY3aUxS7x1GT/kfsiptB/3ovF4e+pCFQHDw==}
     cpu: [wasm32]
 
+  '@rspack/binding-wasm32-wasi@2.4.0-rc.0':
+    resolution: {integrity: sha512-nA6/KH7MyCYsew1q8Sknx4CsvnALhuFkP5MV4Pz0FM9IV3LhUWa/KfE+O6BqDt4qDUUH+XDNhcRvrs/2I6otsA==}
+    cpu: [wasm32]
+
   '@rspack/binding-win32-arm64-msvc@2.3.7':
     resolution: {integrity: sha512-kCZtLUQ0SiAAsvrWMWbS6RQk6VED1iMFHGc5XkvVg7nX6o3Ww7NNjiEIJqyg4W7ucgXhtRMcmqDjk2q8xe6ImA==}
+    cpu: [arm64]
+    os: [win32]
+
+  '@rspack/binding-win32-arm64-msvc@2.4.0-rc.0':
+    resolution: {integrity: sha512-TEr+xrVbgxBo4C6siaM9Bh1w03T0wSpac3YKy8SnQ6HmDAjkxU/GkG90vuGuXAiivyeKf/6l/DdYJPRnY9vMTQ==}
     cpu: [arm64]
     os: [win32]
 
@@ -3403,16 +3480,41 @@ packages:
     cpu: [ia32]
     os: [win32]
 
+  '@rspack/binding-win32-ia32-msvc@2.4.0-rc.0':
+    resolution: {integrity: sha512-98XFs17pm3u2ve2zjjaa2RQe0uXHqEhdVFjFUyT4bGraBo2slYcdIsX955a0FjTnx7NOk63JYLjx7WgLqiRLRA==}
+    cpu: [ia32]
+    os: [win32]
+
   '@rspack/binding-win32-x64-msvc@2.3.7':
     resolution: {integrity: sha512-JFKxwuFAB4fwHUEw76tCtsqY5ZZDJaeN3viKQAvrYJSZ5jtVAW0Sq70VtOx1lzHVpkZQkp93vGIAdnn2cNHg8A==}
+    cpu: [x64]
+    os: [win32]
+
+  '@rspack/binding-win32-x64-msvc@2.4.0-rc.0':
+    resolution: {integrity: sha512-l/gKw0fJH2J8xCO4uw1Vrbpn/WEH0tuqkLvVHAepFh3BvE9i9HEKpm2nXEFM6ygHCPQdBdSs8ptASQGnem/YYg==}
     cpu: [x64]
     os: [win32]
 
   '@rspack/binding@2.3.7':
     resolution: {integrity: sha512-lMHhmXZ56jQrnEw+Kp9HAJh10B93e+40faL+k6oVCzA8g1kqL/HpI1IzyAZBm8rXM3xXbVIlaDjafqmS9FB2vQ==}
 
+  '@rspack/binding@2.4.0-rc.0':
+    resolution: {integrity: sha512-s33ulLBJGZGPKsyDtrY/KGfO3aCLrwzS+uJyIsRsHffdoncNtCLu/hw3DbQU9P+jkgRJI1jXT7LqwwV4eBgNlA==}
+
   '@rspack/core@2.3.7':
     resolution: {integrity: sha512-x6t5d6jq3o3hlzwj9DDhogjxqAB63nygS/gAPtDsUN61JTHZHdkieDZQoCfTbxFwuKnfcLJb/oTqwY9P1bNUQQ==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+    peerDependencies:
+      '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
+      '@swc/helpers': ^0.5.23
+    peerDependenciesMeta:
+      '@module-federation/runtime-tools':
+        optional: true
+      '@swc/helpers':
+        optional: true
+
+  '@rspack/core@2.4.0-rc.0':
+    resolution: {integrity: sha512-Hyl/Xb8J5XdnZMaFLS06U3mLL6nUzFDWmxm0fmlt+fHW0vjVCV3QA7S6MmXuNBqARN7EyaEHTMzUlIb0AfMPUQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       '@module-federation/runtime-tools': ^0.24.1 || ^2.0.0
@@ -3471,12 +3573,12 @@ packages:
       playwright:
         optional: true
 
-  '@rstest/core@0.12.6':
-    resolution: {integrity: sha512-pOOij4Gj7h9fOJiRhcQ7zmVK+l3wSINpocwlsgq34ri60UOl9FACf5qyu7LMS2A3P4feqPdKmwS7QAT3vPk5ww==}
+  '@rstest/core@1.0.0':
+    resolution: {integrity: sha512-XsTVOyENK1PWZ+SyMk7zCAQx/2PlN6rx8hKT5skwIUiaMqIJsO7lxvY8RrXfvJUDhFvy4irT2TLY4P8WPQj9Gg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
-      happy-dom: ^20.8.3
+      happy-dom: '>=20.0.0'
       jsdom: '>=15.0.0'
     peerDependenciesMeta:
       happy-dom:
@@ -10029,6 +10131,13 @@ snapshots:
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
 
+  '@rsbuild/core@2.4.0-rc.0':
+    dependencies:
+      '@rspack/core': 2.4.0-rc.0(@swc/helpers@0.5.24)
+      '@swc/helpers': 0.5.24
+    transitivePeerDependencies:
+      - '@module-federation/runtime-tools'
+
   '@rsbuild/plugin-babel@1.2.1(@rsbuild/core@2.3.10)(supports-color@10.2.2)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@10.2.2)
@@ -10178,31 +10287,61 @@ snapshots:
   '@rspack/binding-darwin-arm64@2.3.7':
     optional: true
 
+  '@rspack/binding-darwin-arm64@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-darwin-x64@2.3.7':
+    optional: true
+
+  '@rspack/binding-darwin-x64@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-linux-arm64-gnu@2.3.7':
     optional: true
 
+  '@rspack/binding-linux-arm64-gnu@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-linux-arm64-musl@2.3.7':
+    optional: true
+
+  '@rspack/binding-linux-arm64-musl@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-linux-ppc64-gnu@2.3.7':
     optional: true
 
+  '@rspack/binding-linux-ppc64-gnu@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-linux-riscv64-gnu@2.3.7':
+    optional: true
+
+  '@rspack/binding-linux-riscv64-gnu@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-linux-riscv64-musl@2.3.7':
     optional: true
 
+  '@rspack/binding-linux-riscv64-musl@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-linux-s390x-gnu@2.3.7':
+    optional: true
+
+  '@rspack/binding-linux-s390x-gnu@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-linux-x64-gnu@2.3.7':
     optional: true
 
+  '@rspack/binding-linux-x64-gnu@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-linux-x64-musl@2.3.7':
+    optional: true
+
+  '@rspack/binding-linux-x64-musl@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-wasm32-wasi@2.3.7':
@@ -10212,13 +10351,29 @@ snapshots:
       '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
     optional: true
 
+  '@rspack/binding-wasm32-wasi@2.4.0-rc.0':
+    dependencies:
+      '@emnapi/core': 2.0.0-beta.3
+      '@emnapi/runtime': 2.0.0-beta.3
+      '@napi-rs/wasm-runtime': 1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
+    optional: true
+
   '@rspack/binding-win32-arm64-msvc@2.3.7':
+    optional: true
+
+  '@rspack/binding-win32-arm64-msvc@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding-win32-ia32-msvc@2.3.7':
     optional: true
 
+  '@rspack/binding-win32-ia32-msvc@2.4.0-rc.0':
+    optional: true
+
   '@rspack/binding-win32-x64-msvc@2.3.7':
+    optional: true
+
+  '@rspack/binding-win32-x64-msvc@2.4.0-rc.0':
     optional: true
 
   '@rspack/binding@2.3.7':
@@ -10238,6 +10393,23 @@ snapshots:
       '@rspack/binding-win32-ia32-msvc': 2.3.7
       '@rspack/binding-win32-x64-msvc': 2.3.7
 
+  '@rspack/binding@2.4.0-rc.0':
+    optionalDependencies:
+      '@rspack/binding-darwin-arm64': 2.4.0-rc.0
+      '@rspack/binding-darwin-x64': 2.4.0-rc.0
+      '@rspack/binding-linux-arm64-gnu': 2.4.0-rc.0
+      '@rspack/binding-linux-arm64-musl': 2.4.0-rc.0
+      '@rspack/binding-linux-ppc64-gnu': 2.4.0-rc.0
+      '@rspack/binding-linux-riscv64-gnu': 2.4.0-rc.0
+      '@rspack/binding-linux-riscv64-musl': 2.4.0-rc.0
+      '@rspack/binding-linux-s390x-gnu': 2.4.0-rc.0
+      '@rspack/binding-linux-x64-gnu': 2.4.0-rc.0
+      '@rspack/binding-linux-x64-musl': 2.4.0-rc.0
+      '@rspack/binding-wasm32-wasi': 2.4.0-rc.0
+      '@rspack/binding-win32-arm64-msvc': 2.4.0-rc.0
+      '@rspack/binding-win32-ia32-msvc': 2.4.0-rc.0
+      '@rspack/binding-win32-x64-msvc': 2.4.0-rc.0
+
   '@rspack/core@2.3.7(@swc/helpers@0.5.23)':
     dependencies:
       '@rspack/binding': 2.3.7
@@ -10248,6 +10420,12 @@ snapshots:
   '@rspack/core@2.3.7(@swc/helpers@0.5.24)':
     dependencies:
       '@rspack/binding': 2.3.7
+    optionalDependencies:
+      '@swc/helpers': 0.5.24
+
+  '@rspack/core@2.4.0-rc.0(@swc/helpers@0.5.24)':
+    dependencies:
+      '@rspack/binding': 2.4.0-rc.0
     optionalDependencies:
       '@swc/helpers': 0.5.24
 
@@ -10343,24 +10521,24 @@ snapshots:
       - core-js
       - supports-color
 
-  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@0.12.6)(typescript@6.0.3)':
+  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3))(@rstest/core@1.0.0)(typescript@6.0.3)':
     dependencies:
       '@rslib/core': 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@6.0.3)
-      '@rstest/core': 0.12.6
+      '@rstest/core': 1.0.0
     optionalDependencies:
       typescript: 6.0.3
 
-  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@0.12.6)(typescript@7.1.2)':
+  '@rstest/adapter-rslib@0.12.6(@rslib/core@1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2))(@rstest/core@1.0.0)(typescript@7.1.2)':
     dependencies:
       '@rslib/core': 1.1.4(@microsoft/api-extractor@7.59.1(@types/node@24.19.5))(typescript@7.1.2)
-      '@rstest/core': 0.12.6
+      '@rstest/core': 1.0.0
     optionalDependencies:
       typescript: 7.1.2
 
-  '@rstest/browser@0.12.6(@rstest/core@0.12.6)(playwright@1.66.1)':
+  '@rstest/browser@0.12.6(@rstest/core@1.0.0)(playwright@1.66.1)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      '@rstest/core': 0.12.6
+      '@rstest/core': 1.0.0
       convert-source-map: 2.0.0
       open-editor: 6.0.0
       pathe: 2.0.3
@@ -10374,9 +10552,9 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@rstest/core@0.12.6':
+  '@rstest/core@1.0.0':
     dependencies:
-      '@rsbuild/core': 2.3.10
+      '@rsbuild/core': 2.4.0-rc.0
       '@types/chai': 5.2.3
       cjs-module-lexer: 2.3.0
     transitivePeerDependencies:
